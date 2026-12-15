@@ -14,7 +14,8 @@
     "subtitle": "How elasticity arrests a retracting sheet",
     "speaker": "Vatsal Sanjay",
     "updated": "2026-11-22",
-    "url": "elastic-taylor-culick/"
+    "url": "elastic-taylor-culick/",
+    "collection": "Sheet retraction"
   },
   {
     "slug": "agents-for-computational-research",
@@ -30,6 +31,7 @@
     "subtitle": "Singular Worthington jets and the drops they make",
     "speaker": "Vatsal Sanjay",
     "updated": "2026-10-12",
-    "url": "singular-bursting-bubbles/"
+    "url": "singular-bursting-bubbles/",
+    "collection": "Singularities"
   }
 ]

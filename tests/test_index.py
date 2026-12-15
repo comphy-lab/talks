@@ -50,6 +50,9 @@ def test_index_groups_collections_and_retains_standalone_talks(open_talk, engine
     page = tp.page
     entries = [
         {"slug": "second", "title": "Later", "collection": "Pinch-Off", "updated": "2026-12-15"},
+        {"slug": "sheet", "title": "Elastic", "collection": "Sheet retraction", "updated": "2026-11-22"},
+        {"slug": "agents", "title": "Agents", "collection": "Others", "updated": "2026-11-19"},
+        {"slug": "bubble", "title": "Bursting bubbles", "collection": "Singularities", "updated": "2026-10-12"},
         {"slug": "single", "title": "Standalone"},
         {"slug": "first", "title": "Earlier", "collection": "Pinch-Off", "updated": "2026-09-12"},
     ]
@@ -59,8 +62,14 @@ def test_index_groups_collections_and_retains_standalone_talks(open_talk, engine
     group.wait_for()
     assert group.get_by_role("link").all_text_contents() == ["Later", "Earlier"]
     assert group.get_by_role("link").first.get_attribute("href") == "./second/"
-    assert page.get_by_role("region", name="Other talks").get_by_role("link").inner_text() == "Standalone"
-    assert page.locator("#talk-list a").count() == 3
+    assert page.locator("#talk-list h2").all_text_contents() == [
+        "Pinch-Off", "Sheet retraction", "Singularities", "Others"
+    ]
+    assert page.get_by_role("region", name="Sheet retraction").get_by_role("link").inner_text() == "Elastic"
+    assert page.get_by_role("region", name="Singularities").get_by_role("link").inner_text() == "Bursting bubbles"
+    others = page.get_by_role("region", name="Others")
+    assert others.get_by_role("link").all_text_contents() == ["Agents", "Standalone"]
+    assert page.locator("#talk-list h3 a").count() == len(entries)
     assert page.locator("#talks-title").count() == 1
     tp.assert_clean()
 

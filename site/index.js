@@ -71,7 +71,7 @@ function renderTalks(talks) {
   const others = [];
   for (const talk of talks) {
     const name = typeof talk.collection === 'string' && talk.collection.trim();
-    if (!name) {
+    if (!name || name.toLowerCase() === 'others') {
       others.push(talk);
       continue;
     }
@@ -92,7 +92,7 @@ function renderTalks(talks) {
   // Preserve newest-first order within each collection and keep uncategorised talks visible.
   const sections = document.createDocumentFragment();
   const entries = [...groups];
-  if (others.length) entries.push(['Other talks', others]);
+  if (others.length) entries.push(['Others', others]);
   for (const [title, items] of entries) {
     const section = el('section', 'talk-collection');
     const heading = el('h2', 'talk-collection__title', title);
