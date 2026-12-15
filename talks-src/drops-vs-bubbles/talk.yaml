@@ -32,6 +32,20 @@ links:
 titles:
   8902EB76-3097-419B-B1AD-20A5E87CEEF6: "Threads for drops, none for bubbles: the viscoelastic pinch-off singularity"
   6E4B4C67-F1C1-4E63-9915-6805223296EA: "What is singularity?"
+  172FBD02-CA49-47BC-9C25-F55CB0CB5D07: "Continuum theories fail locally"
+  0E8D57B7-2D48-40A4-9955-94AC1DD09225: "A shrinking length scale"
+  C394CCA2-69DE-4B70-A18F-EF593CEAC756: "Diverging curvature and stress"
+  A918539E-814A-4DF4-9EF2-66D1875AC25F: "The cutoff length"
+  A68528F1-3E35-4BFB-9C3F-E137A1DF7BA5: "A neck reaches zero radius in finite time"
+  9DE047A5-A912-47C0-952F-DA36F7F7AE9B: "Neck radius and time to pinch-off"
+  0B049F25-67A7-4597-AF7A-4F7DE4D060CC: "Dominant force balance: inertia and capillarity"
+  71B5D6D0-336E-400B-857C-20592324B7FA: "Dominant force balance: viscosity and capillarity"
+  648B1961-DBEA-438E-B373-5BC811029493: "The viscous length scale"
+  11F247C5-080E-4C1E-B138-7D1A22AFD1C9: "Newtonian pinch-off: singularity"
+  8CB1D35E-2373-4E46-A4B1-BF4FDA691C00: "Newtonian pinch-off: self-similarity"
+  7481E62B-FD69-461A-B066-B0B82DD18A11: "Newtonian pinch-off: universality"
+  B5685ABF-FE80-45E4-8F6B-AA81B101EB93: "Newtonian pinch-off: regularisation"
+  1F2E9559-A916-452F-A4C9-0E8CFA1CCFE6: "Experiments?"
   5F99068A-21D4-43B1-9210-3AB292B4718F: "Drop pinch-off"
   32807C0C-0632-4B77-B299-9462372362B8: "Drop pinch-off in time"
   B911944F-5E0F-4717-B968-3D6CDE4BD1CC: "Bubble pinch-off"
@@ -70,3 +84,5 @@ titles:
 changelog:
   - date: "2026-12-15"
     note: The first web edition includes the experiments, simulations and four supplementary slides.
+  - date: "2026-12-15"
+    note: The opening now follows a thinning drop neck, compares inertial and viscous balances and illustrates self-similarity with a Newtonian pinch-off movie.

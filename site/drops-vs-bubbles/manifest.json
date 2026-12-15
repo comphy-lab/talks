@@ -12,6 +12,14 @@
   "media_base": "https://media.comphy-lab.org/talks/drops-vs-bubbles/",
   "videos": {
     "v01": {
+      "src": "808a9d3281d8d98e.mp4",
+      "poster": "45ff0cebd6894479.webp",
+      "width": 840,
+      "height": 1600,
+      "duration": 12.067,
+      "credit": null
+    },
+    "v02": {
       "src": "e0ac4132771e722a.mp4",
       "poster": "b0143928899ab088.webp",
       "width": 512,
@@ -19,7 +27,7 @@
       "duration": 2.4,
       "credit": null
     },
-    "v02": {
+    "v03": {
       "src": "d13ab64c16228ecf.mp4",
       "poster": "68aad381a8c091e9.webp",
       "width": 512,
@@ -27,7 +35,7 @@
       "duration": 9.65,
       "credit": null
     },
-    "v03": {
+    "v04": {
       "src": "1f0a460f386b6aef.mp4",
       "poster": "cb63dd5d025d8e6d.webp",
       "width": 682,
@@ -35,7 +43,7 @@
       "duration": 10.133,
       "credit": null
     },
-    "v04": {
+    "v05": {
       "src": "a50c6ca7ea5f3dd3.mp4",
       "poster": "63a58cec81f842b2.webp",
       "width": 682,
@@ -43,7 +51,7 @@
       "duration": 11.3,
       "credit": null
     },
-    "v05": {
+    "v06": {
       "src": "26c0cb06347e5da3.mp4",
       "poster": "ebce875503672236.webp",
       "width": 120,
@@ -51,7 +59,7 @@
       "duration": 2.35,
       "credit": null
     },
-    "v06": {
+    "v07": {
       "src": "431ce4d02378dfd0.mp4",
       "poster": "6cc8f7f7543aacf5.webp",
       "width": 120,
@@ -59,7 +67,7 @@
       "duration": 4.4,
       "credit": null
     },
-    "v07": {
+    "v08": {
       "src": "23fa5954fe00c54d.mp4",
       "poster": "fc50294854c28a36.webp",
       "width": 682,
@@ -67,7 +75,7 @@
       "duration": 9.3,
       "credit": null
     },
-    "v08": {
+    "v09": {
       "src": "b7dfe8cb1d6072a6.mp4",
       "poster": "aa4c9d8706e8bf51.webp",
       "width": 682,
@@ -123,8 +131,276 @@
       ]
     },
     {
-      "id": "5F99068A-21D4-43B1-9210-3AB292B4718F",
+      "id": "172FBD02-CA49-47BC-9C25-F55CB0CB5D07",
       "n": 3,
+      "title": "Continuum theories fail locally",
+      "text": "Continuum theories fail locally. Four examples show a narrowing neck, a moving contact line, a sharp interfacial cusp, and stress focusing at a ridge or a defect core. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "89e173e6738ab2b4.webp",
+          "overlay": null,
+          "image2x": "3c284bd0af0f682d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0E8D57B7-2D48-40A4-9955-94AC1DD09225",
+      "n": 4,
+      "title": "A shrinking length scale",
+      "text": "Continuum theories fail locally. Four examples show a narrowing neck, a moving contact line, a sharp interfacial cusp, and stress focusing at a ridge or a defect core. A length tends to zero. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "695df4b2ee308d19.webp",
+          "overlay": null,
+          "image2x": "2b81d11f3ad213c1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "C394CCA2-69DE-4B70-A18F-EF593CEAC756",
+      "n": 5,
+      "title": "Diverging curvature and stress",
+      "text": "Continuum theories fail locally. Four examples show a narrowing neck, a moving contact line, a sharp interfacial cusp, and stress focusing at a ridge or a defect core. A length tends to zero. Curvature or stress can diverge. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "4178bb029f7ab248.webp",
+          "overlay": null,
+          "image2x": "a56b182040986e15.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A918539E-814A-4DF4-9EF2-66D1875AC25F",
+      "n": 6,
+      "title": "The cutoff length",
+      "text": "Continuum theories fail locally. Four examples show a narrowing neck, a moving contact line, a sharp interfacial cusp, and stress focusing at a ridge or a defect core. A length tends to zero. Curvature or stress can diverge. A cutoff length stops the divergence. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "1874e339c885bb1c.webp",
+          "overlay": null,
+          "image2x": "53003482caa66062.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A68528F1-3E35-4BFB-9C3F-E137A1DF7BA5",
+      "n": 7,
+      "title": "A neck reaches zero radius in finite time",
+      "text": "A neck reaches zero radius in finite time. Six snapshots follow a liquid neck from time zero to just after pinch-off. The left half of each image shows viscous dissipation on a logarithmic scale and the right half shows speed. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "a6b10fbc47b881a0.webp",
+          "overlay": null,
+          "image2x": "26a88d5e9b71101d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "9DE047A5-A912-47C0-952F-DA36F7F7AE9B",
+      "n": 8,
+      "title": "Neck radius and time to pinch-off",
+      "text": "A neck reaches zero radius in finite time. Six snapshots follow a liquid neck from time zero to just after pinch-off. The left half of each image shows viscous dissipation on a logarithmic scale and the right half shows speed. The minimum radius scales as A times the absolute time from pinch-off raised to the exponent alpha. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "9d34a7530aa4d424.webp",
+          "overlay": null,
+          "image2x": "49cf862f19c7e48b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0B049F25-67A7-4597-AF7A-4F7DE4D060CC",
+      "n": 9,
+      "title": "Dominant force balance: inertia and capillarity",
+      "text": "Dominant force balance. When inertia balances capillarity, liquid density times the square of the thinning speed scales as surface tension divided by neck radius. The radius scales as the time remaining to the power 2/3. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "bb356ec82c144e66.webp",
+          "overlay": null,
+          "image2x": "f5eb1a12306cc376.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "71B5D6D0-336E-400B-857C-20592324B7FA",
+      "n": 10,
+      "title": "Dominant force balance: viscosity and capillarity",
+      "text": "Dominant force balance. When inertia balances capillarity, liquid density times the square of the thinning speed scales as surface tension divided by neck radius. The radius scales as the time remaining to the power 2/3. When viscosity balances capillarity, the dimensionless radius scales as the time remaining divided by the Ohnesorge number. The plot compares Oh = 0 and Oh = 0.01. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "bd6bb6ac51255fdf.webp",
+          "overlay": null,
+          "image2x": "4333f65e38d12a1b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "648B1961-DBEA-438E-B373-5BC811029493",
+      "n": 11,
+      "title": "The viscous length scale",
+      "text": "Dominant force balance. When inertia balances capillarity, liquid density times the square of the thinning speed scales as surface tension divided by neck radius. The radius scales as the time remaining to the power 2/3. When viscosity balances capillarity, the dimensionless radius scales as the time remaining divided by the Ohnesorge number. The plot compares Oh = 0 and Oh = 0.01. The viscous length is viscosity squared divided by the product of density and surface tension. V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "6d1e0c474d16eaf3.webp",
+          "overlay": null,
+          "image2x": "ed33a39bd56df4de.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "11F247C5-080E-4C1E-B138-7D1A22AFD1C9",
+      "n": 12,
+      "title": "Newtonian pinch-off: singularity",
+      "text": "Rulebook for singular thinking. A movie on the right follows Newtonian drop pinch-off. Which length goes to zero in finite time? C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026). V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "87394196921f9558.webp",
+          "overlay": null,
+          "image2x": "fb405ce4bcde5434.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                1348,
+                0,
+                567,
+                1080
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8CB1D35E-2373-4E46-A4B1-BF4FDA691C00",
+      "n": 13,
+      "title": "Newtonian pinch-off: self-similarity",
+      "text": "Rulebook for singular thinking. A movie on the right follows Newtonian drop pinch-off. Which length goes to zero in finite time? Is the flow self-similar? Do the rescaled profiles collapse? C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026). V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "7397cd472e9a7145.webp",
+          "overlay": null,
+          "image2x": "f22bfef353de9f7a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                1348,
+                0,
+                567,
+                1080
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7481E62B-FD69-461A-B066-B0B82DD18A11",
+      "n": 14,
+      "title": "Newtonian pinch-off: universality",
+      "text": "Rulebook for singular thinking. A movie on the right follows Newtonian drop pinch-off. Which length goes to zero in finite time? Is the flow self-similar? Do the rescaled profiles collapse? Is it universal? What does the local region forget? C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026). V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "0044a9d070ef5409.webp",
+          "overlay": null,
+          "image2x": "cf5d27c5bb89d811.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                1348,
+                0,
+                567,
+                1080
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B5685ABF-FE80-45E4-8F6B-AA81B101EB93",
+      "n": 15,
+      "title": "Newtonian pinch-off: regularisation",
+      "text": "Rulebook for singular thinking. A movie on the right follows Newtonian drop pinch-off. Which length goes to zero in finite time? Is the flow self-similar? Do the rescaled profiles collapse? Is it universal? What does the local region forget? How is it regularised? Which physics stops the divergence? C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026). V. Sanjay, Contemp. Phys. (2026), doi:10.1080/00107514.2026.2721118.",
+      "states": [
+        {
+          "image": "5c6d3e0d456f933d.webp",
+          "overlay": null,
+          "image2x": "621c09fba5a8df29.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                1348,
+                0,
+                567,
+                1080
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1F2E9559-A916-452F-A4C9-0E8CFA1CCFE6",
+      "n": 16,
+      "title": "Experiments?",
+      "text": "Experiments?",
+      "states": [
+        {
+          "image": "79fc808f6731a34c.webp",
+          "overlay": null,
+          "image2x": "5da8ac485dca7a5c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5F99068A-21D4-43B1-9210-3AB292B4718F",
+      "n": 17,
       "title": "Drop pinch-off",
       "text": "Drop pinch-off. A liquid drop suspended in air narrows above the drop. Images by Coen Verschuur.",
       "states": [
@@ -140,7 +416,7 @@
     },
     {
       "id": "32807C0C-0632-4B77-B299-9462372362B8",
-      "n": 4,
+      "n": 18,
       "title": "Drop pinch-off in time",
       "text": "Drop pinch-off. The sequence follows the liquid neck before and after separation. Images by Coen Verschuur.",
       "states": [
@@ -156,7 +432,7 @@
     },
     {
       "id": "B911944F-5E0F-4717-B968-3D6CDE4BD1CC",
-      "n": 5,
+      "n": 19,
       "title": "Bubble pinch-off",
       "text": "Bubble pinch-off. An air bubble in liquid narrows above the needle. Images by Coen Verschuur.",
       "states": [
@@ -172,7 +448,7 @@
     },
     {
       "id": "81DA5CF5-3F5C-455E-80A5-602AB0ED9ED3",
-      "n": 6,
+      "n": 20,
       "title": "Bubble pinch-off in time",
       "text": "Bubble pinch-off. Successive images show the air neck closing on a microsecond time scale. Images by Coen Verschuur.",
       "states": [
@@ -188,7 +464,7 @@
     },
     {
       "id": "6D5D9CB1-2E56-43FD-A321-A238D49AB8F4",
-      "n": 7,
+      "n": 21,
       "title": "Drop pinch-off: capillarity and inertia",
       "text": "Same topological transition gives distinct balances. For a drop, capillarity balances inertia. The minimum neck radius scales as (surface tension / density) to the power 1/3 times the time remaining to the power 2/3. V. Sanjay, Contemp. Phys., 1–16 (2026), doi:10.1080/00107514.2026.2721118 · V. Sanjay, arXiv:2608.11060 (2026) J. Eggers & M. A. Fontelos, Singularities: Formation, Structure, and Propagation, Cambridge University Press (2015) C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -204,7 +480,7 @@
     },
     {
       "id": "381AA6D5-F0BC-4AEA-A041-21B96C0494C3",
-      "n": 8,
+      "n": 22,
       "title": "Bubble pinch-off: liquid inertia",
       "text": "Same topological transition gives distinct balances. For a drop, capillarity balances inertia. The minimum neck radius scales as (surface tension / density) to the power 1/3 times the time remaining to the power 2/3. For a bubble, liquid inertia drives collapse. Surface tension drops out in the final stages. The minimum radius scales as the square root of the remaining time with logarithmic corrections. Measured exponent about 0.56. J. Eggers, M. A. Fontelos, D. Leppinen & J. H. Snoeijer, Phys. Rev. Lett., 98:9, 094502 (2007), doi:10.1103/PhysRevLett.98.094502 V. Sanjay, Contemp. Phys., 1–16 (2026), doi:10.1080/00107514.2026.2721118 · V. Sanjay, arXiv:2608.11060 (2026) J. Eggers & M. A. Fontelos, Singularities: Formation, Structure, and Propagation, Cambridge University Press (2015) C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -220,7 +496,7 @@
     },
     {
       "id": "FB2A999E-4E04-4E64-ABEF-06CC6D56FCFC",
-      "n": 9,
+      "n": 23,
       "title": "On the menu today",
       "text": "On the menu today. Pinch-off of a liquid drop in air and of an air bubble in liquid.",
       "states": [
@@ -236,7 +512,7 @@
     },
     {
       "id": "7FFCF85A-EA84-4648-9F64-24520D52B6AE",
-      "n": 10,
+      "n": 24,
       "title": "Computational Multiphase Physics Lab",
       "text": "Computational Multiphase Physics Lab #ilovefs Numerics: Basilisk C Cauchy momentum + VoF Stéphane Popinet & collaborators CoMPhy Lab",
       "states": [
@@ -264,7 +540,7 @@
     },
     {
       "id": "687EFBD3-EFB8-4A20-81D1-0FF134B1F16E",
-      "n": 11,
+      "n": 25,
       "title": "How does elasticity affect pinch-off?",
       "text": "How does elasticity affect pinch-off? Coen Verschuur, Alex Oratis and Jacco Snoeijer. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -280,7 +556,7 @@
     },
     {
       "id": "EC5018FE-DEBF-4093-94E2-66F70DE99C9B",
-      "n": 12,
+      "n": 26,
       "title": "Threads for drops, none for bubbles: experiments",
       "text": "Threads for drops, none for bubbles Experiment, dilute PEO solutions Drop: a long-lived thread. Bubble: no thread, even at 1 µm resolution. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -296,7 +572,7 @@
     },
     {
       "id": "94473722-6A30-4CAA-9B70-D2EF2170B441",
-      "n": 13,
+      "n": 27,
       "title": "Threads for drops, none for bubbles: model",
       "text": "Threads for drops, none for bubbles Experiment, dilute PEO solutions Drop: a long-lived thread. Bubble: no thread, even at 1 µm resolution. Oldroyd-B model without relaxation. As the neck radius h decreases, the axial stress in the drop scales as G times (h0/h) to the fourth power. The radial stress around a bubble grows as G times (h0/h) squared. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -312,7 +588,7 @@
     },
     {
       "id": "D213E0E1-BF51-458F-A8E2-8CCD57A58C6E",
-      "n": 14,
+      "n": 28,
       "title": "When air threads form",
       "text": "Threads for drops, none for bubbles Experiment, dilute PEO solutions Drop: a long-lived thread. Bubble: no thread, even at 1 µm resolution. Oldroyd-B model without relaxation. As the neck radius h decreases, the axial stress in the drop scales as G times (h0/h) to the fourth power. The radial stress around a bubble grows as G times (h0/h) squared. Air threads appear near the overlap concentration in experiments. Their lifetime depends strongly on needle size. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -328,7 +604,7 @@
     },
     {
       "id": "A4C1A392-3129-40BE-8ABC-844FD8FAB021",
-      "n": 15,
+      "n": 29,
       "title": "How do we model polymeric flows?",
       "text": "How do we model polymeric flows?",
       "states": [
@@ -344,7 +620,7 @@
     },
     {
       "id": "3A0DF5D5-DB38-45BB-B3AB-8D7C123AB467",
-      "n": 16,
+      "n": 30,
       "title": "How to model polymeric flows?",
       "text": "How to model polymeric flows? The Cauchy momentum equation relates acceleration to the divergence of stress. The stress includes pressure, solvent viscosity and a polymer contribution. The conformation tensor A describes polymer stretch.",
       "states": [
@@ -376,7 +652,7 @@
     },
     {
       "id": "6AC96DC2-DEEE-446A-96B2-4C4F602405AA",
-      "n": 17,
+      "n": 31,
       "title": "Oldroyd-B family of models",
       "text": "Oldroyd-B family of models. A solvent dashpot acts in parallel with a spring and a polymer dashpot in series. The relaxation time is the polymer viscosity divided by the elastic modulus. The retardation time is the relaxation time times the solvent fraction of the total viscosity.",
       "states": [
@@ -456,7 +732,7 @@
     },
     {
       "id": "CB43405F-94AA-47B3-AE02-4827B86E10B1",
-      "n": 18,
+      "n": 32,
       "title": "Pinch-off of drops and bubbles",
       "text": "Pinch-off of drops and bubbles. A liquid neck surrounded by air and an air neck surrounded by liquid.",
       "states": [
@@ -472,18 +748,10 @@
     },
     {
       "id": "FA860B71-180B-4624-845D-50DB9960DEB8",
-      "n": 19,
+      "n": 33,
       "title": "Elasticity and drop pinch-off: experiments",
       "text": "Elasticity and drop pinch-off. Experiments compare a Newtonian liquid on the left with a viscoelastic liquid on the right.",
       "states": [
-        {
-          "image": "e59cff7258395cbf.webp",
-          "overlay": null,
-          "image2x": "b476972c39a67e5d.webp",
-          "overlay2x": null,
-          "transition": "none",
-          "media": []
-        },
         {
           "image": "59e38bd0b335fb35.webp",
           "overlay": null,
@@ -493,7 +761,7 @@
           "media": [
             {
               "kind": "video",
-              "ref": "v01",
+              "ref": "v02",
               "rect": [
                 724,
                 276,
@@ -503,7 +771,7 @@
             },
             {
               "kind": "video",
-              "ref": "v02",
+              "ref": "v03",
               "rect": [
                 1223,
                 276,
@@ -517,7 +785,7 @@
     },
     {
       "id": "6AD8BAAE-14EA-4CFB-95BE-A4FE418BB103",
-      "n": 20,
+      "n": 34,
       "title": "In the limit of no relaxation of elastic stress",
       "text": "In the limit of no relaxation of elastic stress. The axial stress scales as G times (h0/h) to the fourth power. The capillary pressure scales as surface tension divided by h. The final thread radius divided by h0 scales as the cube root of G h0 divided by surface tension.",
       "states": [
@@ -557,7 +825,7 @@
     },
     {
       "id": "0C7A9FEB-3497-4233-95D4-47D98FEFFE48",
-      "n": 21,
+      "n": 35,
       "title": "Elasticity and drop pinch-off: simulations",
       "text": "Elasticity and drop pinch-off. Simulations compare a Newtonian drop on the left with an Oldroyd-B drop in the elastic limit on the right.",
       "states": [
@@ -570,7 +838,7 @@
           "media": [
             {
               "kind": "video",
-              "ref": "v03",
+              "ref": "v04",
               "rect": [
                 258,
                 192,
@@ -580,7 +848,7 @@
             },
             {
               "kind": "video",
-              "ref": "v04",
+              "ref": "v05",
               "rect": [
                 980,
                 184,
@@ -594,7 +862,7 @@
     },
     {
       "id": "F16A48E7-5C0E-460E-9438-CA4820F99678",
-      "n": 22,
+      "n": 36,
       "title": "Elasticity and bubble pinch-off: experiments",
       "text": "Elasticity and bubble pinch-off. Experiments show water on the left and a viscoelastic PEO solution on the right.",
       "states": [
@@ -607,7 +875,7 @@
           "media": [
             {
               "kind": "video",
-              "ref": "v05",
+              "ref": "v06",
               "rect": [
                 477,
                 279,
@@ -617,7 +885,7 @@
             },
             {
               "kind": "video",
-              "ref": "v06",
+              "ref": "v07",
               "rect": [
                 1206,
                 279,
@@ -631,7 +899,7 @@
     },
     {
       "id": "47161920-1CDB-419F-8258-61361184A146",
-      "n": 23,
+      "n": 37,
       "title": "Elasticity and bubble pinch-off: simulations",
       "text": "Elasticity and bubble pinch-off. Simulations show liquid around a gas neck. The Newtonian case is on the left and the elastic limit of Oldroyd-B is on the right.",
       "states": [
@@ -652,7 +920,7 @@
           "media": [
             {
               "kind": "video",
-              "ref": "v07",
+              "ref": "v08",
               "rect": [
                 986,
                 188,
@@ -662,7 +930,7 @@
             },
             {
               "kind": "video",
-              "ref": "v08",
+              "ref": "v09",
               "rect": [
                 258,
                 192,
@@ -676,7 +944,7 @@
     },
     {
       "id": "BD439F3A-B383-4963-BF8E-B8BECC42E0A7",
-      "n": 24,
+      "n": 38,
       "title": "Can we explain this?",
       "text": "Can we explain this?",
       "states": [
@@ -692,7 +960,7 @@
     },
     {
       "id": "60953778-62F2-49D1-95AB-E9C14DF87D89",
-      "n": 25,
+      "n": 39,
       "title": "Comparing stresses",
       "text": "Comparing stresses. The plots compare simulated and theoretical stress profiles and follow the minimum radius as the bubble pinches off. The radial polymer stress is small compared with the inertial stress. The radius approaches a square-root law.",
       "states": [
@@ -772,7 +1040,7 @@
     },
     {
       "id": "10CD0499-BD5B-48A1-BB37-219461CB4F9F",
-      "n": 26,
+      "n": 40,
       "title": "A weaker divergence: axial stretch",
       "text": "Why no thread? A weaker divergence. In the drop, axial elastic stress overtakes capillarity and a thread forms. G times (h0/h) to the fourth power scales as surface tension divided by h. The ratio h/h0 scales as the cube root of G h0 divided by surface tension. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -788,7 +1056,7 @@
     },
     {
       "id": "CCE4135E-E588-44B1-A469-A3787BF218ED",
-      "n": 27,
+      "n": 41,
       "title": "A weaker divergence: radial stretch",
       "text": "Why no thread? A weaker divergence. In the drop, axial elastic stress overtakes capillarity and a thread forms. G times (h0/h) to the fourth power scales as surface tension divided by h. The ratio h/h0 scales as the cube root of G h0 divided by surface tension. For the bubble, a hypothetical balance of inertia and radial elastic stress gives h times the magnitude of dh/dt of order h0 times the square root of G divided by density. The exponent 1/2 alone cannot fix the magnitude. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -804,7 +1072,7 @@
     },
     {
       "id": "AB3A618D-1661-47D6-8DCD-8BD5C4A8C08C",
-      "n": 28,
+      "n": 42,
       "title": "A weaker divergence: inertial collapse",
       "text": "Why no thread? A weaker divergence. In the drop, axial elastic stress overtakes capillarity and a thread forms. G times (h0/h) to the fourth power scales as surface tension divided by h. The ratio h/h0 scales as the cube root of G h0 divided by surface tension. For the bubble, a hypothetical balance of inertia and radial elastic stress gives h times the magnitude of dh/dt of order h0 times the square root of G divided by density. The exponent 1/2 alone cannot fix the magnitude. For inertial collapse, h squared scales as B times the time remaining. Both stresses grow as the inverse square of h. The ratio of radial elastic stress to inertia scales as G h0 squared divided by density times B squared. It remains small for dilute cases that pinch off without a thread. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -820,7 +1088,7 @@
     },
     {
       "id": "831FA8A1-DD82-4A3E-98FD-8E1A244EF3F0",
-      "n": 29,
+      "n": 43,
       "title": "If only life were so simple!",
       "text": "If only life were so simple!",
       "states": [
@@ -836,7 +1104,7 @@
     },
     {
       "id": "FB7E89B5-F6ED-4347-AC44-9B67D709ED12",
-      "n": 30,
+      "n": 44,
       "title": "Needle matters",
       "text": "Needle matters. Each panel shows concentration relative to overlap against needle diameter for a different molecular weight. Colour gives the air thread lifetime relative to the relaxation time measured with drops. White circles indicate no visible thread. Thinner needles give much longer lifetimes. C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -852,7 +1120,7 @@
     },
     {
       "id": "D76DCB43-98CC-42C4-863F-8D0C8FFEC12A",
-      "n": 31,
+      "n": 45,
       "title": "Summary: How does elasticity affect pinch-off?",
       "text": "How does elasticity affect pinch-off? A Newtonian drop has a finite-time singularity. In the purely elastic limit a liquid thread forms. Newtonian bubbles and bubbles in dilute elastic solutions pinch off in finite time. In the dilute limit the radial elastic stress is much smaller than inertia, although both scale as the inverse square of the neck radius.",
       "states": [
@@ -908,14 +1176,14 @@
     },
     {
       "id": "246A9D38-4403-4C22-BC1F-BF631659960C",
-      "n": 32,
+      "n": 46,
       "title": "Thank you!",
       "text": "Thank you! C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
         {
-          "image": "f04bf53f16a92eb1.webp",
+          "image": "5ac75e42ef2342fd.webp",
           "overlay": null,
-          "image2x": "c5425068b845e86f.webp",
+          "image2x": "be33cc31f1b94689.webp",
           "overlay2x": null,
           "transition": "none",
           "media": []
@@ -946,7 +1214,7 @@
     },
     {
       "id": "0EC8405B-E331-4FD3-A59D-8934E0E2598A",
-      "n": 33,
+      "n": 47,
       "title": "Video stills: experiments",
       "text": "Video stills: experiments Drop: thread water PEO Bubble: no long-lived thread water PEO Stills from the slide videos (experiments by C. I. Verschuur); see C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -962,7 +1230,7 @@
     },
     {
       "id": "B182BD37-7C15-4E73-BFB1-707780DFD046",
-      "n": 34,
+      "n": 48,
       "title": "Video stills: Oldroyd-B simulations",
       "text": "Video stills: Oldroyd-B simulations Drop: thread Bubble: pinches off t/τγ = 14.000 t/τγ = 63.375 t/τγ = 4.250 t/τγ = 5.200 Newtonian relaxation time tending to infinity Newtonian relaxation time tending to infinity before pinch-off after pinch-off Stills from the slide videos; Oldroyd-B, Basilisk C. See C. I. Verschuur, A. T. Oratis, V. Sanjay & J. H. Snoeijer, Phys. Rev. Fluids, 11:7, 073302 (2026), doi:10.1103/5sp3-k5l2",
       "states": [
@@ -978,7 +1246,7 @@
     },
     {
       "id": "09EAC5B8-2EA9-46BA-A70F-8B3A37D7988D",
-      "n": 35,
+      "n": 49,
       "title": "Oldroyd-B family",
       "text": "Oldroyd-B family. The diagram compares a viscous liquid, an elastic solid, a dissipative system and a Kelvin–Voigt solid. As the relaxation time tends to infinity the retardation time approaches solvent viscosity divided by the elastic modulus.",
       "states": [
@@ -1042,7 +1310,7 @@
     },
     {
       "id": "716A9A93-EAEB-4970-8CB7-C2CFA83C40D3",
-      "n": 36,
+      "n": 50,
       "title": "Parameter space",
       "text": "Parameter space. The axes are the solvent Ohnesorge number, the Deborah number and the elastocapillary number. Zero Deborah number or zero elastocapillary number gives a Newtonian-like response.",
       "states": [
@@ -1093,6 +1361,10 @@
     {
       "date": "2026-12-15",
       "note": "The first web edition includes the experiments, simulations and four supplementary slides."
+    },
+    {
+      "date": "2026-12-15",
+      "note": "The opening now follows a thinning drop neck, compares inertial and viscous balances and illustrates self-similarity with a Newtonian pinch-off movie."
     }
   ]
 }
