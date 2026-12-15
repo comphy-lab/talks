@@ -1,0 +1,72 @@
+slug: drops-vs-bubbles
+collection: Pinch-Off
+title: Drops-vs-Bubbles
+subtitle: Why do polymers draw out a liquid thread when a drop breaks away, yet often leave no air thread when a bubble detaches?
+speaker: Vatsal Sanjay
+updated: "2026-12-15"
+media_base: https://media.comphy-lab.org/talks/drops-vs-bubbles/
+
+video:
+  loop: true
+  spans: auto
+  max_scale: 2.0
+
+links:
+  - slide: 8902EB76-3097-419B-B1AD-20A5E87CEEF6
+    rect: [20, 636, 337, 436]
+    url: https://qrco.de/beQCcR
+    label: Contact Vatsal Sanjay
+  - slide: 7FFCF85A-EA84-4648-9F64-24520D52B6AE
+    rect: [653, 191, 610, 610]
+    url: https://qrco.de/bf8a0K
+    label: GitHub profiles
+  - slide: 246A9D38-4403-4C22-BC1F-BF631659960C
+    rect: [31, 690, 297, 385]
+    url: https://qrco.de/beQCcR
+    label: Contact Vatsal Sanjay
+  - slide: 246A9D38-4403-4C22-BC1F-BF631659960C
+    rect: [1592, 690, 298, 385]
+    url: https://qrco.de/bf8a0K
+    label: GitHub profiles
+
+titles:
+  8902EB76-3097-419B-B1AD-20A5E87CEEF6: "Threads for drops, none for bubbles: the viscoelastic pinch-off singularity"
+  6E4B4C67-F1C1-4E63-9915-6805223296EA: "What is singularity?"
+  5F99068A-21D4-43B1-9210-3AB292B4718F: "Drop pinch-off"
+  32807C0C-0632-4B77-B299-9462372362B8: "Drop pinch-off in time"
+  B911944F-5E0F-4717-B968-3D6CDE4BD1CC: "Bubble pinch-off"
+  81DA5CF5-3F5C-455E-80A5-602AB0ED9ED3: "Bubble pinch-off in time"
+  6D5D9CB1-2E56-43FD-A321-A238D49AB8F4: "Drop pinch-off: capillarity and inertia"
+  381AA6D5-F0BC-4AEA-A041-21B96C0494C3: "Bubble pinch-off: liquid inertia"
+  FB2A999E-4E04-4E64-ABEF-06CC6D56FCFC: "On the menu today"
+  7FFCF85A-EA84-4648-9F64-24520D52B6AE: "Computational Multiphase Physics Lab"
+  687EFBD3-EFB8-4A20-81D1-0FF134B1F16E: "How does elasticity affect pinch-off?"
+  EC5018FE-DEBF-4093-94E2-66F70DE99C9B: "Threads for drops, none for bubbles: experiments"
+  94473722-6A30-4CAA-9B70-D2EF2170B441: "Threads for drops, none for bubbles: model"
+  D213E0E1-BF51-458F-A8E2-8CCD57A58C6E: "When air threads form"
+  A4C1A392-3129-40BE-8ABC-844FD8FAB021: "How do we model polymeric flows?"
+  3A0DF5D5-DB38-45BB-B3AB-8D7C123AB467: "How to model polymeric flows?"
+  6AC96DC2-DEEE-446A-96B2-4C4F602405AA: "Oldroyd-B family of models"
+  CB43405F-94AA-47B3-AE02-4827B86E10B1: "Pinch-off of drops and bubbles"
+  FA860B71-180B-4624-845D-50DB9960DEB8: "Elasticity and drop pinch-off: experiments"
+  6AD8BAAE-14EA-4CFB-95BE-A4FE418BB103: "In the limit of no relaxation of elastic stress"
+  0C7A9FEB-3497-4233-95D4-47D98FEFFE48: "Elasticity and drop pinch-off: simulations"
+  F16A48E7-5C0E-460E-9438-CA4820F99678: "Elasticity and bubble pinch-off: experiments"
+  47161920-1CDB-419F-8258-61361184A146: "Elasticity and bubble pinch-off: simulations"
+  BD439F3A-B383-4963-BF8E-B8BECC42E0A7: "Can we explain this?"
+  60953778-62F2-49D1-95AB-E9C14DF87D89: "Comparing stresses"
+  10CD0499-BD5B-48A1-BB37-219461CB4F9F: "A weaker divergence: axial stretch"
+  CCE4135E-E588-44B1-A469-A3787BF218ED: "A weaker divergence: radial stretch"
+  AB3A618D-1661-47D6-8DCD-8BD5C4A8C08C: "A weaker divergence: inertial collapse"
+  831FA8A1-DD82-4A3E-98FD-8E1A244EF3F0: "If only life were so simple!"
+  FB7E89B5-F6ED-4347-AC44-9B67D709ED12: "Needle matters"
+  D76DCB43-98CC-42C4-863F-8D0C8FFEC12A: "Summary: How does elasticity affect pinch-off?"
+  246A9D38-4403-4C22-BC1F-BF631659960C: "Thank you!"
+  0EC8405B-E331-4FD3-A59D-8934E0E2598A: "Video stills: experiments"
+  B182BD37-7C15-4E73-BFB1-707780DFD046: "Video stills: Oldroyd-B simulations"
+  09EAC5B8-2EA9-46BA-A70F-8B3A37D7988D: "Oldroyd-B family"
+  716A9A93-EAEB-4970-8CB7-C2CFA83C40D3: "Parameter space"
+
+changelog:
+  - date: "2026-12-15"
+    note: The first web edition includes the experiments, simulations and four supplementary slides.
