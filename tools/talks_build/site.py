@@ -169,6 +169,7 @@ def update_index(site_dir: Path, talk) -> Path:
             "speaker": talk.speaker,
             "updated": talk.updated,
             "url": f"{talk.slug}/",
+            **({"collection": talk.collection} if talk.collection else {}),
         }
     )
     entries.sort(key=lambda e: str(e.get("slug", "")))

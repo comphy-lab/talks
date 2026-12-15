@@ -1,0 +1,13 @@
+.talk-collection + .talk-collection {
+  margin-top: var(--s-7);
+}
+
+.talk-collection__title {
+  margin: 0 0 var(--s-4);
+  color: var(--fg-strong);
+  font-size: var(--t-h2);
+}
+
+.talk-collection .talk-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+}

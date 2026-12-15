@@ -84,6 +84,7 @@ class Talk:
     magic_move: dict[str, float] = field(default_factory=dict)
     # Clickable areas on slides, in reading order (SPEC 1.2).
     links: list[LinkSpec] = field(default_factory=list)
+    collection: str = ""
 
 
 def _date(value, what: str) -> str:
@@ -246,6 +247,7 @@ def load_talk(path: Path) -> Talk:
         subtitle=_str(data, "subtitle", required=False),
         speaker=_str(data, "speaker"),
         venue_note=_str(data, "venue_note", required=False),
+        collection=_str(data, "collection", required=False),
         updated=_date(data.get("updated"), "updated"),
         media_base=media_base,
         loop=bool(video.get("loop", True)),

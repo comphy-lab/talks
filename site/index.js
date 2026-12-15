@@ -3,7 +3,7 @@
  *
  * Accepted shapes: an array of talks, or { "talks": [...] }. Each talk needs
  * `slug` and `title`; `subtitle`, `speaker`, `updated` (ISO date) and
- * `cover` (an https://media.comphy-lab.org/talks/ URL) are optional.
+ * `collection` and `cover` (an https://media.comphy-lab.org/talks/ URL) are optional.
  * DOM is built with createElement/textContent only.
  */
 
@@ -27,7 +27,7 @@ function formatDate(iso) {
   return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
 }
 
-function card(talk) {
+function card(talk, headingTag) {
   const item = el('li');
   const article = el('article', 'talk-card');
 
@@ -42,7 +42,7 @@ function card(talk) {
   }
 
   const body = el('div', 'talk-card__body');
-  const heading = el('h2', 'talk-card__title');
+  const heading = el(headingTag, 'talk-card__title');
   const link = el('a', 'talk-card__link', talk.title);
   link.href = `./${talk.slug}/`;
   heading.append(link);
@@ -66,6 +66,43 @@ function card(talk) {
   return item;
 }
 
+function renderTalks(talks) {
+  const groups = new Map();
+  const others = [];
+  for (const talk of talks) {
+    const name = typeof talk.collection === 'string' && talk.collection.trim();
+    if (!name) {
+      others.push(talk);
+      continue;
+    }
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push(talk);
+  }
+
+  function cards(items, headingTag) {
+    const grid = el('ul', 'talk-list');
+    grid.append(...items.map(talk => card(talk, headingTag)));
+    return grid;
+  }
+
+  if (!groups.size) {
+    list.replaceChildren(cards(others, 'h2'));
+    return;
+  }
+  // Preserve newest-first order within each collection and keep uncategorised talks visible.
+  const sections = document.createDocumentFragment();
+  const entries = [...groups];
+  if (others.length) entries.push(['Other talks', others]);
+  for (const [title, items] of entries) {
+    const section = el('section', 'talk-collection');
+    const heading = el('h2', 'talk-collection__title', title);
+    section.setAttribute('aria-label', title);
+    section.append(heading, cards(items, 'h3'));
+    sections.append(section);
+  }
+  list.replaceChildren(sections);
+}
+
 async function main() {
   try {
     const response = await fetch('./talks.json', { cache: 'no-cache', credentials: 'same-origin' });
@@ -75,7 +112,7 @@ async function main() {
       (talk) => talk && typeof talk.slug === 'string' && SLUG_RE.test(talk.slug) && typeof talk.title === 'string',
     );
     talks.sort((a, b) => String(b.updated || '').localeCompare(String(a.updated || '')));
-    list.replaceChildren(...talks.map(card));
+    renderTalks(talks);
     status.textContent = talks.length ? '' : 'No talks are published yet.';
   } catch (err) {
     status.textContent = 'The list of talks could not be loaded.';

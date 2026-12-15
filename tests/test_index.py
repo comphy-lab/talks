@@ -17,7 +17,7 @@ def test_index_lists_the_talk(open_talk, talk: Talk, engine: str):
     tp.page.goto(f"{tp.base}/talks/")
     cards = wait_until(
         tp.page,
-        "() => { const items = [...document.querySelectorAll('#talk-list > li')];"
+        "() => { const items = [...document.querySelectorAll('#talk-list .talk-list > li')];"
         " return items.length && items.map((li) => { const a = li.querySelector('a');"
         " return { title: a.textContent, href: a.href, text: li.textContent }; }); }",
     )
@@ -43,6 +43,26 @@ def test_index_lists_the_talk(open_talk, talk: Talk, engine: str):
     assert src == f"{m['media_base']}{talk.steps[0].state['image']}", src
     assert m["media_base"] == f"{MEDIA_HOST}/talks/{talk.slug}/"
     tp2.assert_clean()
+
+
+def test_index_groups_collections_and_retains_standalone_talks(open_talk, engine: str):
+    tp = open_talk()
+    page = tp.page
+    entries = [
+        {"slug": "second", "title": "Later", "collection": "Pinch-Off", "updated": "2026-12-15"},
+        {"slug": "single", "title": "Standalone"},
+        {"slug": "first", "title": "Earlier", "collection": "Pinch-Off", "updated": "2026-09-12"},
+    ]
+    page.route("**/talks.json", lambda route: route.fulfill(json=entries))
+    page.goto(f"{tp.base}/talks/")
+    group = page.get_by_role("region", name="Pinch-Off")
+    group.wait_for()
+    assert group.get_by_role("link").all_text_contents() == ["Later", "Earlier"]
+    assert group.get_by_role("link").first.get_attribute("href") == "./second/"
+    assert page.get_by_role("region", name="Other talks").get_by_role("link").inner_text() == "Standalone"
+    assert page.locator("#talk-list a").count() == 3
+    assert page.locator("#talks-title").count() == 1
+    tp.assert_clean()
 
 
 def test_media_override_ignored_off_localhost(open_talk, talk: Talk, pytestconfig, engine: str):

@@ -7,6 +7,7 @@ import pytest
 
 from talks_build import site, upload
 from talks_build.geometry import Rect
+from talks_build.talkfile import load_talk
 from talks_build.text import clean_text, replace_spaced, title_from_text
 from talks_build.youtube import choose_rect, contrast_ratio
 
@@ -147,6 +148,7 @@ TALK = SimpleNamespace(
     subtitle="Sub",
     speaker="Speaker",
     venue_note="First given somewhere.",
+    collection="",
     updated="2026-10-10",
 )
 
@@ -177,6 +179,25 @@ def test_talks_index_replaces_and_sorts(tmp_path):
         "slug": "demo-talk", "title": TALK.title, "subtitle": "Sub", "speaker": "Speaker",
         "updated": "2026-10-10", "url": "demo-talk/",
     }  # fmt: skip
+
+
+def test_talk_collection_survives_rebuild_and_can_be_removed(tmp_path):
+    config = tmp_path / "talk.yaml"
+    source = (
+        "slug: drops-vs-bubbles\ntitle: Drops-vs-Bubbles\nspeaker: Speaker\n"
+        "updated: 2026-12-15\nmedia_base: https://media.comphy-lab.org/talks/drops-vs-bubbles/\n"
+    )
+    config.write_text(source + "collection: Pinch-Off\n")
+    index = site.update_index(tmp_path, load_talk(config))
+    site.update_index(tmp_path, TALK)
+    first, second = json.loads(index.read_text())
+    assert first["collection"] == "Pinch-Off"
+    assert first["url"] == "drops-vs-bubbles/"
+    assert "collection" not in second
+    config.write_text(source)
+    site.update_index(tmp_path, load_talk(config))
+    first, second = json.loads(index.read_text())
+    assert "collection" not in first
 
 
 def test_clean_text_drops_filenames_and_fixes_ligature():

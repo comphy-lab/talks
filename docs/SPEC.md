@@ -61,6 +61,10 @@ for the authoritative example. Its fields:
 
 - `slug`, `title`, `subtitle`, `speaker`, `venue_note`, `updated`
   (ISO date), `media_base`.
+- `collection` is an optional heading on the talks index. Talks with the same
+  heading appear together, newest first. When collections are present, the
+  remaining talks appear under “Other talks”. Collection names leave the
+  project URLs unchanged.
 - `video.loop: true`: every video loops.
 - `video.spans: auto`: the same source at the same rectangle on consecutive
   click states, and across consecutive slides, is one continuous placement.

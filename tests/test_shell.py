@@ -157,7 +157,7 @@ def open_page(tp: TalkPage, which: str, hash_: str = "") -> None:
         tp.goto(hash_)
     else:
         tp.page.goto(f"{tp.base}/talks/")
-        wait_until(tp.page, "() => document.querySelectorAll('#talk-list > li').length")
+        wait_until(tp.page, "() => document.querySelectorAll('#talk-list .talk-list > li').length")
     # The header metrics depend on the web fonts.
     wait_until(tp.page, "() => document.fonts.status === 'loaded'")
 
