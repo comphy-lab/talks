@@ -1,0 +1,76 @@
+# Human decisions for the holey-sheets talk (see docs/SPEC.md §1.2).
+# Slide content comes from the Keynote HTML export, which is not committed.
+# The 28 shown slides of the Holey Sheets project deck, without skipped
+# slides or presenter notes.
+
+slug: holey-sheets
+collection: Sheet retraction
+title: Holes in sheets
+subtitle: Double-threshold rupture of draining liquid films
+speaker: Vatsal Sanjay
+updated: "2026-12-16"
+media_base: https://media.comphy-lab.org/talks/holey-sheets/
+
+video:
+  loop: true            # every video loops, as in the deck
+  spans: auto           # same source at the same rect on consecutive states/slides = one placement
+  max_scale: 2.0        # encode at most 2x the largest on-slide box
+
+# Slide 3 leaves by Magic Move in the deck; on slide 4 the same bag movie waits
+# for a click, so no video glides (SPEC 1.2) and the web version dissolves.
+
+links:
+  - slide: 4D46F0E4-3778-4F91-92AD-0BEBDFE2A121   # slide 1, first page of the paper
+    rect: [25, 296, 1126, 738]
+    url: https://doi.org/10.1103/bdpw-7mr5
+    label: "Dixit, Zhao, Zaleski, Lohse & Sanjay, Phys. Rev. Lett. 136, 084001 (2026)"
+  - slide: 9488FDD7-48E1-4750-87CA-CFE4E63C0F4A   # slide 20, first page of Taylor & Michael (1973)
+    rect: [31, 571, 725, 501]
+    url: https://doi.org/10.1017/S0022112073002375
+    label: "Taylor & Michael, J. Fluid Mech. 58, 625 (1973)"
+  - slide: C0F6B1B0-A3E7-4820-901A-528D6B33113C   # slide 28, QR code "Contact"
+    rect: [690, 702, 220, 279]
+    url: https://comphy-lab.org/contact-card/
+    label: Contact Vatsal Sanjay
+  - slide: C0F6B1B0-A3E7-4820-901A-528D6B33113C   # slide 28, QR code "Code"
+    rect: [1010, 702, 220, 279]
+    url: https://github.com/comphy-lab/HoleySheet
+    label: Code for the paper (comphy-lab/HoleySheet on GitHub)
+  - slide: C0F6B1B0-A3E7-4820-901A-528D6B33113C   # slide 28, citation line
+    rect: [575, 988, 770, 44]
+    url: https://doi.org/10.1103/bdpw-7mr5
+    label: "Dixit, Zhao, Zaleski, Lohse & Sanjay, Phys. Rev. Lett. 136, 084001 (2026)"
+
+titles:
+  4D46F0E4-3778-4F91-92AD-0BEBDFE2A121: "Holes in sheets: double-threshold rupture of draining liquid films"
+  F0F5304E-94FF-48B2-B17F-9321915720A9: "Coughing as mimicked in the lab"
+  023C2155-2F11-4883-923B-E9D47293BD86: "On the menu for today!"
+  61358ACC-AB27-4DAF-BF9D-797B0CA5554C: "How do holes nucleate in sheets?"
+  87437E47-0FE2-45B1-98DB-4934735924B6: "How to model this breakup?"
+  34D5BED0-C004-47F7-AB66-5AB635F3B580: "Relevance of omnipresent holey sheets"
+  EA804623-1CD7-45F3-99DF-858FF788920D: "How do sheets break?"
+  06CD5668-994A-4A6C-89B0-2CE1801028DE: "Oh–Bo parameter space: two cases"
+  1820BD1C-6217-4FDD-90A3-7CBB31CB9C75: "Oh–Bo parameter space: heal or open"
+  A065A3A9-2C0F-44DE-9067-2D6B3EE2A082: "Is this behavior real?"
+  50F9A531-58F2-43A3-88EB-F8A5E26084F6: "Oh–Bo parameter space"
+  C2B142DB-BD08-43D8-B9F4-2931E3AB259D: "Oh–Bo regime map from simulations"
+  05F9195D-FD5F-4B4F-8144-A4184CB3F35E: "What sets the transitions?"
+  5DC39171-48E1-4AAA-B3BB-5809BF9E8F0D: "Collision time scale"
+  D68F17CC-F3B5-4B2A-A185-A7D0604DB0EA: "Collision vs retraction at small Oh"
+  BF984F97-5DD5-4E42-9810-9B64F744BA2E: "Collision vs retraction at high Oh"
+  AD254761-9329-44EB-A965-207BF23E959B: "Oh–Bo parameter space: the two thresholds"
+  53BB1AF1-C072-44C9-BA5F-E4C54F437E95: "What happens for vanishing driving?"
+  6C4D6287-C328-440B-8E94-4EFA2B9DBF44: "Holes always heal at Bo = 0"
+  9488FDD7-48E1-4750-87CA-CFE4E63C0F4A: "Taylor & Michael’s geometric condition for hole opening"
+  1F161337-4BC7-464C-AC8C-3343CB6EA440: "What if the hole geometry changes?"
+  88D7AAE4-32C1-44A9-8068-EEF5FE717033: "If there is delayed breakup!"
+  FC06C15C-843B-4D79-AE6B-DA96F58EF81C: "Time-controlled rupture"
+  B607886B-2D4E-4F6C-8BB3-5289446A3547: "Initial shape effects at Bo = 0: two cases"
+  7E451490-BE9F-4F0F-9B67-D12DD8217A3A: "Initial shape effects at Bo = 0: heal or open"
+  CACBE9F0-A811-4B1D-840C-2EFCE60CB8D0: "Regime map (Oh–θ/π) at Bo = 0"
+  5BEF2503-45AB-40BB-B8BA-706ECBCCF2F7: "Summary"
+  C0F6B1B0-A3E7-4820-901A-528D6B33113C: "Thank you!"
+
+changelog:
+  - date: "2026-12-16"
+    note: First web version of the Holes in sheets talk.

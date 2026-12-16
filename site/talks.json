@@ -1,5 +1,14 @@
 [
   {
+    "slug": "holey-sheets",
+    "title": "Holes in sheets",
+    "subtitle": "Double-threshold rupture of draining liquid films",
+    "speaker": "Vatsal Sanjay",
+    "updated": "2026-12-16",
+    "url": "holey-sheets/",
+    "collection": "Sheet retraction"
+  },
+  {
     "slug": "drops-vs-bubbles",
     "title": "Drops-vs-Bubbles",
     "subtitle": "Why do polymers draw out a liquid thread when a drop breaks away, yet often leave no air thread when a bubble detaches?",

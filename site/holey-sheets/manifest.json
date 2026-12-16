@@ -1,0 +1,1034 @@
+{
+  "schema": 2,
+  "slug": "holey-sheets",
+  "title": "Holes in sheets",
+  "subtitle": "Double-threshold rupture of draining liquid films",
+  "speaker": "Vatsal Sanjay",
+  "updated": "2026-12-16",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "media_base": "https://media.comphy-lab.org/talks/holey-sheets/",
+  "videos": {
+    "v01": {
+      "src": "2f63349569698866.mp4",
+      "poster": "395ea2f44842d4fe.webp",
+      "width": 596,
+      "height": 458,
+      "duration": 11.733,
+      "credit": null
+    },
+    "v02": {
+      "src": "99a83ee4af01f44f.mp4",
+      "poster": "28f8dba924ce7ed5.webp",
+      "width": 400,
+      "height": 224,
+      "duration": 2.0,
+      "credit": null
+    },
+    "v03": {
+      "src": "88b64c93005403ba.mp4",
+      "poster": "bfc0e82f059bc9d9.webp",
+      "width": 262,
+      "height": 224,
+      "duration": 2.0,
+      "credit": null
+    },
+    "v04": {
+      "src": "da452352f7b8556e.mp4",
+      "poster": "e82176532b80cbd0.webp",
+      "width": 1800,
+      "height": 748,
+      "duration": 4.067,
+      "credit": null
+    },
+    "v05": {
+      "src": "d76d46252eee965d.mp4",
+      "poster": "b37e4c4babb50a9a.webp",
+      "width": 1800,
+      "height": 748,
+      "duration": 4.067,
+      "credit": null
+    },
+    "v06": {
+      "src": "97b617868fc377b7.mp4",
+      "poster": "44f842e03186da5b.webp",
+      "width": 2900,
+      "height": 1206,
+      "duration": 9.436,
+      "credit": null
+    },
+    "v07": {
+      "src": "f5624b4a68d8e746.mp4",
+      "poster": "6ef8f2e0117ecef3.webp",
+      "width": 1800,
+      "height": 972,
+      "duration": 1.766,
+      "credit": null
+    },
+    "v08": {
+      "src": "55acbbaa20418808.mp4",
+      "poster": "472bc32af9fe79e0.webp",
+      "width": 1800,
+      "height": 972,
+      "duration": 1.8,
+      "credit": null
+    },
+    "v09": {
+      "src": "d8de734c915c6e55.mp4",
+      "poster": "f839efe621faec98.webp",
+      "width": 1800,
+      "height": 748,
+      "duration": 4.2,
+      "credit": null
+    },
+    "v10": {
+      "src": "4168c9c71d7648fd.mp4",
+      "poster": "4502c5122908b503.webp",
+      "width": 1800,
+      "height": 748,
+      "duration": 7.467,
+      "credit": null
+    }
+  },
+  "youtube": {},
+  "slides": [
+    {
+      "id": "4D46F0E4-3778-4F91-92AD-0BEBDFE2A121",
+      "n": 1,
+      "title": "Holes in sheets: double-threshold rupture of draining liquid films",
+      "text": "Holes in sheets: double-threshold rupture of draining liquid films. The first page of the paper, with portraits of the co-authors Ayush Dixit, Chunheng Zhao, Stéphane Zaleski and Detlef Lohse. A. K. Dixit, C. Zhao, S. Zaleski, D. Lohse & V. Sanjay, Phys. Rev. Lett. 136, 084001 (2026), doi:10.1103/bdpw-7mr5.",
+      "states": [
+        {
+          "image": "5eb81a0a7340a6b4.webp",
+          "overlay": null,
+          "image2x": "f9a9a915a5ec6823.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            25,
+            296,
+            1126,
+            738
+          ],
+          "url": "https://doi.org/10.1103/bdpw-7mr5",
+          "label": "Dixit, Zhao, Zaleski, Lohse & Sanjay, Phys. Rev. Lett. 136, 084001 (2026)"
+        }
+      ]
+    },
+    {
+      "id": "F0F5304E-94FF-48B2-B17F-9321915720A9",
+      "n": 2,
+      "title": "Coughing as mimicked in the lab",
+      "text": "Coughing as mimicked in the lab. A schematic of droplet formation in the respiratory tract: shear-induced surface-wave instability in the airway lining fluid, the oral cavity mode, and bronchiolar film rupture. Next to it, a cough-machine movie in which an air flow deforms a thin liquid film. Schematic: J. Wei & Y. Li, Am. J. Infect. Control 44, S102 (2016). Movie: Kant, Pairetti, Saade, Popinet, Zaleski & Lohse, Phys. Rev. Fluids 8, 074802 (2023).",
+      "states": [
+        {
+          "image": "333910ddb47311e6.webp",
+          "overlay": null,
+          "image2x": "f65214687dd33477.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "0df855fcb7f86966.webp",
+          "overlay": null,
+          "image2x": "4a2fdc6a839d8fd4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                769,
+                256,
+                799,
+                614
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "023C2155-2F11-4883-923B-E9D47293BD86",
+      "n": 3,
+      "title": "On the menu for today!",
+      "text": "On the menu for today! A liquid bag blown from the film in the cough machine; arrows point to where its thin film perforates. Kant, Pairetti, Saade, Popinet, Zaleski & Lohse, Phys. Rev. Fluids 8, 074802 (2023).",
+      "states": [
+        {
+          "image": "e0336c6fcf878a3f.webp",
+          "overlay": null,
+          "image2x": "1d7ecfe1b3b19c71.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "157bf4ed2216f451.webp",
+          "overlay": "2dc462ce3bd46ac7.webp",
+          "image2x": "6c8a5ecde7718c75.webp",
+          "overlay2x": "476dcdf3e6b3cf99.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                550,
+                375,
+                820,
+                459
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61358ACC-AB27-4DAF-BF9D-797B0CA5554C",
+      "n": 4,
+      "title": "How do holes nucleate in sheets?",
+      "text": "How do holes nucleate in sheets? Thermal fluctuations; van der Waals forces; piercing by a sharp object; hydrophobic particles or bubbles; chemical and temperature inhomogeneities. Thermal fluctuations and van der Waals forces are crossed out: they act at nanometric thicknesses, far below the thickness of these films. Image: Kant et al., Phys. Rev. Fluids 8, 074802 (2023). Lohse & Villermaux, Proc. Natl. Acad. Sci. 117, 18912 (2020).",
+      "states": [
+        {
+          "image": "0520fe2f83102410.webp",
+          "overlay": null,
+          "image2x": "0e59ddb7ef322dd4.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "18384c3d011945ef.webp",
+          "overlay": null,
+          "image2x": "4d919ac26a315a76.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "fe3731ec35b623ed.webp",
+          "overlay": null,
+          "image2x": "c9f651fc17f92818.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9ee83ce56857984b.webp",
+          "overlay": null,
+          "image2x": "c6c97566a27d2cf7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "96d31e7791f74dd6.webp",
+          "overlay": "e30a381c685c49d5.webp",
+          "image2x": "c2c521cffa563510.webp",
+          "overlay2x": "3181d9ff4d7df1a1.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                30,
+                379,
+                820,
+                459
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87437E47-0FE2-45B1-98DB-4934735924B6",
+      "n": 5,
+      "title": "How to model this breakup?",
+      "text": "How to model this breakup? A small region of the bag film becomes a liquid sheet of density ρ and viscosity η with an entrained gas bubble of radius R0 (gas density ρg, gas viscosity ηg, surface tension γ), offset from the mid-plane by χ. A straining flow u = ωr, v = −2ωz drains the sheet. Parameters: Oh = η/√(ρR0γ), Bo = ρω²R0³/γ and the asymmetry χ/R0, with ρg/ρ = 10⁻³ and Oh_g = ηg/√(ρR0γ) = 2 × 10⁻⁵. Movie: Kant et al., Phys. Rev. Fluids 8, 074802 (2023). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "a2580b0b9a6f6ac7.webp",
+          "overlay": "324ddcbd870603c3.webp",
+          "image2x": "85511888f7e72bd0.webp",
+          "overlay2x": "a7c8ffca3e6206f2.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                287,
+                257,
+                537,
+                459
+              ]
+            }
+          ]
+        },
+        {
+          "image": "4e8640c82c5bf9ba.webp",
+          "overlay": "324ddcbd870603c3.webp",
+          "image2x": "6d85763773872a45.webp",
+          "overlay2x": "a7c8ffca3e6206f2.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                287,
+                257,
+                537,
+                459
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34D5BED0-C004-47F7-AB66-5AB635F3B580",
+      "n": 6,
+      "title": "Relevance of omnipresent holey sheets",
+      "text": "Relevance of omnipresent holey sheets. Applications on a map of dimensionless viscosity Oh against dimensionless driving Bo: coughing and sneezing, respiratory drop impact, inkjet, spray cleaning, pesticide spray, rain, and Leidenfrost drop impact. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "bf9981bd9bb04682.webp",
+          "overlay": null,
+          "image2x": "957e1e8c246bb293.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "EA804623-1CD7-45F3-99DF-858FF788920D",
+      "n": 7,
+      "title": "How do sheets break?",
+      "text": "How do sheets break?",
+      "states": [
+        {
+          "image": "f508eb11d7cbfdf4.webp",
+          "overlay": null,
+          "image2x": "949bdc6d00b8859b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "06CD5668-994A-4A6C-89B0-2CE1801028DE",
+      "n": 8,
+      "title": "Oh–Bo parameter space: two cases",
+      "text": "Oh–Bo parameter space. Two cases at Oh = 10⁻²: Bo = 10⁻² and Bo = 10⁻¹. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "cef654bdd104bb1f.webp",
+          "overlay": null,
+          "image2x": "8aaa327615e71680.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7ef4feeeca935a9b.webp",
+          "overlay": null,
+          "image2x": "74bb52aeb0874488.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "1820BD1C-6217-4FDD-90A3-7CBB31CB9C75",
+      "n": 9,
+      "title": "Oh–Bo parameter space: heal or open",
+      "text": "Oh–Bo parameter space. Simulations of the two cases at Oh = 10⁻²: at Bo = 10⁻² the cavity collapses and the sheet heals; at Bo = 10⁻¹ the sheet opens into a hole. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "851e89a6a434291d.webp",
+          "overlay": null,
+          "image2x": "638e2b6b9d886574.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "718554f9fb05204d.webp",
+          "overlay": null,
+          "image2x": "e9839e3ee4f29bef.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v04",
+              "rect": [
+                975,
+                184,
+                900,
+                374
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                975,
+                606,
+                900,
+                375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A065A3A9-2C0F-44DE-9067-2D6B3EE2A082",
+      "n": 10,
+      "title": "Is this behavior real?",
+      "text": "Is this behavior real? High-speed images of a pesticide spray sheet: ripples and dot-like structures at T = 0.5 ms, and a perforation at T = 1.0 ms. C. Gong, D. Li & C. Kang, Pest Manag. Sci. 78, 5347 (2022). Bo = ρω²R0³/γ and Oh = η/√(ρR0γ).",
+      "states": [
+        {
+          "image": "d55f5ae11465dc61.webp",
+          "overlay": null,
+          "image2x": "b75d7be740ffcc31.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "50F9A531-58F2-43A3-88EB-F8A5E26084F6",
+      "n": 11,
+      "title": "Oh–Bo parameter space",
+      "text": "Oh–Bo parameter space. Empty axes: Oh from 10⁻³ to 10, Bo from 10⁻⁷ to 1. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "34db8480b65e2b03.webp",
+          "overlay": null,
+          "image2x": "3961331fab7d69fe.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "C2B142DB-BD08-43D8-B9F4-2931E3AB259D",
+      "n": 12,
+      "title": "Oh–Bo regime map from simulations",
+      "text": "Oh–Bo regime map from simulations. Simulations over Oh from 10⁻³ to 10 and Bo from 10⁻⁷ to 1 divide the map into a region where the sheet heals and a region where it opens; markers trace the boundary. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "f154cd052bcb4042.webp",
+          "overlay": null,
+          "image2x": "f7ceba25babd5667.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "05F9195D-FD5F-4B4F-8144-A4184CB3F35E",
+      "n": 13,
+      "title": "What sets the transitions?",
+      "text": "What sets the transitions?",
+      "states": [
+        {
+          "image": "49b6dbc414aa9b34.webp",
+          "overlay": null,
+          "image2x": "1957a4cf9b7e0dff.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5DC39171-48E1-4AAA-B3BB-5809BF9E8F0D",
+      "n": 14,
+      "title": "Collision time scale",
+      "text": "Collision time scale. The collapsing cavity's walls collide after a time tc. Small Oh: γ/R0 ∼ ρU0², so tc ∼ √(ρR0³/γ). Large Oh: γ/R0 ∼ ηU0/R0, so tc ∼ ηR0/γ. Simulated tc/τγ for Bo/Boc(Oh) = 0, 0.1, 0.5 and 0.9 follows the inertial scaling below Oh ≈ 0.1 and the viscous scaling above it. Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "7ef0519e3e7d4155.webp",
+          "overlay": null,
+          "image2x": "00844e723d4485ef.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a2ee7b01015866c8.webp",
+          "overlay": null,
+          "image2x": "557e9c25379676b3.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "abcd73418507fb0a.webp",
+          "overlay": null,
+          "image2x": "4a0378d905894160.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4336abc779d148d1.webp",
+          "overlay": null,
+          "image2x": "5171cea4ee5f9cfd.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "000477dc2e88dfcc.webp",
+          "overlay": null,
+          "image2x": "712d1de210e05e75.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D68F17CC-F3B5-4B2A-A185-A7D0604DB0EA",
+      "n": 15,
+      "title": "Collision vs retraction at small Oh",
+      "text": "Collision vs retraction at small Oh. Collision time scale ∼ retraction time scale of the tip: √(ρR0³/γ) ∼ 1/ω, so ρω²R0³/γ = k, that is Bo = k. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "4a00ac61eddb3fff.webp",
+          "overlay": null,
+          "image2x": "5dc0e0dde3febf51.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "63b5d24ac1bdd0bd.webp",
+          "overlay": null,
+          "image2x": "a497618d87902998.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "45ce1035350cecad.webp",
+          "overlay": null,
+          "image2x": "bb40930c3837c45f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "BF984F97-5DD5-4E42-9810-9B64F744BA2E",
+      "n": 16,
+      "title": "Collision vs retraction at high Oh",
+      "text": "Collision vs retraction at high Oh. Collision time scale ∼ retraction time scale of the tip: ηR0/γ ∼ 1/ω, so ηR0ω/γ ∼ 1 and Oh ∼ Bo^(−1/2), that is Oh Bo^(1/2) = k. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "62626c71210f9311.webp",
+          "overlay": null,
+          "image2x": "3bebd237290f27a0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7ffeb0c075d7273b.webp",
+          "overlay": null,
+          "image2x": "0fdbee8849a1b5eb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a0f3d68b09c06675.webp",
+          "overlay": null,
+          "image2x": "334c3109b6b09f69.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "71137024d5367705.webp",
+          "overlay": null,
+          "image2x": "2c2888af21d5f847.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "AD254761-9329-44EB-A965-207BF23E959B",
+      "n": 17,
+      "title": "Oh–Bo parameter space: the two thresholds",
+      "text": "Oh–Bo parameter space. The boundary between healing and opening follows Oh ∼ Bo^(−1/2) at larger Oh and Bo = constant at smaller Oh. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "ac1b4666c09b849d.webp",
+          "overlay": null,
+          "image2x": "144f3c8734c968d6.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "befc5e0de528ff81.webp",
+          "overlay": null,
+          "image2x": "60b1ce1f630caf3c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "53BB1AF1-C072-44C9-BA5F-E4C54F437E95",
+      "n": 18,
+      "title": "What happens for vanishing driving?",
+      "text": "What happens for vanishing driving? Oh_c ∼ 1/√Bo.",
+      "states": [
+        {
+          "image": "2b223665119e7f5c.webp",
+          "overlay": null,
+          "image2x": "7c5fb1c6501c110d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "6C4D6287-C328-440B-8E94-4EFA2B9DBF44",
+      "n": 19,
+      "title": "Holes always heal at Bo = 0",
+      "text": "Holes always heal at Bo = 0. A simulation without driving: the cavity collapses and the sheet heals. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "d734bc8976edad44.webp",
+          "overlay": null,
+          "image2x": "4328772b428b4ad8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "6dd6362548e71165.webp",
+          "overlay": null,
+          "image2x": "50911f3f4dee13eb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v06",
+              "rect": [
+                235,
+                254,
+                1450,
+                603
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9488FDD7-48E1-4750-87CA-CFE4E63C0F4A",
+      "n": 20,
+      "title": "Taylor & Michael’s geometric condition for hole opening",
+      "text": "Taylor & Michael's geometric condition for hole opening. A hole of radius R in a sheet of thickness h0 changes the surface energy by ΔG/(γh0²) = −π + π²(R/h0) − 2π(R/h0)². The hole opens if the outer radius satisfies R/h0 > π/4, that is if the inner radius satisfies Rh/h0 > π/4 − 1/2 ≈ 0.29. Not included: dynamic effects. G. I. Taylor & D. H. Michael, On making holes in a sheet of fluid, J. Fluid Mech. 58, 625 (1973). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "e031c41a6cec6f91.webp",
+          "overlay": null,
+          "image2x": "6d17a6b309c95fd9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "0b928bf2b99bc027.webp",
+          "overlay": null,
+          "image2x": "893c4e7a439e6564.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7c84f9afbbaab1c7.webp",
+          "overlay": null,
+          "image2x": "88bdb2af40d38162.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "58ba81743560aa71.webp",
+          "overlay": null,
+          "image2x": "d5fc0b6182ee8544.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            31,
+            571,
+            725,
+            501
+          ],
+          "url": "https://doi.org/10.1017/S0022112073002375",
+          "label": "Taylor & Michael, J. Fluid Mech. 58, 625 (1973)"
+        }
+      ]
+    },
+    {
+      "id": "1F161337-4BC7-464C-AC8C-3343CB6EA440",
+      "n": 21,
+      "title": "What if the hole geometry changes?",
+      "text": "What if the hole geometry changes?",
+      "states": [
+        {
+          "image": "06aed58a49a99709.webp",
+          "overlay": null,
+          "image2x": "5393fc7fde4c288b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "88D7AAE4-32C1-44A9-8068-EEF5FE717033",
+      "n": 22,
+      "title": "If there is delayed breakup!",
+      "text": "If there is delayed breakup! A simulation at Oh = 0.1 and Bo = 0.1: the bubble stays trapped while the sheet drains around it. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "9da382ae78a1fbcd.webp",
+          "overlay": null,
+          "image2x": "5b6363ebefd01ef0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9da382ae78a1fbcd.webp",
+          "overlay": null,
+          "image2x": "5b6363ebefd01ef0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                0,
+                356,
+                900,
+                486
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FC06C15C-843B-4D79-AE6B-DA96F58EF81C",
+      "n": 23,
+      "title": "Time-controlled rupture",
+      "text": "Time-controlled rupture. At Oh = 0.1 and Bo = 0.1, the trapped bubble next to the same case with the bubble ruptured at t_r/τγ = 6: the sheet then opens. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "e5550870a81f3b02.webp",
+          "overlay": null,
+          "image2x": "1839250c261413c1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e5550870a81f3b02.webp",
+          "overlay": null,
+          "image2x": "1839250c261413c1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                0,
+                356,
+                900,
+                486
+              ]
+            }
+          ]
+        },
+        {
+          "image": "ec6370e712e66717.webp",
+          "overlay": null,
+          "image2x": "4afede908a4be87a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                0,
+                356,
+                900,
+                486
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                971,
+                356,
+                900,
+                486
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B607886B-2D4E-4F6C-8BB3-5289446A3547",
+      "n": 24,
+      "title": "Initial shape effects at Bo = 0: two cases",
+      "text": "Initial shape effects at Bo = 0. Two initial hole shapes at Oh = 0.1, marked on an Oh–θ/π map; θ is the angle that sets the shape of the initial hole. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "176bb9dea6d97e6c.webp",
+          "overlay": null,
+          "image2x": "5aaa1535d4fdc34d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4deb5977b2f437d4.webp",
+          "overlay": null,
+          "image2x": "6057019868150a23.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7E451490-BE9F-4F0F-9B67-D12DD8217A3A",
+      "n": 25,
+      "title": "Initial shape effects at Bo = 0: heal or open",
+      "text": "Initial shape effects at Bo = 0. Simulations of the two shapes at Oh = 0.1: at the smaller θ/π the sheet heals; at the larger θ/π it opens. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "91e1e057d1854bd8.webp",
+          "overlay": null,
+          "image2x": "4b88daf60dae6acb.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "91e1e057d1854bd8.webp",
+          "overlay": null,
+          "image2x": "4b88daf60dae6acb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                1005,
+                170,
+                900,
+                375
+              ]
+            }
+          ]
+        },
+        {
+          "image": "91e1e057d1854bd8.webp",
+          "overlay": null,
+          "image2x": "4b88daf60dae6acb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                1005,
+                170,
+                900,
+                375
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v10",
+              "rect": [
+                1005,
+                567,
+                900,
+                375
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CACBE9F0-A811-4B1D-840C-2EFCE60CB8D0",
+      "n": 26,
+      "title": "Regime map (Oh–θ/π) at Bo = 0",
+      "text": "Regime map (Oh–θ/π) at Bo = 0. Simulations over Oh from 10⁻³ to 10² and θ/π from 0.05 to 0.25 separate healing from opening. Near the transition at high Oh, a hole of inner radius Rh in a sheet of thickness h0 opens if Taylor and Michael's criterion holds: Rh/h0 > π/4 − 1/2 ≈ 0.29, for vanishing inertia (Oh ≫ 1). Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "a6be0e0eca2a01ea.webp",
+          "overlay": null,
+          "image2x": "99eacfbb69078e6b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "c10253f2e88de527.webp",
+          "overlay": null,
+          "image2x": "5d85cc9668059cbc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5cf0d10f2b8fad6f.webp",
+          "overlay": null,
+          "image2x": "013e0f2b08a4aac8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5BEF2503-45AB-40BB-B8BA-706ECBCCF2F7",
+      "n": 27,
+      "title": "Summary",
+      "text": "Summary. Two thresholds decide whether a sheet heals or opens. With vanishing driving, the Oh–θ/π map at Bo = 0. With vanishing viscosity, the Oh–Bo map: Oh ∼ Bo^(−1/2), then Bo = constant. Bo = ρω²R0³/γ and Oh = η/√(ρR0γ). Dixit et al., Phys. Rev. Lett. 136, 084001 (2026).",
+      "states": [
+        {
+          "image": "fb81cd11028cf68b.webp",
+          "overlay": null,
+          "image2x": "9277947a21027cc5.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "78569f261eaf4f17.webp",
+          "overlay": null,
+          "image2x": "f3c31691c7c2c40b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "57380b4b4ddf0126.webp",
+          "overlay": null,
+          "image2x": "69aa2c2320a7c973.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "C0F6B1B0-A3E7-4820-901A-528D6B33113C",
+      "n": 28,
+      "title": "Thank you!",
+      "text": "Thank you! A simulation frame at t/τγ = 2.9, with the sheet opened into a hole. Links: contact card and the paper's code repository, github.com/comphy-lab/HoleySheet. A. K. Dixit, C. Zhao, S. Zaleski, D. Lohse & V. Sanjay, Phys. Rev. Lett. 136, 084001 (2026), doi:10.1103/bdpw-7mr5.",
+      "states": [
+        {
+          "image": "4eb2979a505faf9b.webp",
+          "overlay": null,
+          "image2x": "36fc9975f3bd2013.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            690,
+            702,
+            220,
+            279
+          ],
+          "url": "https://comphy-lab.org/contact-card/",
+          "label": "Contact Vatsal Sanjay"
+        },
+        {
+          "rect": [
+            1010,
+            702,
+            220,
+            279
+          ],
+          "url": "https://github.com/comphy-lab/HoleySheet",
+          "label": "Code for the paper (comphy-lab/HoleySheet on GitHub)"
+        },
+        {
+          "rect": [
+            575,
+            988,
+            770,
+            44
+          ],
+          "url": "https://doi.org/10.1103/bdpw-7mr5",
+          "label": "Dixit, Zhao, Zaleski, Lohse & Sanjay, Phys. Rev. Lett. 136, 084001 (2026)"
+        }
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-16",
+      "note": "First web version of the Holes in sheets talk."
+    }
+  ]
+}
