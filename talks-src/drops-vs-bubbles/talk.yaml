@@ -14,19 +14,19 @@ video:
 links:
   - slide: 8902EB76-3097-419B-B1AD-20A5E87CEEF6
     rect: [20, 636, 337, 436]
-    url: https://qrco.de/beQCcR
+    url: https://comphy-lab.org/contact-card/
     label: Contact Vatsal Sanjay
   - slide: 7FFCF85A-EA84-4648-9F64-24520D52B6AE
     rect: [653, 191, 610, 610]
-    url: https://qrco.de/bf8a0K
+    url: https://comphy-lab.org/qr-codes/github-profiles/
     label: GitHub profiles
   - slide: 246A9D38-4403-4C22-BC1F-BF631659960C
     rect: [31, 690, 297, 385]
-    url: https://qrco.de/beQCcR
+    url: https://comphy-lab.org/contact-card/
     label: Contact Vatsal Sanjay
   - slide: 246A9D38-4403-4C22-BC1F-BF631659960C
     rect: [1592, 690, 298, 385]
-    url: https://qrco.de/bf8a0K
+    url: https://comphy-lab.org/qr-codes/github-profiles/
     label: GitHub profiles
 
 titles:
