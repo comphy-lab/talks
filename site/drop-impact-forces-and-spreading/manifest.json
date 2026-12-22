@@ -1,0 +1,1863 @@
+{
+  "schema": 2,
+  "slug": "drop-impact-forces-and-spreading",
+  "title": "Drop impact: forces and maximum spreading",
+  "subtitle": "How hard a drop hits a surface and how far it spreads, from one energy balance",
+  "speaker": "Vatsal Sanjay",
+  "updated": "2026-12-22",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "media_base": "https://media.comphy-lab.org/talks/drop-impact-forces-and-spreading/",
+  "videos": {
+    "v01": {
+      "src": "8bbdad95e3a31788.mp4",
+      "poster": "5c2c8d443c84a141.webp",
+      "width": 352,
+      "height": 288,
+      "duration": 18.95,
+      "credit": null
+    },
+    "v02": {
+      "src": "57ee923ccd06bcff.mp4",
+      "poster": "5642ecd77b56ca8c.webp",
+      "width": 768,
+      "height": 296,
+      "duration": 24.633,
+      "credit": null
+    },
+    "v03": {
+      "src": "95b36c50075d84f9.mp4",
+      "poster": "503b42290a4e01ce.webp",
+      "width": 2480,
+      "height": 794,
+      "duration": 7.4,
+      "credit": null
+    },
+    "v04": {
+      "src": "38cb9c7ba7d6d8e2.mp4",
+      "poster": "f79f95ba304dbbdb.webp",
+      "width": 1122,
+      "height": 714,
+      "duration": 3.9,
+      "credit": null
+    },
+    "v05": {
+      "src": "f51d73a9bf135659.mp4",
+      "poster": "1490c5161ff9c107.webp",
+      "width": 1508,
+      "height": 818,
+      "duration": 3.567,
+      "credit": null
+    },
+    "v06": {
+      "src": "4e18c232115c9c0a.mp4",
+      "poster": "0da8d8bb732a3bfc.webp",
+      "width": 1122,
+      "height": 714,
+      "duration": 10.7,
+      "credit": null
+    },
+    "v07": {
+      "src": "913a9665c1addf68.mp4",
+      "poster": "e714c54266d339ee.webp",
+      "width": 1140,
+      "height": 724,
+      "duration": 5.067,
+      "credit": null
+    },
+    "v08": {
+      "src": "c31bb908c95965b0.mp4",
+      "poster": "f00fefa487645b27.webp",
+      "width": 518,
+      "height": 900,
+      "duration": 0.7,
+      "credit": null
+    },
+    "v09": {
+      "src": "5972dcb3ec664fd4.mp4",
+      "poster": "9e22279f817339f9.webp",
+      "width": 518,
+      "height": 900,
+      "duration": 5.8,
+      "credit": null
+    },
+    "v10": {
+      "src": "3a76257fbcccd3a1.mp4",
+      "poster": "9e22279f817339f9.webp",
+      "width": 518,
+      "height": 900,
+      "duration": 4.934,
+      "credit": null
+    }
+  },
+  "youtube": {},
+  "slides": [
+    {
+      "id": "59BFD4D1-3B3D-4363-8758-5E34EC182EA8",
+      "n": 1,
+      "title": "The unifying theory of scaling in drop impact: forces and maximum spreading diameter",
+      "text": "The unifying theory of scaling in drop impact: forces & maximum spreading diameter. Vatsal Sanjay & Detlef Lohse. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). https://doi.org/10.1103/PhysRevLett.134.104003",
+      "states": [
+        {
+          "image": "40a60024ee04d6ba.webp",
+          "overlay": null,
+          "image2x": "9f495c398a652f09.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            1380,
+            565,
+            449,
+            32
+          ],
+          "url": "https://doi.org/10.1103/PhysRevLett.134.104003",
+          "label": "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+        }
+      ]
+    },
+    {
+      "id": "03A9C6EE-CB09-4F23-9D7C-B927F29455FB",
+      "n": 2,
+      "title": "Drop impact on non-wetting surfaces",
+      "text": "Drop impact on non-wetting surfaces. Two high-speed videos: a drop hitting a surface at low velocity and at high velocity. Key questions: What is the maximum spread of an impacting drop? What is the force exerted by the drop on the surface? P. Tsai, S. Pacheco, C. Pirat, L. Lefferts & D. Lohse, Langmuir 25, 12293 (2009).",
+      "states": [
+        {
+          "image": "293ea15acdd6e3a6.webp",
+          "overlay": "e72a829e970aa0eb.webp",
+          "image2x": "921bad29885b8d83.webp",
+          "overlay2x": "aea1183652160dbf.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                100,
+                157,
+                584,
+                668
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                813,
+                247,
+                1024,
+                395
+              ]
+            }
+          ]
+        },
+        {
+          "image": "9b77df03eed85be6.webp",
+          "overlay": "3e43964c658f44c8.webp",
+          "image2x": "6965543f70c73fd7.webp",
+          "overlay2x": "da4320c974146e48.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                100,
+                157,
+                584,
+                668
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                813,
+                247,
+                1024,
+                395
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04363B5C-9B8A-4031-BC69-61B915A29FF6",
+      "n": 3,
+      "title": "Drop impact: control and response parameters",
+      "text": "Drop impact. A drop of diameter D0, density ρ, viscosity η and surface tension γ falls at V0 onto a non-wetting surface. Control parameters: Oh = η/√(ργD0), We = ρV0²D0/γ. Response parameters: maximum spreading diameter Dmax and maximum impact force Fmax.",
+      "states": [
+        {
+          "image": "6b426a639d3ff1b1.webp",
+          "overlay": null,
+          "image2x": "2c4ff938507b66fa.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5446a382ae0dc116.webp",
+          "overlay": null,
+          "image2x": "cc800ffd5ebc1b3e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "3EFC3A38-04C0-49A8-A1FE-FB96AD4455DB",
+      "n": 4,
+      "title": "Computational Multiphase Physics Lab",
+      "text": "Computational Multiphase Physics Lab. Code and team profiles: comphy-lab.org/qr-codes/github-profiles. Numerics: Basilisk C, Cauchy momentum + VoF, Stéphane Popinet & collaborators. #ilovefs",
+      "states": [
+        {
+          "image": "f3686c3386366b69.webp",
+          "overlay": null,
+          "image2x": "2d499e6c129d5836.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            360,
+            429,
+            783,
+            105
+          ],
+          "url": "https://comphy-lab.org/qr-codes/github-profiles/",
+          "label": "GitHub profiles of the lab members"
+        }
+      ]
+    },
+    {
+      "id": "546ED97B-96F7-41A5-B708-90CBE719682C",
+      "n": 5,
+      "title": "Typical result for an impacting drop",
+      "text": "Typical result for impacting drop. Experiment and simulation side by side at Oh = 0.0025, We = 40, with the force F in mN against time t in ms from both: close agreement. B. Zhang, V. Sanjay, S. Shi, Y. Zhao, C. Lv, X.-Q. Feng & D. Lohse, Phys. Rev. Lett. 129, 104501 (2022).",
+      "states": [
+        {
+          "image": "f94678ddd480c969.webp",
+          "overlay": "82bb7e2957da9cc3.webp",
+          "image2x": "0c33b6a39e379562.webp",
+          "overlay2x": "669519883c88a1e5.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                -165,
+                110,
+                2250,
+                720
+              ]
+            }
+          ]
+        },
+        {
+          "image": "5a88c9f4a96d25e9.webp",
+          "overlay": "78b2da4d912ba8a0.webp",
+          "image2x": "f9c72a31ecc24209.webp",
+          "overlay2x": "2ed3e9932a148a98.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                -165,
+                110,
+                2250,
+                720
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            2,
+            989,
+            231,
+            52
+          ],
+          "url": "https://doi.org/10.1103/PhysRevLett.134.104003",
+          "label": "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+        }
+      ]
+    },
+    {
+      "id": "FE4AD292-6B03-4299-899E-ED43BB6A7449",
+      "n": 6,
+      "title": "Relevance of omnipresent impacting drops",
+      "text": "Relevance of omnipresent impacting drops. Applications in the plane of Oh against We: rain, ocean spray, agriculture spray, spray cleaning, inkjet printing, respiratory drops, laser induced forward transfer and planetary impacts. Oh = η/√(ργD0), We = ρV0²D0/γ. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "5ca558363207b739.webp",
+          "overlay": null,
+          "image2x": "4437849bce5b2438.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            1414,
+            739,
+            412,
+            30
+          ],
+          "url": "https://doi.org/10.1103/PhysRevLett.134.104003",
+          "label": "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+        }
+      ]
+    },
+    {
+      "id": "5BDA459A-2BEA-4CB2-A8D4-19ED7E6F0F35",
+      "n": 7,
+      "title": "We must explore the entire phase space",
+      "text": "We must explore the entire phase space. Simulated points fill the plane of Oh = η/√(ργD0), 0.001 to 100, against We = ρV0²D0/γ, 1 to 1000, coloured by Re = V0D0/ν from 0.01 to 30000, with ν = η/ρ. Key questions: Fmax(We, Oh)? Dmax(We, Oh)?",
+      "states": [
+        {
+          "image": "660f9a132e7d4e6f.webp",
+          "overlay": null,
+          "image2x": "97a6f28fbc3f795d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "2e84f36fbb1ccf32.webp",
+          "overlay": null,
+          "image2x": "33e34ea587cd7a85.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "48F89CC4-E3C4-4A91-B304-A356AED55660",
+      "n": 8,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. The plane of the Ohnesorge number Oh = η/√(ργD0), 0.001 to 100, against the Weber number We = ρV0²D0/γ, 1 to 1000, filled with simulated points; four are marked. A simulation of the impact at We ≈ 4, Oh = 0.01. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "478248a6b14f2fbb.webp",
+          "overlay": "bded23177a413c3d.webp",
+          "image2x": "64260271b4bc673c.webp",
+          "overlay2x": "3bd28a90614efdc2.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v04",
+              "rect": [
+                29,
+                750,
+                561,
+                357
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C95EEFC8-EC0E-45A9-8C73-60C729841FFE",
+      "n": 9,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. The plane of the Ohnesorge number Oh = η/√(ργD0), 0.001 to 100, against the Weber number We = ρV0²D0/γ, 1 to 1000, filled with simulated points; four are marked. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "2f20e71ca3bcef03.webp",
+          "overlay": null,
+          "image2x": "a15b105d47213063.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D0C1112C-E9FE-45E1-B599-98F575186C6D",
+      "n": 10,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. A simulation of the impact at We = 200, Oh = 0.01. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "2cdef2efc6b46f66.webp",
+          "overlay": "9a50bdc7cb6669c6.webp",
+          "image2x": "1431305bc04b9969.webp",
+          "overlay2x": "99eb02824f1cc64d.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                946,
+                732,
+                918,
+                498
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DED400DD-A5F3-46D9-92B7-B5BD509B40F9",
+      "n": 11,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). Snapshots at We = 200, Oh = 0.01, at the same two times: a thin sheet with a rim at maximum spread. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "b03b7c0c9e30d891.webp",
+          "overlay": null,
+          "image2x": "a15a27c51d1d38e1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "BDAA0EE5-1244-4CDF-92D1-C2B636F096EF",
+      "n": 12,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. A simulation of the impact at We = 200, Oh = 1. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). Snapshots at We = 200, Oh = 0.01, at the same two times: a thin sheet with a rim at maximum spread. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "cea93bc5dca088af.webp",
+          "overlay": "45e5af8f0d4cf56e.webp",
+          "image2x": "48ff16464b7d533f.webp",
+          "overlay2x": "8cdae769323d7f1e.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v06",
+              "rect": [
+                1325,
+                222,
+                561,
+                358
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6F979A48-1E61-48C0-971B-82B91286398E",
+      "n": 13,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). Snapshots at We = 200, Oh = 0.01, at the same two times: a thin sheet with a rim at maximum spread. Snapshots at We = 200, Oh = 1, at the same two times. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "2a6654a2bbc45931.webp",
+          "overlay": null,
+          "image2x": "df24d762bc653453.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "78B5BCD3-4258-46AE-B220-3AB51039E92B",
+      "n": 14,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. A simulation of the impact at We ≈ 5, Oh ≈ 4. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). Snapshots at We = 200, Oh = 0.01, at the same two times: a thin sheet with a rim at maximum spread. Snapshots at We = 200, Oh = 1, at the same two times. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "6e2d2aada88be1e8.webp",
+          "overlay": "f0f8e8bff3d02065.webp",
+          "image2x": "08f74482f903fc44.webp",
+          "overlay2x": "3a63cc8885e207de.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                25,
+                180,
+                570,
+                363
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BC06EC6C-6114-4AE9-968F-B5BD759928F1",
+      "n": 15,
+      "title": "At different extremes of the phase space",
+      "text": "At different extremes of the phase space. Snapshots at We ≈ 4, Oh = 0.01, at the times of maximum force, t(F = Fmax), and maximum spread, t(D = Dmax). Snapshots at We = 200, Oh = 0.01, at the same two times: a thin sheet with a rim at maximum spread. Snapshots at We = 200, Oh = 1, at the same two times. Snapshots at We ≈ 5, Oh ≈ 4, at the same two times: the drop barely spreads. In each picture, left: dissipation rate log10(ζν/(V0³/D0)) from −3 to 1, with ζν = 2ν(D:D); right: velocity magnitude ‖v‖/V0 from 0 to 1.",
+      "states": [
+        {
+          "image": "eccb0b3b8a284547.webp",
+          "overlay": null,
+          "image2x": "9f46c4a017855254.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D95F3C64-937E-4C1D-83F7-970E8A74BD47",
+      "n": 16,
+      "title": "Empirical fit to bridge the inertial and viscous limits",
+      "text": "Empirical fit to bridge “inertial” and “viscous” limits. Dmax/D0 = a0 Re^(1/5) P^(1/2)/(a1 + P^(1/2)). Rescaled spread (Dmax/D0) Re^(−1/5) against P = We Re^(−2/5). Re = √We/Oh, Oh = η/√(ργD0), We = ρV0²D0/γ. The simulations at Oh = 0.0025 follow the fit. J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); N. Laan, K. G. de Bruin, D. Bartolo, C. Josserand & D. Bonn, Phys. Rev. Applied 2, 044018 (2014).",
+      "states": [
+        {
+          "image": "b2943f2c5964b597.webp",
+          "overlay": null,
+          "image2x": "c84374c4c27f1575.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "C9BB0433-01D6-4067-929F-975F7BEDA493",
+      "n": 17,
+      "title": "Empirical fit to bridge the inertial and viscous limits",
+      "text": "Empirical fit to bridge “inertial” and “viscous” limits. Dmax/D0 = a0 Re^(1/5) P^(1/2)/(a1 + P^(1/2)). Rescaled spread (Dmax/D0) Re^(−1/5) against P = We Re^(−2/5). Re = √We/Oh, Oh = η/√(ργD0), We = ρV0²D0/γ. Adding Oh = 0.015: the data leave the fit at small P. J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); N. Laan, K. G. de Bruin, D. Bartolo, C. Josserand & D. Bonn, Phys. Rev. Applied 2, 044018 (2014).",
+      "states": [
+        {
+          "image": "aafe3eacabe6eff6.webp",
+          "overlay": null,
+          "image2x": "99fe272a0be327ac.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "CD390C23-5AA0-44D1-907F-AA8964F708A8",
+      "n": 18,
+      "title": "Empirical fit to bridge the inertial and viscous limits",
+      "text": "Empirical fit to bridge “inertial” and “viscous” limits. Dmax/D0 = a0 Re^(1/5) P^(1/2)/(a1 + P^(1/2)). Rescaled spread (Dmax/D0) Re^(−1/5) against P = We Re^(−2/5). Re = √We/Oh, Oh = η/√(ργD0), We = ρV0²D0/γ. Adding Oh = 0.125, 1, 10 and 100: the data do not collapse onto the fit. J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); N. Laan, K. G. de Bruin, D. Bartolo, C. Josserand & D. Bonn, Phys. Rev. Applied 2, 044018 (2014).",
+      "states": [
+        {
+          "image": "6ab6167dddf5186e.webp",
+          "overlay": null,
+          "image2x": "44e61c976a427636.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "4A286530-AE24-4B4C-BAF8-0A9BC007D981",
+      "n": 19,
+      "title": "Can we do better?",
+      "text": "Can we do better?",
+      "states": [
+        {
+          "image": "c62e5c8426d8af62.webp",
+          "overlay": null,
+          "image2x": "41880967d8621dea.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7D1B7A70-152F-4210-A591-7071623AD7FB",
+      "n": 20,
+      "title": "Two distinct temporal evolutions",
+      "text": "Two distinct temporal evolutions. Spread D(t)/D0 and force F(t)/(ρV0²D0²) against V0t/D0 at We = 200, Oh = 0.01. The force peaks early, at about 0.8; the spread peaks later, near V0t/D0 = 2, at about 3. Oh = η/√(ργD0), We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "4592473bef0fb739.webp",
+          "overlay": null,
+          "image2x": "28430616721de82a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A7609E3B-28B0-41F7-9A21-A7836407FC58",
+      "n": 21,
+      "title": "Two distinct temporal evolutions",
+      "text": "Two distinct temporal evolutions. Spread D(t)/D0 and force F(t)/(ρV0²D0²) against V0t/D0 at We = 200, Oh = 0.01. The force peaks early, at about 0.8; the spread peaks later, near V0t/D0 = 2, at about 3. Oh = η/√(ργD0), We = ρV0²D0/γ. Impacting (i) phase: the drop deforms only locally at the base.",
+      "states": [
+        {
+          "image": "a9021e400ef0c129.webp",
+          "overlay": null,
+          "image2x": "b565b20f4ad7af38.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D426F701-3BB8-4832-A1FE-E79820955154",
+      "n": 22,
+      "title": "Two distinct temporal evolutions",
+      "text": "Two distinct temporal evolutions. Spread D(t)/D0 and force F(t)/(ρV0²D0²) against V0t/D0 at We = 200, Oh = 0.01. The force peaks early, at about 0.8; the spread peaks later, near V0t/D0 = 2, at about 3. Oh = η/√(ργD0), We = ρV0²D0/γ. Impacting (i) phase: the drop deforms only locally at the base. Spreading (s) phase: the drop spreads out.",
+      "states": [
+        {
+          "image": "0a4fc8ae880f6e02.webp",
+          "overlay": null,
+          "image2x": "b881c6cac803cc75.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A81A89BD-01EC-4AD3-B1F2-1C5F0A6AC45A",
+      "n": 23,
+      "title": "Energetics of the drop impact process (i-phase)",
+      "text": "Energetics of the drop impact process (i-phase). A simulation at Oh = 0.0025, We = 40: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity magnitude ‖v‖/V0 from 0 to 1 on the right. Snapshots of pressure ΔP/ρV0² and velocity at t = t1/4, t1/2 and t1 ≡ t(F = Fmax). Energy balance: K_cm(t = 0) = K_cm(t) + K_int(t) + S(t) + mE_d(t), with mE_d(t) = m∫ε(t′)dt′ from 0 to t. Its time derivative vanishes, and dK_cm/dt = mV dV/dt = −F(t)V(t). Hence F(t)V(t) = dK_int/dt + dS/dt + mε(t).",
+      "states": [
+        {
+          "image": "4a8987eccff889a1.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "103de770c0b046b0.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "c1e92dc175d325f9.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "898d6d0f9f5f04b4.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "a63cdc99f05c5227.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "4360187d893ecd59.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "3e1b7a86bdcac2c6.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "87c6ce2f71713be4.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "e762384533031365.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "b0cee71ac692588d.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "5b7153307f321944.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "37cb88a15d7d1f2d.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7DC49B61-D164-4778-8A20-A730A6D4B6C2",
+      "n": 24,
+      "title": "Early time dynamics: Wagner flow",
+      "text": "Early time dynamics: Wagner flow. Pressure and velocity at t = t1/2; the foot grows as D_foot(t) ∼ √(V0D0t). Internal kinetic energy ≈ spreading kinetic energy. dK_int/dt ∼ m d/dt(dD_foot/dt)² ∼ mV0D0/t². A. Korobkin, J. Engng Maths 58, 121–139 (2007); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "a9d74df07d232506.webp",
+          "overlay": null,
+          "image2x": "f33e114406072e13.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "F835EB05-FCEF-44E4-8B9D-F68F288A0CC0",
+      "n": 25,
+      "title": "Early time dynamics: Wagner flow",
+      "text": "Early time dynamics: Wagner flow. Pressure and velocity at t = t1/2; the foot grows as D_foot(t) ∼ √(V0D0t). Internal kinetic energy ≈ spreading kinetic energy. At t = D0/V0, dK_int/dt ∼ ρV0³D0². Surface energy: a deformable cylinder of constant volume, Ω ∼ D0³ ∼ D(t)²H(t). dS/dt ∼ γ d/dt(D(t)²) ∼ γ d/dt(Ω/H(t)) ∼ −γ (Ω/H(t)²) dH/dt. A. Korobkin, J. Engng Maths 58, 121–139 (2007); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018). T. Bohr & B. Scheichl, Phys. Rev. Fluids 6, L052001 (2021).",
+      "states": [
+        {
+          "image": "5a04984f80339128.webp",
+          "overlay": null,
+          "image2x": "0a144bfefdf57a0d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4ba7570bbd1c7d04.webp",
+          "overlay": null,
+          "image2x": "4db91be576255607.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4171b0ef8530771c.webp",
+          "overlay": null,
+          "image2x": "502ffb0ce434619b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "DDA8E351-A92D-4B56-BEA4-B13E3FF7700E",
+      "n": 26,
+      "title": "Early time dynamics: Wagner flow",
+      "text": "Early time dynamics: Wagner flow. Pressure and velocity at t = t1/2; the foot grows as D_foot(t) ∼ √(V0D0t). Internal kinetic energy ≈ spreading kinetic energy. At t = D0/V0, dK_int/dt ∼ ρV0³D0². Surface energy: a deformable cylinder of constant volume, Ω ∼ D0³ ∼ D(t)²H(t). At t = D0/V0, dH/dt ∼ −V0 and H ∼ D0, so dS/dt ∼ γD0V0. A. Korobkin, J. Engng Maths 58, 121–139 (2007); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018). T. Bohr & B. Scheichl, Phys. Rev. Fluids 6, L052001 (2021).",
+      "states": [
+        {
+          "image": "99d143f9984a7a71.webp",
+          "overlay": null,
+          "image2x": "6a33f69a245fd807.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5ec602c2d4dad829.webp",
+          "overlay": null,
+          "image2x": "44ac0e569fb2def9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "4F9FC662-6167-4116-8290-E9A3D967ABFC",
+      "n": 27,
+      "title": "Energetics of the drop impact process (i-phase): maximum force",
+      "text": "Energetics of the drop impact process (i-phase). A simulation at Oh = 0.0025, We = 40: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity magnitude ‖v‖/V0 from 0 to 1 on the right. Snapshots of pressure ΔP/ρV0² and velocity at t = t1/4, t1/2 and t1 ≡ t(F = Fmax). From F(t)V(t) = dK_int/dt + dS/dt + mε(t) follows Fmax/(ρV0²D0²) = β0 + β1/We + β3 ε(t = D0/V0)/(V0³/D0).",
+      "states": [
+        {
+          "image": "92606d79b24a5639.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "1ba15707a59d5a66.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "78fe79972ecf4048.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "63ac91114de0f488.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2A8096EC-5BD9-496C-A8CC-1BC77A200539",
+      "n": 28,
+      "title": "Energetics of the drop impact process (i- and s-phases)",
+      "text": "Energetics of the drop impact process (i- & s-phases). A simulation at Oh = 0.0025, We = 40: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity magnitude ‖v‖/V0 from 0 to 1 on the right. Snapshots at t = D0/V0 and at t = τs = √(ρD0³/γ). K_cm(t = 0) = K_cm(t) + K_int(t) + S(t) + mE_d(t), so K_cm(t = 0) = S(t = τs) + mE_d(t = τs), with K_cm(t = 0) ∼ ρD0³V0² and S(t = τs) ∼ γ(Dmax² − D0²). Hence Dmax/D0 = √(α0 + α1 (ρV0²D0/γ)(1 − Ed(t = τs)/V0²)).",
+      "states": [
+        {
+          "image": "ac122fa037df9bac.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "2636c3e7ebd6ac7f.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "a3206859f8e52c5b.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "890b728a59581c15.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "e26a50c29f429bcd.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "d816494e3d1aa363.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        },
+        {
+          "image": "2bb14402411559fd.webp",
+          "overlay": "89b7d94ef38ec6dd.webp",
+          "image2x": "a4969e05b69184b4.webp",
+          "overlay2x": "873dd526b5fc1d79.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                39,
+                204,
+                433,
+                752
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66608CD9-89C3-4D0F-A3E7-9057F12B8D86",
+      "n": 29,
+      "title": "Summary of the central ideas so far",
+      "text": "Summary of the central ideas so far. An exact global energy balance. Fill in scales for the rates of change in internal kinetic and surface energies for maximum force. Fill in scales for initial kinetic energy and surface energy for maximum spread. Fmax/(ρV0²D0²) = β0 + β1/We + β3 ε(t = D0/V0)/(V0³/D0). Dmax/D0 = √(α0 + α1 (ρV0²D0/γ)(1 − Ed(t = τs)/V0²)). Energy dissipation is crucial. We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "d8af6ba0b6679404.webp",
+          "overlay": null,
+          "image2x": "e26de8d077226a89.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "bc10ed38fdc5d5e3.webp",
+          "overlay": null,
+          "image2x": "8756770bd2c463b7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5a35a8aff93ad904.webp",
+          "overlay": null,
+          "image2x": "91c44fd08990e27f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "0832e1cb95f86f98.webp",
+          "overlay": null,
+          "image2x": "ebe6a5a256327c5a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "82587B61-3850-4D21-B5B8-942D2670C376",
+      "n": 30,
+      "title": "Let us look at the inertial limit",
+      "text": "Let us look at the inertial limit. An exact global energy balance. Fill in scales for the rates of change in internal kinetic and surface energies for maximum force. Fill in scales for initial kinetic energy and surface energy for maximum spread. Fmax/(ρV0²D0²) = β0 + β1/We + β3 ε(t = D0/V0)/(V0³/D0), and Dmax/D0 = √(α0 + α1 (ρV0²D0/γ)(1 − Ed(t = τs)/V0²)), with the dissipation terms ε and Ed crossed out. We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "a903e9887cf4135d.webp",
+          "overlay": null,
+          "image2x": "6bd64799422fb0cb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "884016FC-9BA6-4174-B965-F3F8D74D6E87",
+      "n": 31,
+      "title": "Maximum force: ignoring viscous dissipation",
+      "text": "Maximum force: ignoring viscous dissipation. Fmax/(ρV0²D0²) against We from experiments and simulations at Oh = 0.0025, 0.01, 0.025, 0.1 and 0.2, with Fmax/Fρ = 0.81 + 1.6/We, Fρ ≡ ρV0²D0², approaching Fmax = 0.81Fρ. Oh = η/√(ργD0), We = ρV0²D0/γ. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). V. Sanjay, B. Zhang, C. Lv & D. Lohse, J. Fluid Mech. 1004, A6 (2025); B. Zhang, V. Sanjay et al., Phys. Rev. Lett. 129, 104501 (2022); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "3641189b35236310.webp",
+          "overlay": null,
+          "image2x": "b4f2d63b0c69c697.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            2,
+            884,
+            231,
+            50
+          ],
+          "url": "https://doi.org/10.1103/PhysRevLett.134.104003",
+          "label": "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+        },
+        {
+          "rect": [
+            2,
+            934,
+            231,
+            50
+          ],
+          "url": "https://doi.org/10.1017/jfm.2024.982",
+          "label": "Sanjay, Zhang, Lv & Lohse, J. Fluid Mech. 1004, A6 (2025)"
+        }
+      ]
+    },
+    {
+      "id": "F40B55EE-384D-4C64-B5CC-B2837DEE69DB",
+      "n": 32,
+      "title": "Maximum spread: ignoring viscous dissipation",
+      "text": "Maximum spread: ignoring viscous dissipation. Dmax/D0 against We from simulations at Oh = 0.0025, Bo = 0, falls below the upper bound without dissipation, Dmax/D0 = (1 + αWe)^(1/2). Energy dissipation is crucial. Oh = η/√(ργD0), We = ρV0²D0/γ. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "ded1a65c71b0b712.webp",
+          "overlay": null,
+          "image2x": "03f5f0b7726c6b16.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "2215c83e86103cf6.webp",
+          "overlay": null,
+          "image2x": "49d1c93968061de4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            2,
+            944,
+            231,
+            52
+          ],
+          "url": "https://doi.org/10.1103/PhysRevLett.134.104003",
+          "label": "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+        }
+      ]
+    },
+    {
+      "id": "1503F5CE-1FD1-4EE1-866B-3CD926EB0226",
+      "n": 33,
+      "title": "Synopsis of classical Taylor–Culick retractions",
+      "text": "Synopsis of classical Taylor–Culick retractions. A retracting film: velocity ‖v‖/vγ from 0 to 1 and dissipation log10(2Oh(D:D)τγ²) from −5 to 0. v_f = v_TC = √(2γ/(ρ_f h0)). Even in the inertial limit, cannot neglect viscous dissipation in the thin film (singular for Oh → 0): −ΔĖγ(t) ≈ Ėk(t) + Ėd(t) in the film. Dissipation is independent of viscosity: Ėd = ½ (dm/dt) v². V. Sanjay, U. Sen, P. Kant & D. Lohse, J. Fluid Mech. 948, A14 (2022). Elastic Taylor–Culick talk: comphy-lab.org/talks/elastic-taylor-culick",
+      "states": [
+        {
+          "image": "1fa1a72e765fa441.webp",
+          "overlay": null,
+          "image2x": "e8b48671df41b6c7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a5ea5b95a1a8bd14.webp",
+          "overlay": null,
+          "image2x": "f9fa2e433eed1c69.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "2e58cd2b9679d287.webp",
+          "overlay": null,
+          "image2x": "d6a857c8fa515658.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "c03407dc33ed1da8.webp",
+          "overlay": null,
+          "image2x": "dc640b26f5967149.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            2,
+            885,
+            437,
+            61
+          ],
+          "url": "https://comphy-lab.org/talks/elastic-taylor-culick/",
+          "label": "Talk: Elastic Taylor–Culick retractions"
+        }
+      ]
+    },
+    {
+      "id": "D904C481-EFE7-487D-932F-05EB6994C52B",
+      "n": 34,
+      "title": "How to include viscous dissipation in impacting drops?",
+      "text": "How to include viscous dissipation in impacting drops?",
+      "states": [
+        {
+          "image": "73d22859bcacb263.webp",
+          "overlay": null,
+          "image2x": "36b732e588a94a1a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D142D025-7B8B-4FB4-A6B6-57856341B555",
+      "n": 35,
+      "title": "Calculating the viscous dissipation scale",
+      "text": "Calculating the viscous dissipation scale. Borrowing ideas. Grossmann–Lohse theory: decomposition of viscous dissipation in space, boundary layer and bulk. Here: decomposition of viscous dissipation in time, inertial and viscous times: an impacting (i) phase and a spreading (s) phase. S. Grossmann & D. Lohse, J. Fluid Mech. 407, 27 (2000); Phys. Rev. Lett. 86, 3316 (2001); D. Lohse & O. Shishkina, Rev. Mod. Phys. 96, 035001 (2024). Schematic adapted from D. Lohse & O. Shishkina, Rev. Mod. Phys. 96, 035001 (2024).",
+      "states": [
+        {
+          "image": "53a121f73c14c51a.webp",
+          "overlay": null,
+          "image2x": "734db743ea3e4953.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "0ba9adb9cdba129b.webp",
+          "overlay": null,
+          "image2x": "a4db6eeec18dcd72.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7d7ee2f9f760a3b2.webp",
+          "overlay": null,
+          "image2x": "a9dc69efde75efbc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4685d074adf292b7.webp",
+          "overlay": null,
+          "image2x": "1b8f3ad5d3179706.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "444c38a2675f84f0.webp",
+          "overlay": null,
+          "image2x": "02ad6be0b6d4bd02.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "4251F912-E129-4984-BF28-449231907038",
+      "n": 36,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "e05abb13c2105693.webp",
+          "overlay": null,
+          "image2x": "4bcf499262e8b884.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "ABA89E35-8D46-4A29-B0BB-808557BECA15",
+      "n": 37,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. Prandtl–Blasius layer + Mirels shock-wave analogy: the dissipation layer has thickness λν(t). ε(t) ∼ (ν/D0³)(V0/λν(t))² D_foot²(t) λν(t). V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "4fe09dec80cdd881.webp",
+          "overlay": null,
+          "image2x": "3659bd3d9297dff8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7402E398-9BDB-4A57-8E65-68826456B9AB",
+      "n": 38,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. Prandtl–Blasius layer + Mirels shock-wave analogy: the dissipation layer has thickness λν(t). ε(t) ∼ (ν/D0³)(V0/λν(t))² D_foot²(t) λν(t). Sketch of the drop with foot diameter D_foot(t) and layer thickness λν(t). V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "495d92eafb5dc6c3.webp",
+          "overlay": null,
+          "image2x": "62cc0733815acb92.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "371DB32C-C79D-4EC5-98BA-88F1C72320ED",
+      "n": 39,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. Prandtl–Blasius layer + Mirels shock-wave analogy: the dissipation layer has thickness λν(t). ε(t) ∼ (ν/D0³)(V0/λν(t))² D_foot²(t) λν(t) ∼ (ν/D0²)(V0³/λν(t)) t, with D_foot(t) ∼ √(V0D0t). V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "5f2419df5870c7dc.webp",
+          "overlay": null,
+          "image2x": "d7a5ac04b6342511.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0E038E68-B51F-4EF8-86B3-A6FC44233817",
+      "n": 40,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. Prandtl–Blasius layer + Mirels shock-wave analogy: the dissipation layer has thickness λν(t). ε(t) ∼ (ν/D0³)(V0/λν(t))² D_foot²(t) λν(t) ∼ (ν/D0²)(V0³/λν(t)) t, with D_foot(t) ∼ √(V0D0t) and λν(t) ∼ √(νt). V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "32217b0366a77eb4.webp",
+          "overlay": null,
+          "image2x": "f8b1789b28e78e04.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "23BD2A3E-6A90-4134-A7DB-89A5273F878B",
+      "n": 41,
+      "title": "Viscous dissipation in the impact phase",
+      "text": "Viscous dissipation in the impact phase. Three snapshots in time: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity ‖v‖/V0 from 0 to 1 on the right. Prandtl–Blasius layer + Mirels shock-wave analogy: the dissipation layer has thickness λν(t). ε(t) ∼ (ν/D0³)(V0/λν(t))² D_foot²(t) λν(t) ∼ (ν/D0²)(V0³/λν(t)) t, with D_foot(t) ∼ √(V0D0t), λν(t) ∼ √(νt) and τρ ≡ D0/V0. Hence ε* ≡ ε(t = τρ) ∼ We^(−1/4) Oh^(1/2) V0³/D0 for Re > 1. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025). J. Eggers, M. A. Fontelos, C. Josserand & S. Zaleski, Phys. Fluids 22, 062101 (2010); J. Philippi, P.-Y. Lagrée & A. Antkowiak, J. Fluid Mech. 795, 96–135 (2016); L. Gordillo, T.-P. Sun & X. Cheng, J. Fluid Mech. 840, 190–214 (2018).",
+      "states": [
+        {
+          "image": "c3756b633c94dd6f.webp",
+          "overlay": null,
+          "image2x": "9a069817e4e5a738.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "9553CCF2-1517-42F1-AEE7-26C94280FC0E",
+      "n": 42,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "eb1fc21b853b18a8.webp",
+          "overlay": null,
+          "image2x": "0572e4dba06f3e63.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "4C06962E-B463-475A-BCD6-8A09F088A247",
+      "n": 43,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. At Oh = 5 it fills the drop. The layer fills the drop, λν ∼ D0, at τν ≡ D0²/ν, and τν ≪ τρ requires Re ≡ V0D0/ν = √We/Oh ≪ 1. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "2e77efabc6347eb6.webp",
+          "overlay": null,
+          "image2x": "400aa26d4c24a066.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "FE181779-6DCA-4AA0-9506-9496335BF997",
+      "n": 44,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. At Oh = 5 it fills the drop. The layer fills the drop, λν ∼ D0, at τν ≡ D0²/ν, and τν ≪ τρ requires Re ≡ V0D0/ν = √We/Oh ≪ 1. Re < 1: a time line from 0 through τν to τρ. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "d78f4296ea03c8e4.webp",
+          "overlay": null,
+          "image2x": "46ad26877dbf0e2a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "51BB43E3-FACD-41D1-80B4-CAB6F5793D23",
+      "n": 45,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. At Oh = 5 it fills the drop. The layer fills the drop, λν ∼ D0, at τν ≡ D0²/ν, and τν ≪ τρ requires Re ≡ V0D0/ν = √We/Oh ≪ 1. Re < 1: a time line from 0 through τν to τρ. Before τν: λν(t) ∼ √(νt), ε_PB(t) ∼ √(νt/D0²) V0³/D0. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "c0bc943758fc0f46.webp",
+          "overlay": null,
+          "image2x": "e69302ceaa7da48f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "73109561-8A23-41F6-B905-22203516FA87",
+      "n": 46,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. At Oh = 5 it fills the drop. The layer fills the drop, λν ∼ D0, at τν ≡ D0²/ν, and τν ≪ τρ requires Re ≡ V0D0/ν = √We/Oh ≪ 1. Re < 1: a time line from 0 through τν to τρ. Before τν: λν(t) ∼ √(νt), ε_PB(t) ∼ √(νt/D0²) V0³/D0. After τν: λν(t) ∼ D0, ε_∞(t) ∼ (νt/D0²) V0³/D0. V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "cad3acafcc13bdc1.webp",
+          "overlay": null,
+          "image2x": "2a03eaaebd1393b4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "50FAD54B-DFD0-44DC-965F-6EEADE779E4F",
+      "n": 47,
+      "title": "Very large Oh (∞-regime)",
+      "text": "Very large Oh (∞-regime). At Oh = 0.005 the dissipation is confined to the base of the drop. So far (Re > 1): λν(t) ∼ √(νt) and ε* ∼ We^(−1/4) Oh^(1/2) V0³/D0. At Oh = 5 it fills the drop. The layer fills the drop, λν ∼ D0, at τν ≡ D0²/ν, and τν ≪ τρ requires Re ≡ V0D0/ν = √We/Oh ≪ 1. Re < 1: a time line from 0 through τν to τρ. Before τν: λν(t) ∼ √(νt), ε_PB(t) ∼ √(νt/D0²) V0³/D0. After τν: λν(t) ∼ D0, ε_∞(t) ∼ (νt/D0²) V0³/D0. Estimate for Re < 1: ε* ∼ ε_PB(τν) + ε_∞(τρ) − ε_∞(τν). V. Sanjay & D. Lohse, Phys. Rev. Lett. 134, 104003 (2025).",
+      "states": [
+        {
+          "image": "67e837994bc05626.webp",
+          "overlay": null,
+          "image2x": "9370cf6c62d602b0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "873E3575-7324-4E4B-BFB5-1DA7BDDB72D4",
+      "n": 48,
+      "title": "Viscous dissipation rate in the i-phase",
+      "text": "Viscous dissipation rate in the i-phase. Inertial i-phase: ε* = k0 (We^(−1/4) √Oh) V0³/D0. Transition at Re = 1. Viscous i-phase: ε* = m0 + m1 (Oh/√We − 1) V0³/D0. Oh = η/√(ργD0), We = ρV0²D0/γ, Re = V0D0/ν.",
+      "states": [
+        {
+          "image": "1b0dd51e548c8c8c.webp",
+          "overlay": null,
+          "image2x": "dd30252d23854072.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7792646406654263.webp",
+          "overlay": null,
+          "image2x": "21c635360f60ed47.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "db4fa3ecb20dfac8.webp",
+          "overlay": null,
+          "image2x": "d2d239d453efeb0d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "01A9AB26-E13E-4C61-A0E9-80C9528FF73F",
+      "n": 49,
+      "title": "Final form of the equation",
+      "text": "Final form of the equation. F1/(ρV0²D0²) = 0.81 + 1.6/We + 1.44 We^(−1/4) √Oh for Re > 1, and 0.81 + 1.6/We + 3.85 + 0.72 (Oh/√We − 1) for Re < 1. Fmax(We, Oh), normalized plot. Surface plot of Fmax/(ρV0²D0²) over We and Oh, with the simulations as points. Oh = η/√(ργD0), We = ρV0²D0/γ, Re = V0D0/ν.",
+      "states": [
+        {
+          "image": "677197d5c98037a8.webp",
+          "overlay": null,
+          "image2x": "2256e87f21511f05.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "27a495e8d7e12e6a.webp",
+          "overlay": null,
+          "image2x": "068e7de6e868adf8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "6F7E795B-B445-4FC6-AFE8-7E441F340391",
+      "n": 50,
+      "title": "Fmax(We, Oh): normalised plots",
+      "text": "Fmax(We, Oh), normalized plots. Fmax/(ρV0²D0²) against We at Oh = 0.0025 to 0.2, and against Oh at We = 10 to 100, with the theory as lines: no pure scaling law!! Oh = η/√(ργD0), We = ρV0²D0/γ, Re = V0D0/ν.",
+      "states": [
+        {
+          "image": "db84e72144da07fd.webp",
+          "overlay": null,
+          "image2x": "8e1d5d3701ef8501.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b05a602c2fbf23a3.webp",
+          "overlay": null,
+          "image2x": "748eb063eee94287.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "96C18723-AA1F-4EA2-A86E-845B86CB81A5",
+      "n": 51,
+      "title": "Summary: maximum force",
+      "text": "Summary: maximum force. The plane of Oh against We is split by Re = 1 into a viscous i-phase above and an inertial i-phase below. Surface plot of Fmax/(ρV0²D0²) over We and Oh, with the simulations as points. Oh = η/√(ργD0), We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "21e64ddc4edf248a.webp",
+          "overlay": null,
+          "image2x": "a14c73c184f93a6e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "8168882B-1C5F-4D06-953C-2CE5AA0117D7",
+      "n": 52,
+      "title": "Now, maximum spread",
+      "text": "Now, maximum spread",
+      "states": [
+        {
+          "image": "a1c4715dc0e440b2.webp",
+          "overlay": null,
+          "image2x": "cd58d171a9bec6f3.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A8BEBAD7-FACC-4135-9231-757B5CD6981F",
+      "n": 53,
+      "title": "Splitting viscous dissipation in time",
+      "text": "Splitting viscous dissipation in time. A simulation at Oh = 0.0025, We = 40: local dissipation rate log10(Ė_d^local) from −3 to 1 on the left, velocity magnitude ‖v‖/V0 from 0 to 1 on the right. Ed(t = τs) = ∫εi(t)dt from 0 to τρ, the impacting (i) phase, + ∫εs(t)dt from τρ to τs, the spreading (s) phase. εi(t) ∼ (ν/D0³)(V0/λ(t))² Ω(t); εs(t) ∼ (ν/D0³)(V_foot(t)/λ(t))² Ω(t).",
+      "states": [
+        {
+          "image": "d467ffd016edcead.webp",
+          "overlay": null,
+          "image2x": "d4477adb006f8875.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "d467ffd016edcead.webp",
+          "overlay": "b28c2acb692e260b.webp",
+          "image2x": "d4477adb006f8875.webp",
+          "overlay2x": "1796ef48f7cfea61.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v10",
+              "rect": [
+                105,
+                167,
+                457,
+                794
+              ]
+            }
+          ]
+        },
+        {
+          "image": "cf7cbfb5e55a1b9e.webp",
+          "overlay": "b28c2acb692e260b.webp",
+          "image2x": "1a2f7935c4c4ff87.webp",
+          "overlay2x": "1796ef48f7cfea61.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v10",
+              "rect": [
+                105,
+                167,
+                457,
+                794
+              ]
+            }
+          ]
+        },
+        {
+          "image": "41893f26456b647a.webp",
+          "overlay": "b28c2acb692e260b.webp",
+          "image2x": "d24e7b8458eda82a.webp",
+          "overlay2x": "1796ef48f7cfea61.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v10",
+              "rect": [
+                105,
+                167,
+                457,
+                794
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B2637F50-C515-45EB-BC38-84A9D839FF2A",
+      "n": 54,
+      "title": "Regime I",
+      "text": "Regime I. Inertial i-phase; dissipation unbounded in s-phase. In both, λ(t) ∼ √(νt) and Ω(t) = D_foot²(t)λ(t). Ed(t = τs) = a0 (V0²/√Re)(1 + a1We^(1/4)). Re = √We/Oh. Oh = η/√(ργD0), We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "5e8e3caf7705943f.webp",
+          "overlay": null,
+          "image2x": "97c941a624fa665a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a56f09497fb8e866.webp",
+          "overlay": null,
+          "image2x": "b4774e55a1065da1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "2183f9065845d90f.webp",
+          "overlay": null,
+          "image2x": "141b98bfce80f614.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f4ee09422824cd00.webp",
+          "overlay": null,
+          "image2x": "e988a69e5f68f8d8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "B20FC54D-093C-43CB-9865-1EEE8068F345",
+      "n": 55,
+      "title": "Dissipation bounded by the height of the drop",
+      "text": "Dissipation bounded by height of the drop. Dissipation in s-phase: I, unbounded; II, vertically bounded. √(νt′) = D0³/(V0²(t′)²), τγ = τρRe^(1/5), We²Oh = 1. Regime II: Ed(t = τs) = (b0V0²/√Re)(1 + b1Re^(1/10) + b2Re^(−1/10)√We). Regime map in the plane of Oh against We. Eggers, Fontelos, Josserand & Zaleski, Phys. Fluids 22, 062101 (2010).",
+      "states": [
+        {
+          "image": "f3c3bf7be2ae562d.webp",
+          "overlay": null,
+          "image2x": "2c26bd987dde51ad.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4be527174d9c215d.webp",
+          "overlay": null,
+          "image2x": "9b549a2b10067af2.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "ad6bf3985fd97486.webp",
+          "overlay": null,
+          "image2x": "1d7092b455ce479e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2DBF4151-1E3C-4F68-9ACC-3CF9B7FD4619",
+      "n": 56,
+      "title": "Dissipation fully bounded",
+      "text": "Dissipation fully bounded. Dissipation in s-phase: II, vertically bounded; III, fully bounded. D_foot²(t′)λ(t′) = D0³, τγ = τρRe^(2/5), We³Oh⁴ = 1. Regime III: Ed(t = τs) = (c0V0²/√Re)(1 + c1Re^(1/10) + c2Re^(3/10)). Regime map in the plane of Oh against We.",
+      "states": [
+        {
+          "image": "d4d097951f85ddb8.webp",
+          "overlay": null,
+          "image2x": "00557700ec9c55b3.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a0cbea753f05ebb0.webp",
+          "overlay": null,
+          "image2x": "58c1fb9ab481352c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a2dfcaa1375da882.webp",
+          "overlay": null,
+          "image2x": "5be6ad074b8d07ba.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "8278E133-43DC-4FF2-BFA2-4028AB8FE0D2",
+      "n": 57,
+      "title": "Regime IV: ∞-regime",
+      "text": "Regime IV: ∞-regime. III, inertial i-phase; IV, viscous i-phase. √(νt′) = D0, τν = τρ, Oh ∼ √We. Regime IV: Ed(t = τs) = V0²(d0 + d1Re + d2/Re). Regime map in the plane of Oh against We.",
+      "states": [
+        {
+          "image": "581c70a7149e9168.webp",
+          "overlay": null,
+          "image2x": "33f76277d73f846a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "1d860f052aef7414.webp",
+          "overlay": null,
+          "image2x": "881663efb7f6ddb8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a69b01cb58e01ff9.webp",
+          "overlay": null,
+          "image2x": "082711a8b7e0070b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "4D75EEC9-9C00-4AE1-91CC-C3425F3CF6C2",
+      "n": 58,
+      "title": "Summary: central ideas",
+      "text": "Summary: central ideas. An exact global energy balance. Fill in scales for the rates of change in internal kinetic and surface energies for maximum force. Fill in scales for initial kinetic energy and surface energy for maximum spread. Fill in the analytical expressions for viscous dissipation. Fmax/(ρV0²D0²) = β0 + β1/We + β3 ε(t = D0/V0)/(V0³/D0). Dmax/D0 = √(α0 + α1 (ρV0²D0/γ)(1 − Ed(t = τs)/V0²)). We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "0c88ab7d51119eb5.webp",
+          "overlay": null,
+          "image2x": "97964c7c82f7252c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0033D398-1801-4B68-9C15-87D24A3470B8",
+      "n": 59,
+      "title": "Summary: central ideas",
+      "text": "Summary: central ideas. An exact global energy balance. Fill in scales for the rates of change in internal kinetic and surface energies for maximum force. Fill in scales for initial kinetic energy and surface energy for maximum spread. In bold: Fill in the analytical expressions for viscous dissipation. Fmax/(ρV0²D0²) = β0 + β1/We + β3 ε(t = D0/V0)/(V0³/D0). Dmax/D0 = √(α0 + α1 (ρV0²D0/γ)(1 − Ed(t = τs)/V0²)). We = ρV0²D0/γ.",
+      "states": [
+        {
+          "image": "be2db6d104fb5dcc.webp",
+          "overlay": null,
+          "image2x": "b4b8a1e26ecd58a2.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5F06E652-AFF9-4DAE-A700-899BC916D193",
+      "n": 60,
+      "title": "Dmax(We, Oh): normalised plots",
+      "text": "Dmax(We, Oh), normalized plots. Dmax/D0 against We at Oh = 0.0025 to 100, and against Oh at We = 1 to 1000, with the theory as lines. Upper bound without dissipation: Dmax ∼ D0√(1 + αWe). No pure scaling law!! Oh = η/√(ργD0), We = ρV0²D0/γ, Re = V0D0/ν.",
+      "states": [
+        {
+          "image": "9f012fe608b74799.webp",
+          "overlay": null,
+          "image2x": "2ac5e367cbbb2650.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "ccecc849413433e8.webp",
+          "overlay": null,
+          "image2x": "5fe4343059a47ddc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "771A39B1-A566-48CE-B22F-ADD9B4330482",
+      "n": 61,
+      "title": "Summary: maximum spread",
+      "text": "Summary: maximum spread. The plane of Oh against We with regimes I to IV and sketches of where the drop dissipates in the impacting (i) and spreading (s) phases. Surface plot of Dmax/D0 over We and Oh, with the simulations as points.",
+      "states": [
+        {
+          "image": "75e7606f6b10a0e9.webp",
+          "overlay": null,
+          "image2x": "835e33cb90dccd1d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "3BC21F88-21F0-4653-98F1-1E9E0A62B56C",
+      "n": 62,
+      "title": "Acknowledgments",
+      "text": "Acknowledgments. Detlef Lohse, Pierre Chantelot (Institut Langevin, ESPCI), Mazi Jalaal (UvA, Amsterdam), Udo Sen (Wageningen Univ. & Research), Claas W. Visser (Univ. Twente), Cunjing Lv (Tsinghua Univ.), Bin Zhang (Tsinghua Univ.), Vincent Bertin (Univ. Aix-Marseille). Physics of Fluids.",
+      "states": [
+        {
+          "image": "e1e9f73746924e1b.webp",
+          "overlay": null,
+          "image2x": "ae35697ea9f4d8d8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "1B6A338C-471E-4B1B-9544-241BB70FFD53",
+      "n": 63,
+      "title": "Thank you!",
+      "text": "Thank you! The surfaces of Fmax/(ρV0²D0²) and Dmax/D0 over We and Oh. Resources: comphy-lab.org/qr-codes/vatsal-links. contact@vatsalsanjay.com, vatsalsanjay.com, basilisk.fr/sandbox/vatsal/. #ilovefs",
+      "states": [
+        {
+          "image": "cdca6b60b8be8f02.webp",
+          "overlay": null,
+          "image2x": "f61eb4982501160a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            10,
+            905,
+            399,
+            61
+          ],
+          "url": "https://comphy-lab.org/qr-codes/vatsal-links/",
+          "label": "Links and resources of Vatsal Sanjay"
+        },
+        {
+          "rect": [
+            1500,
+            948,
+            297,
+            50
+          ],
+          "url": "https://vatsalsanjay.com/",
+          "label": "Website of Vatsal Sanjay"
+        },
+        {
+          "rect": [
+            1414,
+            1002,
+            455,
+            50
+          ],
+          "url": "https://basilisk.fr/sandbox/vatsal/",
+          "label": "Basilisk sandbox of Vatsal Sanjay"
+        }
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-22",
+      "note": "First web version of the talk on drop impact forces and maximum spreading."
+    }
+  ]
+}

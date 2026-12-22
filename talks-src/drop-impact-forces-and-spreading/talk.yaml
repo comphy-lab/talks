@@ -1,0 +1,131 @@
+# Human decisions for the drop-impact-forces-and-spreading talk (see docs/SPEC.md §1.2).
+# Slide content comes from the Keynote HTML export, which is not committed.
+# 63 slides without skipped slides or presenter notes.
+
+slug: drop-impact-forces-and-spreading
+collection: Drop impact
+title: "Drop impact: forces and maximum spreading"
+subtitle: "How hard a drop hits a surface and how far it spreads, from one energy balance"
+speaker: Vatsal Sanjay
+updated: "2026-12-22"
+media_base: https://media.comphy-lab.org/talks/drop-impact-forces-and-spreading/
+
+video:
+  loop: true            # every video loops, as in the deck
+  spans: auto           # same source at the same rect on consecutive states/slides = one placement
+  max_scale: 2.0        # encode at most 2x the largest on-slide box
+
+links:
+  - slide: 59BFD4D1-3B3D-4363-8758-5E34EC182EA8   # slide 1, DOI
+    rect: [1380, 565, 449, 32]
+    url: https://doi.org/10.1103/PhysRevLett.134.104003
+    label: "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+  - slide: 3EFC3A38-04C0-49A8-A1FE-FB96AD4455DB   # slide 4, address
+    rect: [360, 429, 783, 105]
+    url: https://comphy-lab.org/qr-codes/github-profiles/
+    label: "GitHub profiles of the lab members"
+  - slide: 546ED97B-96F7-41A5-B708-90CBE719682C   # slide 5, DOI
+    rect: [2, 989, 231, 52]
+    url: https://doi.org/10.1103/PhysRevLett.134.104003
+    label: "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+  - slide: FE4AD292-6B03-4299-899E-ED43BB6A7449   # slide 6, DOI
+    rect: [1414, 739, 412, 30]
+    url: https://doi.org/10.1103/PhysRevLett.134.104003
+    label: "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+  - slide: 884016FC-9BA6-4174-B965-F3F8D74D6E87   # slide 31, first DOI
+    rect: [2, 884, 231, 50]
+    url: https://doi.org/10.1103/PhysRevLett.134.104003
+    label: "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+  - slide: 884016FC-9BA6-4174-B965-F3F8D74D6E87   # slide 31, second DOI
+    rect: [2, 934, 231, 50]
+    url: https://doi.org/10.1017/jfm.2024.982
+    label: "Sanjay, Zhang, Lv & Lohse, J. Fluid Mech. 1004, A6 (2025)"
+  - slide: F40B55EE-384D-4C64-B5CC-B2837DEE69DB   # slide 32, DOI
+    rect: [2, 944, 231, 52]
+    url: https://doi.org/10.1103/PhysRevLett.134.104003
+    label: "Sanjay & Lohse, Phys. Rev. Lett. 134, 104003 (2025)"
+  - slide: 1503F5CE-1FD1-4EE1-866B-3CD926EB0226   # slide 33, address
+    rect: [2, 885, 437, 61]
+    url: https://comphy-lab.org/talks/elastic-taylor-culick/
+    label: "Talk: Elastic Taylor–Culick retractions"
+  - slide: 1B6A338C-471E-4B1B-9544-241BB70FFD53   # slide 63, address
+    rect: [10, 905, 399, 61]
+    url: https://comphy-lab.org/qr-codes/vatsal-links/
+    label: "Links and resources of Vatsal Sanjay"
+  - slide: 1B6A338C-471E-4B1B-9544-241BB70FFD53   # slide 63, address
+    rect: [1500, 948, 297, 50]
+    url: https://vatsalsanjay.com/
+    label: "Website of Vatsal Sanjay"
+  - slide: 1B6A338C-471E-4B1B-9544-241BB70FFD53   # slide 63, address
+    rect: [1414, 1002, 455, 50]
+    url: https://basilisk.fr/sandbox/vatsal/
+    label: "Basilisk sandbox of Vatsal Sanjay"
+
+titles:
+  59BFD4D1-3B3D-4363-8758-5E34EC182EA8: "The unifying theory of scaling in drop impact: forces and maximum spreading diameter"
+  03A9C6EE-CB09-4F23-9D7C-B927F29455FB: "Drop impact on non-wetting surfaces"
+  04363B5C-9B8A-4031-BC69-61B915A29FF6: "Drop impact: control and response parameters"
+  3EFC3A38-04C0-49A8-A1FE-FB96AD4455DB: "Computational Multiphase Physics Lab"
+  546ED97B-96F7-41A5-B708-90CBE719682C: "Typical result for an impacting drop"
+  FE4AD292-6B03-4299-899E-ED43BB6A7449: "Relevance of omnipresent impacting drops"
+  5BDA459A-2BEA-4CB2-A8D4-19ED7E6F0F35: "We must explore the entire phase space"
+  48F89CC4-E3C4-4A91-B304-A356AED55660: "At different extremes of the phase space"
+  C95EEFC8-EC0E-45A9-8C73-60C729841FFE: "At different extremes of the phase space"
+  D0C1112C-E9FE-45E1-B599-98F575186C6D: "At different extremes of the phase space"
+  DED400DD-A5F3-46D9-92B7-B5BD509B40F9: "At different extremes of the phase space"
+  BDAA0EE5-1244-4CDF-92D1-C2B636F096EF: "At different extremes of the phase space"
+  6F979A48-1E61-48C0-971B-82B91286398E: "At different extremes of the phase space"
+  78B5BCD3-4258-46AE-B220-3AB51039E92B: "At different extremes of the phase space"
+  BC06EC6C-6114-4AE9-968F-B5BD759928F1: "At different extremes of the phase space"
+  D95F3C64-937E-4C1D-83F7-970E8A74BD47: "Empirical fit to bridge the inertial and viscous limits"
+  C9BB0433-01D6-4067-929F-975F7BEDA493: "Empirical fit to bridge the inertial and viscous limits"
+  CD390C23-5AA0-44D1-907F-AA8964F708A8: "Empirical fit to bridge the inertial and viscous limits"
+  4A286530-AE24-4B4C-BAF8-0A9BC007D981: "Can we do better?"
+  7D1B7A70-152F-4210-A591-7071623AD7FB: "Two distinct temporal evolutions"
+  A7609E3B-28B0-41F7-9A21-A7836407FC58: "Two distinct temporal evolutions"
+  D426F701-3BB8-4832-A1FE-E79820955154: "Two distinct temporal evolutions"
+  A81A89BD-01EC-4AD3-B1F2-1C5F0A6AC45A: "Energetics of the drop impact process (i-phase)"
+  7DC49B61-D164-4778-8A20-A730A6D4B6C2: "Early time dynamics: Wagner flow"
+  F835EB05-FCEF-44E4-8B9D-F68F288A0CC0: "Early time dynamics: Wagner flow"
+  DDA8E351-A92D-4B56-BEA4-B13E3FF7700E: "Early time dynamics: Wagner flow"
+  4F9FC662-6167-4116-8290-E9A3D967ABFC: "Energetics of the drop impact process (i-phase): maximum force"
+  2A8096EC-5BD9-496C-A8CC-1BC77A200539: "Energetics of the drop impact process (i- and s-phases)"
+  66608CD9-89C3-4D0F-A3E7-9057F12B8D86: "Summary of the central ideas so far"
+  82587B61-3850-4D21-B5B8-942D2670C376: "Let us look at the inertial limit"
+  884016FC-9BA6-4174-B965-F3F8D74D6E87: "Maximum force: ignoring viscous dissipation"
+  F40B55EE-384D-4C64-B5CC-B2837DEE69DB: "Maximum spread: ignoring viscous dissipation"
+  1503F5CE-1FD1-4EE1-866B-3CD926EB0226: "Synopsis of classical Taylor–Culick retractions"
+  D904C481-EFE7-487D-932F-05EB6994C52B: "How to include viscous dissipation in impacting drops?"
+  D142D025-7B8B-4FB4-A6B6-57856341B555: "Calculating the viscous dissipation scale"
+  4251F912-E129-4984-BF28-449231907038: "Viscous dissipation in the impact phase"
+  ABA89E35-8D46-4A29-B0BB-808557BECA15: "Viscous dissipation in the impact phase"
+  7402E398-9BDB-4A57-8E65-68826456B9AB: "Viscous dissipation in the impact phase"
+  371DB32C-C79D-4EC5-98BA-88F1C72320ED: "Viscous dissipation in the impact phase"
+  0E038E68-B51F-4EF8-86B3-A6FC44233817: "Viscous dissipation in the impact phase"
+  23BD2A3E-6A90-4134-A7DB-89A5273F878B: "Viscous dissipation in the impact phase"
+  9553CCF2-1517-42F1-AEE7-26C94280FC0E: "Very large Oh (∞-regime)"
+  4C06962E-B463-475A-BCD6-8A09F088A247: "Very large Oh (∞-regime)"
+  FE181779-6DCA-4AA0-9506-9496335BF997: "Very large Oh (∞-regime)"
+  51BB43E3-FACD-41D1-80B4-CAB6F5793D23: "Very large Oh (∞-regime)"
+  73109561-8A23-41F6-B905-22203516FA87: "Very large Oh (∞-regime)"
+  50FAD54B-DFD0-44DC-965F-6EEADE779E4F: "Very large Oh (∞-regime)"
+  873E3575-7324-4E4B-BFB5-1DA7BDDB72D4: "Viscous dissipation rate in the i-phase"
+  01A9AB26-E13E-4C61-A0E9-80C9528FF73F: "Final form of the equation"
+  6F7E795B-B445-4FC6-AFE8-7E441F340391: "Fmax(We, Oh): normalised plots"
+  96C18723-AA1F-4EA2-A86E-845B86CB81A5: "Summary: maximum force"
+  8168882B-1C5F-4D06-953C-2CE5AA0117D7: "Now, maximum spread"
+  A8BEBAD7-FACC-4135-9231-757B5CD6981F: "Splitting viscous dissipation in time"
+  B2637F50-C515-45EB-BC38-84A9D839FF2A: "Regime I"
+  B20FC54D-093C-43CB-9865-1EEE8068F345: "Dissipation bounded by the height of the drop"
+  2DBF4151-1E3C-4F68-9ACC-3CF9B7FD4619: "Dissipation fully bounded"
+  8278E133-43DC-4FF2-BFA2-4028AB8FE0D2: "Regime IV: ∞-regime"
+  4D75EEC9-9C00-4AE1-91CC-C3425F3CF6C2: "Summary: central ideas"
+  0033D398-1801-4B68-9C15-87D24A3470B8: "Summary: central ideas"
+  5F06E652-AFF9-4DAE-A700-899BC916D193: "Dmax(We, Oh): normalised plots"
+  771A39B1-A566-48CE-B22F-ADD9B4330482: "Summary: maximum spread"
+  3BC21F88-21F0-4653-98F1-1E9E0A62B56C: "Acknowledgments"
+  1B6A338C-471E-4B1B-9544-241BB70FFD53: "Thank you!"
+
+changelog:
+  - date: "2026-12-22"
+    note: "First web version of the talk on drop impact forces and maximum spreading."
