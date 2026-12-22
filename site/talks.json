@@ -9,6 +9,15 @@
     "collection": "Drop impact"
   },
   {
+    "slug": "impacting-spheres",
+    "title": "Impacting spheres: from liquid drops to elastic beads",
+    "subtitle": "How the impact force of a sphere goes from Wagner’s liquid scaling to Hertz’s elastic contact",
+    "speaker": "Vatsal Sanjay",
+    "updated": "2026-12-22",
+    "url": "impacting-spheres/",
+    "collection": "Drop impact"
+  },
+  {
     "slug": "taylor-culick-surroundings",
     "title": "Taylor–Culick retractions and the influence of the surroundings",
     "subtitle": "How the medium around a liquid film sets its retraction speed",

@@ -1,0 +1,64 @@
+# Human decisions for the impacting-spheres talk (see docs/SPEC.md §1.2).
+# Slide content comes from the Keynote HTML export, which is not committed.
+# 17 slides: the 15 of the paper deck, a title slide and a closing slide, without presenter notes.
+# The plots on slides 8–12 use the data released with the paper (comphy-lab/Soft-Sphere-Impacts, sm-2026-D5SM01078K).
+
+slug: impacting-spheres
+collection: Drop impact
+title: "Impacting spheres: from liquid drops to elastic beads"
+subtitle: "How the impact force of a sphere goes from Wagner’s liquid scaling to Hertz’s elastic contact"
+speaker: Vatsal Sanjay
+updated: "2026-12-22"
+media_base: https://media.comphy-lab.org/talks/impacting-spheres/
+
+video:
+  loop: true            # every video loops, as in the deck
+  spans: auto           # same source at the same rect on consecutive states/slides = one placement
+  max_scale: 2.0        # encode at most 2x the largest on-slide box
+
+# The deck leaves slide 10 by Magic Move. No video plays across it, so the web version dissolves.
+
+links:
+  - slide: F8F0217B-C22B-49EC-AC79-966AB56C21BD   # slide 1, citation
+    rect: [527, 616, 866, 49]
+    url: https://doi.org/10.1039/D5SM01078K
+    label: "Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226–2236 (2026)"
+  - slide: DE2F2CA2-3F3F-44BF-9F3B-9085CD09EEA7   # slide 5, address
+    rect: [338, 678, 1245, 45]
+    url: https://comphy-lab.org/talks/drop-impact-forces-and-spreading/
+    label: "Talk: Drop impact: forces and maximum spreading"
+  - slide: 67676FF9-BFE6-47A6-9D83-89E43610B069   # slide 17, QR code
+    rect: [50, 712, 258, 334]
+    url: https://comphy-lab.org/contact-card/
+    label: "Contact card of Vatsal Sanjay"
+  - slide: 67676FF9-BFE6-47A6-9D83-89E43610B069   # slide 17, QR code
+    rect: [1612, 712, 258, 334]
+    url: https://comphy-lab.org/qr-codes/github-profiles/
+    label: "GitHub profiles of the lab members"
+  - slide: 67676FF9-BFE6-47A6-9D83-89E43610B069   # slide 17, citation and DOI
+    rect: [496, 930, 929, 86]
+    url: https://doi.org/10.1039/D5SM01078K
+    label: "Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226–2236 (2026)"
+
+titles:
+  F8F0217B-C22B-49EC-AC79-966AB56C21BD: "Impacting spheres: from liquid drops to elastic beads"
+  CF087A4D-A90C-46A8-A1B6-84A939844EEC: "Today, we look at forces: Wagner vs Hertz"
+  15C80C83-88F4-4162-A2CE-1E15F3DA72DA: "Today, we look at forces: Wagner vs Hertz, scalings"
+  9173F9B9-BD03-4477-B231-2D5BABCA4A2C: "Wagner vs Hertz"
+  DE2F2CA2-3F3F-44BF-9F3B-9085CD09EEA7: "Let us look at the liquid impacts"
+  8DC01E10-851A-43D9-A6AD-30F3A5252310: "Summary of liquid impacts"
+  B8CE2AEA-862A-4D38-B522-92FB881B2F64: "From liquids to soft solids: liquid impacts"
+  DAE3F5F2-D615-4A4D-A401-EC9548B30C2C: "From liquids to soft solids: Ec up to 10"
+  5149E3EE-18AB-4E99-9FC2-4BC23345DF1C: "From liquids to soft solids: Ec = 10, We = 120"
+  2AF40B3D-1E0D-4442-BC25-65B58F1992AD: "From liquids to soft solids: Ec up to 1000"
+  ECE77E18-6770-4937-9854-F2C4BD907972: "From liquids to soft solids: Ec = 1000, We = 50"
+  553D1056-B7B0-4CDD-92A4-33F54BADE2FE: "From liquids to soft solids: force against Ec"
+  17FDE75E-B073-4887-A952-D400A06C0E34: "Can we explain this dependence?"
+  D21BBB1A-7058-4FE2-8419-65C14D2352CC: "Summary: Wagner vs Hertz"
+  3857FD7C-BF54-40F3-8028-1487F215CE9C: "Summary: Wagner vs Hertz, Hertz prefactor"
+  847352B2-D5C4-4C0C-A5C9-7F54BAAC4A11: "Summary: Wagner vs Hertz, crossover"
+  67676FF9-BFE6-47A6-9D83-89E43610B069: "Thank you!"
+
+changelog:
+  - date: "2026-12-22"
+    note: "First web version of the talk on impacting spheres."

@@ -1,0 +1,504 @@
+{
+  "schema": 2,
+  "slug": "impacting-spheres",
+  "title": "Impacting spheres: from liquid drops to elastic beads",
+  "subtitle": "How the impact force of a sphere goes from Wagner’s liquid scaling to Hertz’s elastic contact",
+  "speaker": "Vatsal Sanjay",
+  "updated": "2026-12-22",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "media_base": "https://media.comphy-lab.org/talks/impacting-spheres/",
+  "videos": {
+    "v01": {
+      "src": "80c8b1eebbd9b850.mp4",
+      "poster": "f51fe6e1d825c119.webp",
+      "width": 852,
+      "height": 880,
+      "duration": 10.066,
+      "credit": null
+    },
+    "v02": {
+      "src": "5957c4e2f90f5ae4.mp4",
+      "poster": "8239d0240617f3af.webp",
+      "width": 852,
+      "height": 880,
+      "duration": 10.067,
+      "credit": null
+    },
+    "v03": {
+      "src": "126ce11978582957.mp4",
+      "poster": "0375455df37ae3df.webp",
+      "width": 602,
+      "height": 622,
+      "duration": 10.0,
+      "credit": null
+    },
+    "v04": {
+      "src": "cfc4398d0108f3d8.mp4",
+      "poster": "0d4460cdf67aefb9.webp",
+      "width": 850,
+      "height": 880,
+      "duration": 10.0,
+      "credit": null
+    }
+  },
+  "youtube": {},
+  "slides": [
+    {
+      "id": "F8F0217B-C22B-49EC-AC79-966AB56C21BD",
+      "n": 1,
+      "title": "Impacting spheres: from liquid drops to elastic beads",
+      "text": "Impacting spheres: from liquid drops to elastic beads. Saumili Jana, John Kolinski, Detlef Lohse & Vatsal Sanjay. Soft Matter 22, 2226–2236 (2026), doi:10.1039/D5SM01078K. This talk: the elastic-memory limit, Wi → ∞.",
+      "states": [
+        {
+          "image": "0316a80146b0fa66.webp",
+          "overlay": null,
+          "image2x": "eaec1fc5d2ff45ef.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            527,
+            616,
+            866,
+            49
+          ],
+          "url": "https://doi.org/10.1039/D5SM01078K",
+          "label": "Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226–2236 (2026)"
+        }
+      ]
+    },
+    {
+      "id": "CF087A4D-A90C-46A8-A1B6-84A939844EEC",
+      "n": 2,
+      "title": "Today, we look at forces: Wagner vs Hertz",
+      "text": "Today, we look at forces: Wagner vs Hertz. A liquid drop (viscosity η, density ρ) and a solid bead (shear modulus G, density ρ), both of radius R0, hit a wall at speed V0. Liquid impacts: a viscous dashpot, σ = 2ηD. Solid impacts: a dashpot in parallel with a spring, σ = 2ηD + G(A − I).",
+      "states": [
+        {
+          "image": "31e2a2a23f758e1e.webp",
+          "overlay": null,
+          "image2x": "994743abf4073e67.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "55c2b82e7b1b2f9f.webp",
+          "overlay": null,
+          "image2x": "dd5ee574e02305a9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "1ff8083fb9ede3fc.webp",
+          "overlay": null,
+          "image2x": "7d9abfaa66e90734.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "15C80C83-88F4-4162-A2CE-1E15F3DA72DA",
+      "n": 3,
+      "title": "Today, we look at forces: Wagner vs Hertz, scalings",
+      "text": "Today, we look at forces: Wagner vs Hertz. The impact time τi = R0/V0. Liquid impacts: the foot radius r_foot = √(3V0R0t) and the force F ∼ ρV0²R0². Solid impacts: r_foot = √(V0R0t) and F ∼ (GR0²)^(2/5) (ρV0²R0²)^(3/5).",
+      "states": [
+        {
+          "image": "2c3b4b9d559bdb87.webp",
+          "overlay": null,
+          "image2x": "f945ea685d2beab4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "9173F9B9-BD03-4477-B231-2D5BABCA4A2C",
+      "n": 4,
+      "title": "Wagner vs Hertz",
+      "text": "Wagner vs Hertz. Simulations side by side: a liquid drop at We = 20 spreads on the wall; an elastic bead at Ec = 1000, We = 5 touches it briefly and bounces. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "b5d51057d771de92.webp",
+          "overlay": null,
+          "image2x": "07e3b942081eca9f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b5d51057d771de92.webp",
+          "overlay": "df822dfe9b0cdace.webp",
+          "image2x": "07e3b942081eca9f.webp",
+          "overlay2x": "e61dd4943dc464f0.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                152,
+                200,
+                771,
+                796
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                981,
+                200,
+                771,
+                796
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE2F2CA2-3F3F-44BF-9F3B-9085CD09EEA7",
+      "n": 5,
+      "title": "Let us look at the liquid impacts",
+      "text": "Let us look at the liquid impacts. Background on liquid drop impact: comphy-lab.org/talks/drop-impact-forces-and-spreading/.",
+      "states": [
+        {
+          "image": "f6c03c0d50c4a38a.webp",
+          "overlay": null,
+          "image2x": "e7cfe8e8222540c5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            338,
+            678,
+            1245,
+            45
+          ],
+          "url": "https://comphy-lab.org/talks/drop-impact-forces-and-spreading/",
+          "label": "Talk: Drop impact: forces and maximum spreading"
+        }
+      ]
+    },
+    {
+      "id": "8DC01E10-851A-43D9-A6AD-30F3A5252310",
+      "n": 6,
+      "title": "Summary of liquid impacts",
+      "text": "Summary of liquid impacts. The peak force Fmax/ρV0²R0² against We = ρV0²R0/γ. Liquid impacts (Ec = 0) follow F̃max ≈ 3.2/We + 3.24 and approach the Wagner plateau F̃max ≈ 3.24. Caution: notice the change in length scale: here onwards, we use radius instead of diameter. Wagner plateau: 3.24 (radius) = 0.81 (diameter). Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "36da8d8103c28778.webp",
+          "overlay": null,
+          "image2x": "af7a4522fe055e93.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "B8CE2AEA-862A-4D38-B522-92FB881B2F64",
+      "n": 7,
+      "title": "From liquids to soft solids: liquid impacts",
+      "text": "From liquids to soft solids. The peak force Fmax/ρV0²R0² against We = ρV0²R0/γ. Liquid impacts (Ec = 0) follow F̃max ≈ 3.2/We + 3.24 and approach the Wagner plateau F̃max ≈ 3.24. A sketch of a sphere of radius R0, density ρ, shear modulus G, solvent viscosity ηs and surface tension γ falling at V0 onto a wall, and the plane of the elastocapillary number Ec = GR0/γ against the Weber number We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "e165e394a74465af.webp",
+          "overlay": null,
+          "image2x": "e5f310eb3cd76718.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "DAE3F5F2-D615-4A4D-A401-EC9548B30C2C",
+      "n": 8,
+      "title": "From liquids to soft solids: Ec up to 10",
+      "text": "From liquids to soft solids. Elastic spheres at Ec = 0.1, 1 and 10 join the liquid impacts: the higher Ec, the larger the peak force at low We; at high We all approach the Wagner plateau. A sketch of a sphere of radius R0, density ρ, shear modulus G, solvent viscosity ηs and surface tension γ falling at V0 onto a wall, and the plane of the elastocapillary number Ec = GR0/γ against the Weber number We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "02d5b14059d1d760.webp",
+          "overlay": null,
+          "image2x": "998cbf50e8afaa1f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5149E3EE-18AB-4E99-9FC2-4BC23345DF1C",
+      "n": 9,
+      "title": "From liquids to soft solids: Ec = 10, We = 120",
+      "text": "From liquids to soft solids. A simulation at Ec = 10, We = 120, whose peak force lies on the Wagner plateau. A sketch of a sphere of radius R0, density ρ, shear modulus G, solvent viscosity ηs and surface tension γ falling at V0 onto a wall, and the plane of the elastocapillary number Ec = GR0/γ against the Weber number We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "866a687920791732.webp",
+          "overlay": null,
+          "image2x": "b5cd1112108aa03e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "095de41a42a058b0.webp",
+          "overlay": null,
+          "image2x": "e397d7654e0e2a63.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                492,
+                208,
+                302,
+                311
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2AF40B3D-1E0D-4442-BC25-65B58F1992AD",
+      "n": 10,
+      "title": "From liquids to soft solids: Ec up to 1000",
+      "text": "From liquids to soft solids. Adding Ec = 100 and 1000: at large Ec the peak force falls with We along a power law, far above the Wagner plateau. A sketch of a sphere of radius R0, density ρ, shear modulus G, solvent viscosity ηs and surface tension γ falling at V0 onto a wall, and the plane of the elastocapillary number Ec = GR0/γ against the Weber number We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "352f4108a8b7c0ce.webp",
+          "overlay": null,
+          "image2x": "5be049b58aa3dff9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "ECE77E18-6770-4937-9854-F2C4BD907972",
+      "n": 11,
+      "title": "From liquids to soft solids: Ec = 1000, We = 50",
+      "text": "From liquids to soft solids. A simulation at Ec = 1000, We = 50, marked on the peak-force plot, and the force history F(t)/ρV0²R0² against V0t/R0 of the simulation at Ec = 1000, We = 50: one smooth peak of about 18 near V0t/R0 = 0.4, back to zero by 0.8. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "ade6331a729da6dd.webp",
+          "overlay": null,
+          "image2x": "8ad65e02344473de.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "1d3d2dd25e4e4da7.webp",
+          "overlay": "c35d71a3fbd87566.webp",
+          "image2x": "b113b75538cb58cb.webp",
+          "overlay2x": "52e599afcd4294ed.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v04",
+              "rect": [
+                571,
+                473,
+                534,
+                553
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "553D1056-B7B0-4CDD-92A4-33F54BADE2FE",
+      "n": 12,
+      "title": "From liquids to soft solids: force against Ec",
+      "text": "From liquids to soft solids. The peak force Fmax/ρV0²R0² against Ec = GR0/γ at We = 1, 10, 20, 50, 100, 200 and 400. Dashed lines: F̃max = 3.2/We + 3.24. At small Ec each series sits at its liquid level; above a We-dependent crossover the force grows with Ec. A sketch of a sphere of radius R0, density ρ, shear modulus G, solvent viscosity ηs and surface tension γ falling at V0 onto a wall, and the plane of the elastocapillary number Ec = GR0/γ against the Weber number We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "b3ace5feaac377ce.webp",
+          "overlay": null,
+          "image2x": "46dbe9463bd906a0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "17FDE75E-B073-4887-A952-D400A06C0E34",
+      "n": 13,
+      "title": "Can we explain this dependence?",
+      "text": "Can we explain this dependence? Wagner: F ∼ ρV0²R0². Hertz: F ∼ (GR0²)^(2/5) (ρV0²R0²)^(3/5).",
+      "states": [
+        {
+          "image": "fc2604eccf1fb48a.webp",
+          "overlay": null,
+          "image2x": "072362a684c23594.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e8c408ef2b8b280b.webp",
+          "overlay": null,
+          "image2x": "a2d7e3849c596edf.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D21BBB1A-7058-4FE2-8419-65C14D2352CC",
+      "n": 14,
+      "title": "Summary: Wagner vs Hertz",
+      "text": "Summary: Wagner vs Hertz. The peak force Fmax/ρV0²R0² against the elasticity number El = G/ρV0² for We = 1, 2, 4, 10, 100 and 500. For small El the data sit on the Wagner plateau F̃max ≈ 3.24, with F ∼ ρV0²R0²; for large El they collapse onto the Hertz law F̃max ∼ (G/ρV0²)^(2/5), slope 2/5, with F ∼ (GR0²)^(2/5) (ρV0²R0²)^(3/5). The (Ec, We) plane, Ec = GR0/γ against We = ρV0²R0/γ. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "67929c8efe75b307.webp",
+          "overlay": null,
+          "image2x": "3048e22a994a9146.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "3857FD7C-BF54-40F3-8028-1487F215CE9C",
+      "n": 15,
+      "title": "Summary: Wagner vs Hertz, Hertz prefactor",
+      "text": "Summary: Wagner vs Hertz. The same collapse against El = G/ρV0². Pre factor of the Hertz law: (16/3)(5π/16)^(3/5) ≈ 5.3. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "7bfa31201a35fb97.webp",
+          "overlay": null,
+          "image2x": "291455bf127bac71.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "847352B2-D5C4-4C0C-A5C9-7F54BAAC4A11",
+      "n": 16,
+      "title": "Summary: Wagner vs Hertz, crossover",
+      "text": "Summary: Wagner vs Hertz. The same collapse, with lines through each We series joining the Wagner plateau to the Hertz law. Pre factor of the Hertz law: (16/3)(5π/16)^(3/5) ≈ 5.3. Oh = ηs/√(ργR0) = 0.01. Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226 (2026).",
+      "states": [
+        {
+          "image": "61b0c13f1093a7b3.webp",
+          "overlay": null,
+          "image2x": "6ff7a5e62ab989b4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "67676FF9-BFE6-47A6-9D83-89E43610B069",
+      "n": 17,
+      "title": "Thank you!",
+      "text": "Thank you! The two simulations again: a liquid drop at We = 20 and an elastic bead at Ec = 1000, We = 5, labelled liquid impacts and solid impacts. Links: contact card and the lab members' GitHub profiles. S. Jana, J. Kolinski, D. Lohse & V. Sanjay, Soft Matter 22, 2226–2236 (2026), doi:10.1039/D5SM01078K.",
+      "states": [
+        {
+          "image": "7ab97dc8325a4ab7.webp",
+          "overlay": null,
+          "image2x": "b814db7587bb2779.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a7375dea53ebe361.webp",
+          "overlay": "e2587d608fb5ae0b.webp",
+          "image2x": "51add7be297d1db7.webp",
+          "overlay2x": "75b97a649002bc8f.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                360,
+                202,
+                574,
+                593
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                986,
+                202,
+                574,
+                593
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            50,
+            712,
+            258,
+            334
+          ],
+          "url": "https://comphy-lab.org/contact-card/",
+          "label": "Contact card of Vatsal Sanjay"
+        },
+        {
+          "rect": [
+            1612,
+            712,
+            258,
+            334
+          ],
+          "url": "https://comphy-lab.org/qr-codes/github-profiles/",
+          "label": "GitHub profiles of the lab members"
+        },
+        {
+          "rect": [
+            496,
+            930,
+            929,
+            86
+          ],
+          "url": "https://doi.org/10.1039/D5SM01078K",
+          "label": "Jana, Kolinski, Lohse & Sanjay, Soft Matter 22, 2226–2236 (2026)"
+        }
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-22",
+      "note": "First web version of the talk on impacting spheres."
+    }
+  ]
+}
