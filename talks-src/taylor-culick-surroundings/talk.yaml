@@ -1,0 +1,141 @@
+# Human decisions for the taylor-culick-surroundings talk (see docs/SPEC.md §1.2).
+# Slide content comes from the Keynote HTML export, which is not committed.
+# 70 slides, the last two of them backups, without skipped slides or presenter notes.
+
+slug: taylor-culick-surroundings
+collection: Sheet retraction
+title: "Taylor–Culick retractions and the influence of the surroundings"
+subtitle: "How the medium around a liquid film sets its retraction speed"
+speaker: Vatsal Sanjay
+updated: "2026-12-22"
+media_base: https://media.comphy-lab.org/talks/taylor-culick-surroundings/
+
+video:
+  loop: true            # every video loops, as in the deck
+  spans: auto           # same source at the same rect on consecutive states/slides = one placement
+  max_scale: 2.0        # encode at most 2x the largest on-slide box
+
+# The deck leaves slides 5, 6, 36 and 65 by Magic Move. No video plays across them,
+# so no video glides (SPEC 1.2) and the web version dissolves.
+
+links:
+  - slide: D11AAFFF-9B7F-466F-AA3F-19050F929CD1   # slide 1, citation
+    rect: [462, 812, 996, 57]
+    url: https://doi.org/10.1017/jfm.2022.671
+    label: "Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+  - slide: 061BD6D6-9F2A-48BA-851D-A9607D1DDEF5   # slide 2, large QR code and address
+    rect: [622, 368, 676, 700]
+    url: https://basilisk.fr/sandbox/vatsal/
+    label: "Basilisk sandbox of Vatsal Sanjay"
+  - slide: 061BD6D6-9F2A-48BA-851D-A9607D1DDEF5   # slide 2, QR code “Paper code”
+    rect: [5, 755, 248, 308]
+    url: https://github.com/VatsalSy/Taylor-Culick-retractions
+    label: "Code for the paper (VatsalSy/Taylor-Culick-retractions on GitHub)"
+  - slide: 1598DA4B-A5EA-4B18-A322-72B31329615A   # slide 3, video credit
+    rect: [160, 1036, 1602, 44]
+    url: https://fyfluiddynamics.com/2011/10/high-speed-video-of-a-soap-bubble-being-popped/
+    label: "FYFD: high-speed video of a soap bubble being popped"
+  - slide: EFEFDC7F-48A4-4C09-8CA3-A912AA7E64CF   # slide 39, photo credit
+    rect: [691, 762, 821, 49]
+    url: https://physics.stackexchange.com/q/101862
+    label: "Photo: ile, Physics Stack Exchange, CC BY-SA 3.0"
+  - slide: 1B067D83-9BF8-4E16-AA86-29F4F9E14E62   # slide 51, QR code
+    rect: [0, 4, 296, 332]
+    url: https://basilisk.fr/sandbox/vatsal/ThreePhase/
+    label: "Basilisk code for the three-phase method"
+  - slide: 99420938-2E64-490A-AE3F-93BDEF1172E9   # slide 52, QR code
+    rect: [0, 4, 296, 332]
+    url: https://basilisk.fr/sandbox/vatsal/ThreePhase/
+    label: "Basilisk code for the three-phase method"
+  - slide: 05605051-D259-430C-91D2-2A6FC4CD0C0C   # slide 68, QR code “Paper (DOI)”
+    rect: [1505, 31, 388, 432]
+    url: https://doi.org/10.1017/jfm.2022.671
+    label: "Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+  - slide: 05605051-D259-430C-91D2-2A6FC4CD0C0C   # slide 68, first page of the paper
+    rect: [705, 198, 790, 521]
+    url: https://doi.org/10.1017/jfm.2022.671
+    label: "First page of the paper: Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+  - slide: 05605051-D259-430C-91D2-2A6FC4CD0C0C   # slide 68, QR code “Code”
+    rect: [1502, 636, 292, 337]
+    url: https://github.com/VatsalSy/Taylor-Culick-retractions
+    label: "Code for the paper (VatsalSy/Taylor-Culick-retractions on GitHub)"
+  - slide: 05605051-D259-430C-91D2-2A6FC4CD0C0C   # slide 68, address
+    rect: [1365, 980, 299, 76]
+    url: https://comphy-lab.org/
+    label: "Computational Multiphase Physics Lab"
+
+titles:
+  D11AAFFF-9B7F-466F-AA3F-19050F929CD1: "Taylor–Culick retractions and the influence of the surroundings"
+  061BD6D6-9F2A-48BA-851D-A9607D1DDEF5: "Simulation code"
+  1598DA4B-A5EA-4B18-A322-72B31329615A: "Real life examples"
+  E4FC0C85-AF1E-4D35-A3B6-246C92B0BD8B: "Classical Taylor–Culick retraction"
+  323C1718-A781-496F-A212-20692210C5EF: "Dupré’s & Rayleigh’s calculations"
+  5BFA03B9-68E2-40F6-A9E3-092CCCAF894B: "Dupré–Rayleigh paradox"
+  29E25E27-B3BD-459A-9085-B55C4DD8ECD1: "Classical Taylor–Culick retraction: simulation"
+  2A7A8BA2-E655-41CA-87EB-F0170FC7785C: "How to calculate the viscous dissipation?"
+  56F1BAC6-3330-49EC-B4F4-C7FC03D66E0C: "Energy lost due to plastic collision"
+  5EDBE4E6-A31C-4C6D-AE70-D14ED4189639: "Classical Taylor–Culick retraction: force and energy perspectives"
+  05B8956F-D3B8-4D88-BDAF-181631DF3F04: "Classical Taylor–Culick retraction: velocity and dissipation fields"
+  A9E6ECFC-DE9B-40D9-9DD8-F09266E5B1E4: "Energy budget: classical Taylor–Culick retraction"
+  50296913-FFCF-44EE-92CE-FC7E4E2C9CA4: "Energy budget: classical Taylor–Culick retraction, kinetic energy"
+  2E8012CB-88EE-437B-A2C1-36C098C04EDD: "Energy budget: classical Taylor–Culick retraction, kinetic energy and dissipation"
+  75E9E437-1756-42D2-92A6-00E0D45A23DC: "Synopsis of classical Taylor–Culick retractions"
+  2F856D0F-6E4E-4E0E-A44C-C1F7CEB72709: "What happens if the surrounding medium is not air?"
+  0ABB00D2-B37C-4C71-85F6-6E5BFE78DD78: "2-phase Taylor–Culick retraction"
+  7030BAAB-8091-481F-A5FD-B3BA37B49E9F: "Problem statement: 2-phase case"
+  93B2A41E-05F8-4DC8-969F-2CF180951ABD: "2-phase Taylor–Culick retraction: inertial limit"
+  75B290B5-E8B3-4606-904E-25EF44B996CD: "Classical & 2-phase Taylor–Culick retraction: classical case"
+  932CFD64-F9E9-4EE6-9965-C08616FE9550: "Classical & 2-phase Taylor–Culick retraction: both cases"
+  C022A89C-1C23-4A08-BE6E-81D7F4029D27: "Weber number against Ohnesorge number"
+  E32B4E2F-627B-48F0-BF8F-192C0FF8BDD1: "Weber number against Ohnesorge number: inertial scaling"
+  62A592AF-A24E-4748-9E17-53EF75D47662: "2-phase Taylor–Culick retraction: viscous limit"
+  EF3A3497-ADAC-45E8-BCBB-DCFABAAAD4B9: "Classical & 2-phase Taylor–Culick retraction: four cases"
+  0B13DD6D-0819-4995-AA54-AEAFDFC6BBF1: "Weber number against Ohnesorge number: 2-phase case"
+  7A8FB749-CDAF-4031-976F-362F4A3FCF10: "Weber number against Ohnesorge number: 2-phase simulations"
+  E618FB93-8D63-446F-81E5-36B0277B253A: "Weber number against Ohnesorge number: simulations and experiments"
+  A269D832-CEFD-4FF6-8748-6DCF832123D5: "Weber number against Ohnesorge number: inertial and viscous scalings"
+  2C889707-F641-490E-9ABA-FF6582023FAA: "How can we understand the scaling for retraction velocity? 2-phase case"
+  EC079001-B6B3-4C04-A77D-94DDC61FE4BD: "Dynamics: 2-phase case"
+  8B9FC665-CB60-49E3-BD11-E5CC348740EB: "2-phase Taylor–Culick retraction: capillary and Weber numbers"
+  F6A81EDD-A14D-4A38-8EBA-BDF7E7EB3BEF: "2-phase Taylor–Culick retraction: energy"
+  69E0FF96-104A-4396-A290-5B3623A3C5D2: "2-phase Taylor–Culick retraction: energy partition"
+  33F56A8C-CEBC-484D-B7C4-99D4B41E0BBF: "Synopsis of classical & 2-phase Taylor–Culick retractions"
+  3E9D900A-FF43-4FDC-B2A9-BC11E888DAA0: "Summary so far"
+  2614349C-5968-4E56-99C5-E96F89F4ECAD: "Summary so far: Capillary number"
+  8B6BF30C-526E-4460-863D-7E21E052F8E0: "The story continues…"
+  EFEFDC7F-48A4-4C09-8CA3-A912AA7E64CF: "Motivation"
+  401D0F7C-B615-4119-B798-40BD594AA57A: "Experimental setup: 3-phase case"
+  1B30FD07-78A3-4BD7-9E35-5FFBEBF6EE16: "Effect of viscosity: 3-phase case"
+  A3CC43D0-4126-418A-BBC4-C98BF04652B5: "Rupture dynamics: 3-phase case, 10 cSt"
+  D092D315-B91B-45B7-81B8-B84055B9AD34: "Rupture dynamics: 3-phase case, all oils"
+  0A3892C4-0311-4E7F-93AE-8A5F3C6396F7: "Rupture dynamics at early times: 3-phase case, 10 cSt"
+  5A672471-506F-47C5-84BF-69A887F77782: "Rupture dynamics at early times: 3-phase case, all oils"
+  89F70DF2-5A28-4B35-A27E-CD0162815B59: "Effect of viscosity on the retraction velocity"
+  23E34534-84DB-4F1D-94CF-7920FDDED3F9: "Effect of viscosity on the retraction velocity: experiments"
+  7E3FA0B7-E603-41BE-AF1D-44706B7964BA: "Effect of viscosity on the retraction velocity: scaling"
+  82264B7F-9F1E-4146-A6A9-FB1383DE4A17: "How can we understand the scaling for retraction velocity? 3-phase case"
+  A563CB26-0C5D-4F3F-B0E1-A23BC3323674: "Problem statement: 3-phase case"
+  1B067D83-9BF8-4E16-AA86-29F4F9E14E62: "Note on modeling: 3-phase case, first tracer"
+  99420938-2E64-490A-AE3F-93BDEF1172E9: "Note on modeling: 3-phase case, second tracer"
+  317BD759-B58D-4E36-97B8-06FDA2B049A8: "Numerics: 3-phase"
+  059FCB50-9593-4705-BD87-731829DEFEF2: "Typical 3-phase retraction scenarios"
+  F3C01E98-F349-4C7A-BBEB-A0ED70376916: "Retraction velocity: 2-phase case"
+  41441E7F-0425-4807-A69F-E44CBC959230: "2- and 3-phase Taylor–Culick retractions: water experiments"
+  332A1CA1-29C7-4C16-9B7D-98CFA421C914: "2- and 3-phase Taylor–Culick retractions: glycerol–water experiments"
+  5BCF6B9E-D3F7-41B7-9D44-42D08CE20C3D: "2- and 3-phase Taylor–Culick retractions: simulations"
+  83C6641F-84C5-47DF-9229-C83BA036FA9B: "2- and 3-phase Taylor–Culick retractions: scalings"
+  07C56788-AB1F-4186-AB11-E8CF8F84F53E: "Dynamics of 3-phase case: energy balance"
+  D38D5F23-78C1-4E2A-9B55-93C9616CE81E: "Local viscous dissipation"
+  FB1147E2-8EFC-4D2B-A36D-F024C094774F: "Where does viscous dissipation happen?"
+  CF2FE13C-76BF-47AD-80EB-0E90BC71F996: "Total viscous dissipation"
+  9DBAD173-2F3E-4F4D-9FB8-C80B53A3FF4E: "Dynamics of 3-phase case: scaling for the retraction velocity"
+  40F34A0E-9BAA-4E0A-BAD1-3A9CD7209AD9: "Conclusion"
+  EAF73C09-5AE9-44CE-90FA-2EB1547A3939: "One more thing…"
+  5A8F3413-2B33-4674-AB12-BD72D2A03EA2: "Acknowledgements"
+  05605051-D259-430C-91D2-2A6FC4CD0C0C: "Thank you!"
+  73260E8F-4221-44D5-BE2F-9DCCDE4A6D96: "Backup: dynamics"
+  DF8D1E01-6E0D-4048-9077-9B16F25B7A79: "Backup: how literature treats θ beyond small angles?"
+
+changelog:
+  - date: "2026-12-22"
+    note: "First web version of the talk on Taylor–Culick retractions and the influence of the surroundings."

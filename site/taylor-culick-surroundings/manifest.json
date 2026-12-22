@@ -1,0 +1,2357 @@
+{
+  "schema": 2,
+  "slug": "taylor-culick-surroundings",
+  "title": "Taylor–Culick retractions and the influence of the surroundings",
+  "subtitle": "How the medium around a liquid film sets its retraction speed",
+  "speaker": "Vatsal Sanjay",
+  "updated": "2026-12-22",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "media_base": "https://media.comphy-lab.org/talks/taylor-culick-surroundings/",
+  "videos": {
+    "v01": {
+      "src": "d75e470938715fb2.mp4",
+      "poster": "eeeabf2cefad31a8.webp",
+      "width": 376,
+      "height": 360,
+      "duration": 6.467,
+      "credit": null
+    },
+    "v02": {
+      "src": "71c2871da2747aa6.mp4",
+      "poster": "60bbb20dcfab4236.webp",
+      "width": 1508,
+      "height": 212,
+      "duration": 15.133,
+      "credit": null
+    },
+    "v03": {
+      "src": "be24982672e7d996.mp4",
+      "poster": "1c0af7569dcee903.webp",
+      "width": 1268,
+      "height": 852,
+      "duration": 15.133,
+      "credit": null
+    },
+    "v04": {
+      "src": "f5daf629e1b51803.mp4",
+      "poster": "48d3b8174b8189d3.webp",
+      "width": 1268,
+      "height": 852,
+      "duration": 15.133,
+      "credit": null
+    },
+    "v05": {
+      "src": "0b1cfdc917494e6d.mp4",
+      "poster": "6e669ff229b22d33.webp",
+      "width": 1508,
+      "height": 476,
+      "duration": 11.667,
+      "credit": null
+    },
+    "v06": {
+      "src": "86a154be278cc7d3.mp4",
+      "poster": "7ee139f88b72a320.webp",
+      "width": 1508,
+      "height": 476,
+      "duration": 9.8,
+      "credit": null
+    },
+    "v07": {
+      "src": "5d0627aef533d6e0.mp4",
+      "poster": "1f48043e642b68da.webp",
+      "width": 512,
+      "height": 384,
+      "duration": 1.94,
+      "credit": null
+    },
+    "v08": {
+      "src": "0661bd4969fedce9.mp4",
+      "poster": "c13fecbf71977391.webp",
+      "width": 512,
+      "height": 384,
+      "duration": 4.0,
+      "credit": null
+    },
+    "v09": {
+      "src": "64467d0651d3a5d6.mp4",
+      "poster": "cecbeddf5d0f1f29.webp",
+      "width": 1508,
+      "height": 476,
+      "duration": 6.534,
+      "credit": null
+    },
+    "v10": {
+      "src": "4034a0a4d319e798.mp4",
+      "poster": "f40c15121b24e06c.webp",
+      "width": 1508,
+      "height": 476,
+      "duration": 10.067,
+      "credit": null
+    },
+    "v11": {
+      "src": "5a334824238d345a.mp4",
+      "poster": "b774495f27dabc81.webp",
+      "width": 1508,
+      "height": 476,
+      "duration": 12.866,
+      "credit": null
+    }
+  },
+  "youtube": {},
+  "slides": [
+    {
+      "id": "D11AAFFF-9B7F-466F-AA3F-19050F929CD1",
+      "n": 1,
+      "title": "Taylor–Culick retractions and the influence of the surroundings",
+      "text": "Taylor–Culick retractions and the influence of the surroundings. Vatsal Sanjay. V. Sanjay, U. Sen, P. Kant & D. Lohse, J. Fluid Mech. 948, A14 (2022).",
+      "states": [
+        {
+          "image": "ceb89cbff81885f1.webp",
+          "overlay": null,
+          "image2x": "2c5647b431dbaf42.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            462,
+            812,
+            996,
+            57
+          ],
+          "url": "https://doi.org/10.1017/jfm.2022.671",
+          "label": "Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+        }
+      ]
+    },
+    {
+      "id": "061BD6D6-9F2A-48BA-851D-A9607D1DDEF5",
+      "n": 2,
+      "title": "Simulation code",
+      "text": "Simulation code. Basilisk C by S. Popinet & team. QR codes link to the author's Basilisk sandbox, https://basilisk.fr/sandbox/vatsal/, and to the paper's code, github.com/VatsalSy/Taylor-Culick-retractions.",
+      "states": [
+        {
+          "image": "1421cbfe57b31248.webp",
+          "overlay": null,
+          "image2x": "304df5e758be8b9c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            622,
+            368,
+            676,
+            700
+          ],
+          "url": "https://basilisk.fr/sandbox/vatsal/",
+          "label": "Basilisk sandbox of Vatsal Sanjay"
+        },
+        {
+          "rect": [
+            5,
+            755,
+            248,
+            308
+          ],
+          "url": "https://github.com/VatsalSy/Taylor-Culick-retractions",
+          "label": "Code for the paper (VatsalSy/Taylor-Culick-retractions on GitHub)"
+        }
+      ]
+    },
+    {
+      "id": "1598DA4B-A5EA-4B18-A322-72B31329615A",
+      "n": 3,
+      "title": "Real life examples",
+      "text": "Real life examples. A high-speed video of a soap bubble being popped: the hole in the film grows around the bubble. Video from https://fyfluiddynamics.com/2011/10/high-speed-video-of-a-soap-bubble-being-popped/",
+      "states": [
+        {
+          "image": "5f3006022f474360.webp",
+          "overlay": null,
+          "image2x": "bfef099013d38557.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "3af7c533ab6e1b57.webp",
+          "overlay": null,
+          "image2x": "8c5abee8d20fa393.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v01",
+              "rect": [
+                539,
+                191,
+                843,
+                807
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            160,
+            1036,
+            1602,
+            44
+          ],
+          "url": "https://fyfluiddynamics.com/2011/10/high-speed-video-of-a-soap-bubble-being-popped/",
+          "label": "FYFD: high-speed video of a soap bubble being popped"
+        }
+      ]
+    },
+    {
+      "id": "E4FC0C85-AF1E-4D35-A3B6-246C92B0BD8B",
+      "n": 4,
+      "title": "Classical Taylor–Culick retraction",
+      "text": "Classical Taylor–Culick retraction. Top view: a soap film retracting in air (Savva & Bush, J. Fluid Mech. 626, 211–240 (2009)). Side view: a water film (f) of thickness h0 in air (a), with surface tension γ_fa on both sides, retracts with velocity v_f; R(t) is the hole radius. Oh_f = η_f/√(ρ_f(2γ_fa)h0). The Taylor–Culick velocity is v_f = v_TC = √(2γ_fa/(ρ_f h0)).",
+      "states": [
+        {
+          "image": "6d394e177949c891.webp",
+          "overlay": null,
+          "image2x": "369a01f35e228040.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "55e41a9fa9f7bb2e.webp",
+          "overlay": null,
+          "image2x": "bc5d2945d3f75b8f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "418232e24b37aa23.webp",
+          "overlay": null,
+          "image2x": "c1c31ef35102cfb8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "911d0cb8691757c4.webp",
+          "overlay": null,
+          "image2x": "db2ddd668a491cb4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "323C1718-A781-496F-A212-20692210C5EF",
+      "n": 5,
+      "title": "Dupré’s & Rayleigh’s calculations",
+      "text": "Dupré's & Rayleigh's calculations. Rayleigh (1891), Some applications of photography, with the photograph of a bursting soap film and Rayleigh's account of Dupré's calculation of the speed of rupture. Rate of change in surface energy equals rate of change of kinetic energy: d/dt(½mv²) = 2γ_fa(2πR)v, that is ½ (dm/dt) v² = 2γ_fa(2πR)v.",
+      "states": [
+        {
+          "image": "34eac471afbfbd9a.webp",
+          "overlay": null,
+          "image2x": "6d599dca91ccc3ba.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "408ab56331add3c4.webp",
+          "overlay": null,
+          "image2x": "107df0ef0501ee89.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "af93a6f06c1ae940.webp",
+          "overlay": null,
+          "image2x": "12c0eec259e357d8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a58edb81235b324f.webp",
+          "overlay": null,
+          "image2x": "5d2209e6e5642d52.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b8cddc927f7b2b83.webp",
+          "overlay": null,
+          "image2x": "62381bee13abea7d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9fd6d5f376888097.webp",
+          "overlay": null,
+          "image2x": "50bc92ad39b87258.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "dc72b8aad1874b8a.webp",
+          "overlay": null,
+          "image2x": "6b5de0ec81940bbc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5BFA03B9-68E2-40F6-A9E3-092CCCAF894B",
+      "n": 6,
+      "title": "Dupré–Rayleigh paradox",
+      "text": "Dupré–Rayleigh paradox. Rate of change in surface energy equals rate of change of kinetic energy. With dm/dt = ρvh(2πR), v = √(4γ_fa/(ρh0)). This velocity did not agree with the experimental observations!",
+      "states": [
+        {
+          "image": "229436de35188150.webp",
+          "overlay": null,
+          "image2x": "99055f1dfb461722.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "faee1719adf863e1.webp",
+          "overlay": null,
+          "image2x": "cd092b04d835b0ed.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "29E25E27-B3BD-459A-9085-B55C4DD8ECD1",
+      "n": 7,
+      "title": "Classical Taylor–Culick retraction: simulation",
+      "text": "Classical Taylor–Culick retraction. A simulation at Oh_f = 0.05, Oh ≡ Oh_f = η_f/√(ρ_f(2γ_fa)h0): the film retracts and a rim forms at its edge. Left half: velocity magnitude ‖v‖/v_γ from 0 to 1; right half: viscous dissipation log10(2Oh(D:D)τ_γ²) from −5 to 0, with D = (∇v + (∇v)^T)/2. τ_γ = √(ρ_f h0³/(2γ_af)), v_γ = √(2γ_af/(ρ_f h0)). Even in the inertial limit, cannot neglect viscous dissipation in the thin film.",
+      "states": [
+        {
+          "image": "6c2be3e3ed3f92a6.webp",
+          "overlay": null,
+          "image2x": "fe5c8369afe367aa.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "6c2be3e3ed3f92a6.webp",
+          "overlay": "b1dc4608d0b31c52.webp",
+          "image2x": "fe5c8369afe367aa.webp",
+          "overlay2x": "5dab9935777fbb32.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                0,
+                277,
+                1920,
+                269
+              ]
+            }
+          ]
+        },
+        {
+          "image": "cce7e2d4cc430fb0.webp",
+          "overlay": "802b4f9a2e49b2e8.webp",
+          "image2x": "53167cf34c28f501.webp",
+          "overlay2x": "1ca090efcf9a5322.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                0,
+                277,
+                1920,
+                269
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2A7A8BA2-E655-41CA-87EB-F0170FC7785C",
+      "n": 8,
+      "title": "How to calculate the viscous dissipation?",
+      "text": "How to calculate the viscous dissipation?",
+      "states": [
+        {
+          "image": "75500d0c4eb48913.webp",
+          "overlay": null,
+          "image2x": "62af842d8c5c0045.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "56F1BAC6-3330-49EC-B4F4-C7FC03D66E0C",
+      "n": 9,
+      "title": "Energy lost due to plastic collision",
+      "text": "Energy lost due to plastic collision. P.-G. de Gennes, Mechanics of soft interfaces, Faraday Discuss. 104, 1–8 (1996), with his portrait. A rim of mass m moving at v collects mass dm; in the frame of reference of the rim, the energy dissipated is Ė_d = ½ (dm/dt) v².",
+      "states": [
+        {
+          "image": "96f348e9bf667250.webp",
+          "overlay": null,
+          "image2x": "cead245867bddb78.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e8054bbbb704f5c3.webp",
+          "overlay": null,
+          "image2x": "f95b61160437a63b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e9356296540c211e.webp",
+          "overlay": null,
+          "image2x": "28267e993427b745.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "d6265c90f312bb3e.webp",
+          "overlay": null,
+          "image2x": "3f01413bca9f5eda.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "02c7387f5c7137aa.webp",
+          "overlay": null,
+          "image2x": "b26e582712b989d0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "68ea8da2d45d8da9.webp",
+          "overlay": null,
+          "image2x": "d90931b922d057e1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5EDBE4E6-A31C-4C6D-AE70-D14ED4189639",
+      "n": 10,
+      "title": "Classical Taylor–Culick retraction: force and energy perspectives",
+      "text": "Classical Taylor–Culick retraction: force and energy perspectives. Force perspective (G. I. Taylor): dP/dt = 2γ_fa(2πR), d(mv_f)/dt = 2γ_fa(2πR), d(mv_f)/dt = v_f dm/dt = ρv_f²h0(2πR), so v_f = √(2γ_fa/(ρh0)). Energy perspective (F. E. C. Culick): F dR/dt = 2γ_fa(2πR)v_f = d/dt(½mv_f²) + ½ (dm/dt) v_f², so v_f = √(2γ_fa/(ρh0)). G. I. Taylor, The dynamics of thin sheets of fluid III. Disintegration of fluid sheets, Proc. R. Soc. A 253, 313–321 (1959). F. E. C. Culick, Comments on a ruptured soap film, J. Appl. Phys. 31, 1128 (1960). Portraits of Taylor and Culick.",
+      "states": [
+        {
+          "image": "04656570c706e15d.webp",
+          "overlay": null,
+          "image2x": "0bcb0942eda42942.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "395b714adbe76c0f.webp",
+          "overlay": null,
+          "image2x": "9066f665fe1ace67.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b81c4daff165f7d6.webp",
+          "overlay": null,
+          "image2x": "7154517fa1c6a0cc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f284e47be09874ab.webp",
+          "overlay": null,
+          "image2x": "895dac7f3a972a8c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9281e69492187137.webp",
+          "overlay": null,
+          "image2x": "33d20f234c9d33bb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "ce3e10ad16f17209.webp",
+          "overlay": null,
+          "image2x": "4dac796750d2d9fa.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7b37efc69d805da1.webp",
+          "overlay": null,
+          "image2x": "bd5c320312b9cb63.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9d91392ede69abac.webp",
+          "overlay": null,
+          "image2x": "4b9316a2c17c309e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "6bc20f9c50808ff8.webp",
+          "overlay": null,
+          "image2x": "22d0eee78604994b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "22ca4067c7888edb.webp",
+          "overlay": null,
+          "image2x": "2b073f83cf76b45e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "05B8956F-D3B8-4D88-BDAF-181631DF3F04",
+      "n": 11,
+      "title": "Classical Taylor–Culick retraction: velocity and dissipation fields",
+      "text": "Classical Taylor–Culick retraction: velocity and dissipation fields. The simulation at Oh_f = 0.05, Oh ≡ Oh_f = η_f/√(ρ_f(2γ_fa)h0), shown up to t/τ_γ = 50.5, with close-ups of the retracting rim: velocity magnitude ‖v‖/v_γ (left) and viscous dissipation log10(2Oh(D:D)τ_γ²) (right).",
+      "states": [
+        {
+          "image": "d2ccc2ef1557c827.webp",
+          "overlay": null,
+          "image2x": "9cd4217ed7f28f48.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "cefe71017f1e883d.webp",
+          "overlay": "028b70908d7afa26.webp",
+          "image2x": "5b8381bec9a9b450.webp",
+          "overlay2x": "bb1b79954f548196.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v02",
+              "rect": [
+                0,
+                277,
+                1920,
+                269
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v03",
+              "rect": [
+                1249,
+                591,
+                666,
+                448
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v04",
+              "rect": [
+                5,
+                591,
+                666,
+                448
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A9E6ECFC-DE9B-40D9-9DD8-F09266E5B1E4",
+      "n": 12,
+      "title": "Energy budget: classical Taylor–Culick retraction",
+      "text": "Energy budget: classical Taylor–Culick retraction. Axes of −Ė/Ė_γ from 0 to 1 against the dimensionless hole radius R̃ from 0 to 150, next to the dissipation field around the rim. Culick, J. Appl. Phys. 31, 1128 (1960).",
+      "states": [
+        {
+          "image": "3107e193ebe29e10.webp",
+          "overlay": null,
+          "image2x": "a3797d61c86ca4a1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "50296913-FFCF-44EE-92CE-FC7E4E2C9CA4",
+      "n": 13,
+      "title": "Energy budget: classical Taylor–Culick retraction, kinetic energy",
+      "text": "Energy budget: classical Taylor–Culick retraction. The kinetic energy rate Ė_k settles to half of the surface energy release rate, −Ė/Ė_γ = 0.5.",
+      "states": [
+        {
+          "image": "7aa4e33ab09e4645.webp",
+          "overlay": null,
+          "image2x": "e1a45ea82512d612.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2E8012CB-88EE-437B-A2C1-36C098C04EDD",
+      "n": 14,
+      "title": "Energy budget: classical Taylor–Culick retraction, kinetic energy and dissipation",
+      "text": "Energy budget: classical Taylor–Culick retraction. The kinetic energy rate Ė_k and the dissipation rate Ė_d each settle to half of the surface energy release rate: −ΔĖ_γ(t) ≈ Ė_k(t)^f + Ė_d(t)^f, with Ė_d = ½ (dm/dt) v². Culick, J. Appl. Phys. 31, 1128 (1960).",
+      "states": [
+        {
+          "image": "940f0b1560baeec4.webp",
+          "overlay": null,
+          "image2x": "59d59212064f5274.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "ada3959925866c2b.webp",
+          "overlay": null,
+          "image2x": "088a23d1a66a409f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f9a51872cb9802b4.webp",
+          "overlay": null,
+          "image2x": "4b7687454e650756.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "75E9E437-1756-42D2-92A6-00E0D45A23DC",
+      "n": 15,
+      "title": "Synopsis of classical Taylor–Culick retractions",
+      "text": "Synopsis of classical Taylor–Culick retractions. v_f = v_TC = √(2γ_fa/(ρ_f h0)). Even in the inertial limit, cannot neglect viscous dissipation in the thin film: −ΔĖ_γ(t) ≈ Ė_k(t)^f + Ė_d(t)^f. Dissipation is independent of viscosity: Ė_d = ½ (dm/dt) v².",
+      "states": [
+        {
+          "image": "f9ff295f21d32140.webp",
+          "overlay": null,
+          "image2x": "f1328b2ad64c5933.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "d80b845911547a30.webp",
+          "overlay": null,
+          "image2x": "2eeaaa25a887efd1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "d307203b36275850.webp",
+          "overlay": null,
+          "image2x": "a644a0701daa981b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a78441bcf574af90.webp",
+          "overlay": null,
+          "image2x": "c42f6f73fd5ac357.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2F856D0F-6E4E-4E0E-A44C-C1F7CEB72709",
+      "n": 16,
+      "title": "What happens if the surrounding medium is not air?",
+      "text": "What happens if the surrounding medium is not air? The classical configuration, a water film in air, next to a water film surrounded by oil (s).",
+      "states": [
+        {
+          "image": "bb2908d88a1ae061.webp",
+          "overlay": null,
+          "image2x": "723f3ae25b0d3450.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "6fc643ad7f952f7e.webp",
+          "overlay": null,
+          "image2x": "aaba23fa488ee4bb.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0ABB00D2-B37C-4C71-85F6-6E5BFE78DD78",
+      "n": 17,
+      "title": "2-phase Taylor–Culick retraction",
+      "text": "2-phase Taylor–Culick retraction. É. Reyssat & D. Quéré, Bursting of a fluid film in a viscous environment, Europhys. Lett. 76, 236–242 (2006). Top view: a soap film bursting in oil. Side view: a water film (f) in oil (s), with interfacial tension γ_sf on both sides.",
+      "states": [
+        {
+          "image": "47f491d3576637ec.webp",
+          "overlay": null,
+          "image2x": "e8687c1945bbc3d0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4c759ceeb0697edd.webp",
+          "overlay": null,
+          "image2x": "c9009fb603c28fee.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7030BAAB-8091-481F-A5FD-B3BA37B49E9F",
+      "n": 18,
+      "title": "Problem statement: 2-phase case",
+      "text": "Problem statement: 2-phase case. A water film (f) of thickness h0 in oil (s) retracts with velocity v_f; R is the hole radius. Oh_f = η_f/√(ρ_f(2γ_fs)h0) and Oh_s = η_s/√(ρ_f(2γ_fs)h0).",
+      "states": [
+        {
+          "image": "84f46073c03ab86e.webp",
+          "overlay": null,
+          "image2x": "7c0747cd5d901dc3.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "dfc02812e944073d.webp",
+          "overlay": null,
+          "image2x": "4b5fd8964544b072.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "93B2A41E-05F8-4DC8-969F-2CF180951ABD",
+      "n": 19,
+      "title": "2-phase Taylor–Culick retraction: inertial limit",
+      "text": "2-phase Taylor–Culick retraction: inertial limit. Control parameters Oh_s and Oh_f. A simulation at Oh_f = 0.03 and Oh_s = 0.01: velocity magnitude ‖v_i‖/v_f (left) and viscous dissipation log10(ε/ε_max) (right), with ε = 2ηD_ijD_ij and D_ij = ½(∂_jV_i + ∂_iV_j). Response: We_f = ρ_f v_f² h0/(2γ_fs) and Ca_s = η_s v_s/(2γ_fs), with v_f = v_s.",
+      "states": [
+        {
+          "image": "df65bfed8c9106e4.webp",
+          "overlay": null,
+          "image2x": "f5bc43cb42286011.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a5cf0748d837810a.webp",
+          "overlay": null,
+          "image2x": "9e29789a8a5dcc70.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a5cf0748d837810a.webp",
+          "overlay": "2cb51c2686de8a8f.webp",
+          "image2x": "9e29789a8a5dcc70.webp",
+          "overlay2x": "49b5c135db886a24.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                184,
+                376,
+                1552,
+                490
+              ]
+            }
+          ]
+        },
+        {
+          "image": "b341dd232a729fdf.webp",
+          "overlay": "2cb51c2686de8a8f.webp",
+          "image2x": "581dd9e23457749f.webp",
+          "overlay2x": "49b5c135db886a24.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                184,
+                376,
+                1552,
+                490
+              ]
+            }
+          ]
+        },
+        {
+          "image": "723c726c420c1088.webp",
+          "overlay": "2cb51c2686de8a8f.webp",
+          "image2x": "87a651495644fe8e.webp",
+          "overlay2x": "49b5c135db886a24.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                184,
+                376,
+                1552,
+                490
+              ]
+            }
+          ]
+        },
+        {
+          "image": "a70dc55c75688d5a.webp",
+          "overlay": "f5db97828f401625.webp",
+          "image2x": "978c1766ec3d52ff.webp",
+          "overlay2x": "49b5c135db886a24.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v05",
+              "rect": [
+                184,
+                376,
+                1552,
+                490
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75B290B5-E8B3-4606-904E-25EF44B996CD",
+      "n": 20,
+      "title": "Classical & 2-phase Taylor–Culick retraction: classical case",
+      "text": "Classical & 2-phase Taylor–Culick retraction. Classical TC: Oh_s = 0.0001 at t/t_γ = 20. Oh_f = 0.03.",
+      "states": [
+        {
+          "image": "7f4e5e155e8eb6ea.webp",
+          "overlay": null,
+          "image2x": "92d9e0e166947380.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "932CFD64-F9E9-4EE6-9965-C08616FE9550",
+      "n": 21,
+      "title": "Classical & 2-phase Taylor–Culick retraction: both cases",
+      "text": "Classical & 2-phase Taylor–Culick retraction. Classical TC at Oh_s = 0.0001 and 2-phase TC at Oh_s = 0.01, both at t/t_γ = 20; Oh_f = 0.03.",
+      "states": [
+        {
+          "image": "9db03b6905d9ad53.webp",
+          "overlay": null,
+          "image2x": "fc9b01c4f9dee74e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "C022A89C-1C23-4A08-BE6E-81D7F4029D27",
+      "n": 22,
+      "title": "Weber number against Ohnesorge number",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: empty axes, We_f from 10⁻⁵ to 1.",
+      "states": [
+        {
+          "image": "80fa171b9725c6ee.webp",
+          "overlay": null,
+          "image2x": "80461b1a174d6d0d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "E32B4E2F-627B-48F0-BF8F-192C0FF8BDD1",
+      "n": 23,
+      "title": "Weber number against Ohnesorge number: inertial scaling",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: the inertial scaling We_f ∼ Oh_s⁰.",
+      "states": [
+        {
+          "image": "a8b03665f17a311d.webp",
+          "overlay": null,
+          "image2x": "f2b4a0b17e7e75d9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "62A592AF-A24E-4748-9E17-53EF75D47662",
+      "n": 24,
+      "title": "2-phase Taylor–Culick retraction: viscous limit",
+      "text": "2-phase Taylor–Culick retraction: viscous limit. A simulation at Oh_f = 0.03 and Oh_s = 100, shown at t/(t_γ Oh_s) = 2: velocity magnitude ‖v_i‖/v_f and viscous dissipation log10(ε/ε_max).",
+      "states": [
+        {
+          "image": "c40fd23e40e2d332.webp",
+          "overlay": null,
+          "image2x": "e9bbc0bc2a3745c0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "bf77bb05fbc13579.webp",
+          "overlay": "eafe8f37cbc9f0be.webp",
+          "image2x": "bcb4b7d4bace9595.webp",
+          "overlay2x": "8d770fc27e54dd01.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v06",
+              "rect": [
+                -9,
+                234,
+                1938,
+                612
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EF3A3497-ADAC-45E8-BCBB-DCFABAAAD4B9",
+      "n": 25,
+      "title": "Classical & 2-phase Taylor–Culick retraction: four cases",
+      "text": "Classical & 2-phase Taylor–Culick retraction. Four simulations at Oh_f = 0.03: classical TC at Oh_s = 0.0001 (t/t_γ = 20) and 2-phase TC at Oh_s = 0.01 (t/t_γ = 20), Oh_s = 1 (t/t_γ = 50) and Oh_s = 100 (t/t_γ = 5000). As Oh_s grows, dissipation moves from the film into the surrounding oil.",
+      "states": [
+        {
+          "image": "bc05a038ac63a440.webp",
+          "overlay": null,
+          "image2x": "d164903b9f691b29.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0B13DD6D-0819-4995-AA54-AEAFDFC6BBF1",
+      "n": 26,
+      "title": "Weber number against Ohnesorge number: 2-phase case",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: the inertial scaling We_f ∼ Oh_s⁰.",
+      "states": [
+        {
+          "image": "34b922c0191aaa94.webp",
+          "overlay": null,
+          "image2x": "9050559575b39a6a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7A8FB749-CDAF-4031-976F-362F4A3FCF10",
+      "n": 27,
+      "title": "Weber number against Ohnesorge number: 2-phase simulations",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: 2-phase simulations follow We_f ∼ Oh_s⁰ at small Oh_s and fall steeply at large Oh_s.",
+      "states": [
+        {
+          "image": "533c933d707e9470.webp",
+          "overlay": null,
+          "image2x": "9a650b8ba1d5bbfe.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "E618FB93-8D63-446F-81E5-36B0277B253A",
+      "n": 28,
+      "title": "Weber number against Ohnesorge number: simulations and experiments",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: 2-phase simulations together with the experiments of Reyssat and Quéré. Reyssat & Quéré, Europhys. Lett. 76, 236 (2006).",
+      "states": [
+        {
+          "image": "d617922705279cf8.webp",
+          "overlay": null,
+          "image2x": "faccbed059d4f6b7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A269D832-CEFD-4FF6-8748-6DCF832123D5",
+      "n": 29,
+      "title": "Weber number against Ohnesorge number: inertial and viscous scalings",
+      "text": "Weber number We_f against Oh_s, from 10⁻² to 10²: at large Oh_s, simulations and experiments follow We_f ∼ Oh_s⁻². Reyssat & Quéré, Europhys. Lett. 76, 236 (2006).",
+      "states": [
+        {
+          "image": "602d62e274e97987.webp",
+          "overlay": null,
+          "image2x": "3f1773e95b57221b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2C889707-F641-490E-9ABA-FF6582023FAA",
+      "n": 30,
+      "title": "How can we understand the scaling for retraction velocity? 2-phase case",
+      "text": "How can we understand the scaling for retraction velocity? We_f ∼ Oh_s⁻².",
+      "states": [
+        {
+          "image": "07c9afebd3f73a63.webp",
+          "overlay": null,
+          "image2x": "d519b7a19d68b859.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "EC079001-B6B3-4C04-A77D-94DDC61FE4BD",
+      "n": 31,
+      "title": "Dynamics: 2-phase case",
+      "text": "Dynamics. Capillary force during retraction vs. viscous resistance: F_γ ∼ F_η. With a Stokes flow/Oseen approximation, 2γ_fs ∼ η_s v_f, that is Ca_s ∼ Oh_s⁰ or, with v_f = v_s, We_f ∼ Oh_s⁻². The dissipation field around the rim at Oh_s = 100. Fraaije & Cazabat, J. Colloid Interface Sci. 133 (1989); Reddy et al., Phys. Rev. Fluids 5 (2020). Oh_f = η_f/√(ρ_f(2γ_fs)h0), Oh_s = η_s/√(ρ_f(2γ_fs)h0), We_f = ρ_f v_f² h0/(2γ_fs), Ca_s = η_s v_s/(2γ_fs).",
+      "states": [
+        {
+          "image": "b10cb9eb44d24ecb.webp",
+          "overlay": null,
+          "image2x": "59a3422cf4260d6a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e6792e6c1c80c834.webp",
+          "overlay": null,
+          "image2x": "56b93ac92ac24f55.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "385c6436e2dda7c7.webp",
+          "overlay": null,
+          "image2x": "0296f36600829bae.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "17a5f2a8cc4fecf8.webp",
+          "overlay": null,
+          "image2x": "0a099f0576a184b2.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "aa8cafec7749e78d.webp",
+          "overlay": null,
+          "image2x": "a06cc24dc178adf7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f3f7f7ad1e16a6eb.webp",
+          "overlay": null,
+          "image2x": "ad77c430f5178445.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "10efb1676af69516.webp",
+          "overlay": null,
+          "image2x": "dc9e6472f5054d01.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "cebcc9bebf7fbf0a.webp",
+          "overlay": null,
+          "image2x": "a28c22304512f23e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "8aaf014622dbc453.webp",
+          "overlay": null,
+          "image2x": "ac65b0e5a3fddd51.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "8B9FC665-CB60-49E3-BD11-E5CC348740EB",
+      "n": 32,
+      "title": "2-phase Taylor–Culick retraction: capillary and Weber numbers",
+      "text": "2-phase Taylor–Culick retraction. The results are independent of Oh_f = η_f/√(ρ_f(2γ_fs)h0). Capillary number Ca_s against Oh_s follows Ca_s ∼ Oh_s at small Oh_s and Ca_s ∼ Oh_s⁰ at large Oh_s; the Weber number follows We_f ∼ Oh_s⁰, then We_f ∼ Oh_s⁻². Reyssat & Quéré, Europhys. Lett. 76, 236 (2006).",
+      "states": [
+        {
+          "image": "cbc4db2c0bbd5ec1.webp",
+          "overlay": null,
+          "image2x": "ff0750db09327064.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9727cfc6f3b12e76.webp",
+          "overlay": null,
+          "image2x": "4cdb9c4e7367519c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "6431a7eb93ba5689.webp",
+          "overlay": null,
+          "image2x": "e6f277adc3f4120b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "F6A81EDD-A14D-4A38-8EBA-BDF7E7EB3BEF",
+      "n": 33,
+      "title": "2-phase Taylor–Culick retraction: energy",
+      "text": "2-phase Taylor–Culick retraction: energy. Axes of the long-time energy partition (Ė/ΔĖ_γ)_∞ from 0 to 1 against Oh_s from 10⁻² to 10².",
+      "states": [
+        {
+          "image": "f63e730568a5c8cb.webp",
+          "overlay": null,
+          "image2x": "22ac72a571d665b4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "69E0FF96-104A-4396-A290-5B3623A3C5D2",
+      "n": 34,
+      "title": "2-phase Taylor–Culick retraction: energy partition",
+      "text": "2-phase Taylor–Culick retraction: energy. As Oh_s grows, the dissipation share (Ė_d(f) + Ė_d(s))/ΔĖ_γ rises from 0.5 to 1 and the kinetic share (Ė_k(f) + Ė_k(s))/ΔĖ_γ falls from 0.5 to 0. Small Oh_s: surface energy goes to kinetic energy plus viscous dissipation. Large Oh_s: surface energy goes to viscous dissipation in the surrounding.",
+      "states": [
+        {
+          "image": "7c036c7b907405b7.webp",
+          "overlay": null,
+          "image2x": "04b33c43984326ad.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "3a762770527f1305.webp",
+          "overlay": null,
+          "image2x": "e91d1a5568b307c4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "843aafabb72573d9.webp",
+          "overlay": null,
+          "image2x": "64ec1aa4183c2bf2.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "33F56A8C-CEBC-484D-B7C4-99D4B41E0BBF",
+      "n": 35,
+      "title": "Synopsis of classical & 2-phase Taylor–Culick retractions",
+      "text": "Synopsis of classical & 2-phase Taylor–Culick retractions. Classical TC: control parameter Oh_f = η_f/√(ρ_f(2γ_fa)h0); response We_f = ρ_f v_f² h0/(2γ_fa) = 1. 2-phase TC: control parameters Oh_f and Oh_s = η_s/√(ρ_f(2γ_fs)h0); response We_f = ρ_f v_f² h0/(2γ_fs): inertial regime We_f ∼ Oh_s⁰, viscous regime We_f ∼ Oh_s⁻².",
+      "states": [
+        {
+          "image": "474a3f82e88807f6.webp",
+          "overlay": null,
+          "image2x": "4c7a779d1381237a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "8f4f1e26d57af959.webp",
+          "overlay": null,
+          "image2x": "aa35bc5fad669692.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9832b65c56a2722a.webp",
+          "overlay": null,
+          "image2x": "4f1e6ef6f98cc6e4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9cee9d4936591e72.webp",
+          "overlay": null,
+          "image2x": "1622c9bbffe19802.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e2b4fde463fd08d9.webp",
+          "overlay": null,
+          "image2x": "f5e166cfa7ff048f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "6963ff5f6ed16172.webp",
+          "overlay": null,
+          "image2x": "91ab6361ca6aba49.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "97e1978d7614d7b9.webp",
+          "overlay": null,
+          "image2x": "d6379123ce7a8b31.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b6904a83351baa19.webp",
+          "overlay": null,
+          "image2x": "0527010c83f93aa6.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "3E9D900A-FF43-4FDC-B2A9-BC11E888DAA0",
+      "n": 36,
+      "title": "Summary so far",
+      "text": "Summary so far. Classical TC: We_f = 1. 2-phase TC: inertial regime We_f ∼ Oh_s⁰; viscous regime We_f ∼ Oh_s⁻². Simulations and the experiments of Reyssat and Quéré on the We_f–Oh_s plot.",
+      "states": [
+        {
+          "image": "1f0d1602c1ba85ca.webp",
+          "overlay": null,
+          "image2x": "fcfeb28cf07c65c0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "2614349C-5968-4E56-99C5-E96F89F4ECAD",
+      "n": 37,
+      "title": "Summary so far: Capillary number",
+      "text": "Summary so far: Capillary number. For the 2-phase case, We_f ∼ Oh_s⁰ then We_f ∼ Oh_s⁻², and Ca_s ∼ Oh_s then Ca_s ∼ Oh_s⁰, with v_f = v_s. Oh_f = η_f/√(ρ_f(2γ_fs)h0), Oh_s = η_s/√(ρ_f(2γ_fs)h0), We_f = ρ_f v_f² h0/(2γ_fs), Ca_s = η_s v_s/(2γ_fs). Reyssat & Quéré, Europhys. Lett. 76, 236 (2006).",
+      "states": [
+        {
+          "image": "b6c940d726162d78.webp",
+          "overlay": null,
+          "image2x": "3862040267a35701.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "2ba00f73b783510e.webp",
+          "overlay": null,
+          "image2x": "fc8e670ae0d63bf0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9bae2e3448cc59f4.webp",
+          "overlay": null,
+          "image2x": "8fb78183aa6f2676.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "8B6BF30C-526E-4460-863D-7E21E052F8E0",
+      "n": 38,
+      "title": "The story continues…",
+      "text": "The story continues… Classical TC (a water film in air), 2-phase TC (a water film in oil) and 3-phase TC: a water film between air above and oil below, with surface tensions γ_sf + γ_sa pulling the film edge.",
+      "states": [
+        {
+          "image": "28a6ca2ba07dbb95.webp",
+          "overlay": null,
+          "image2x": "14aaf627eecca515.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "EFEFDC7F-48A4-4C09-8CA3-A912AA7E64CF",
+      "n": 39,
+      "title": "Motivation",
+      "text": "Motivation. Oil droplets on the surface of a bowl of soup. Water films may rupture at the oil–water–air interface, thus dispersing oil droplets further. Photo: ile, physics.stackexchange.com/q/101862, CC BY-SA 3.0.",
+      "states": [
+        {
+          "image": "d331613d3a6ccfb1.webp",
+          "overlay": null,
+          "image2x": "5a85364e958990f4.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            691,
+            762,
+            821,
+            49
+          ],
+          "url": "https://physics.stackexchange.com/q/101862",
+          "label": "Photo: ile, Physics Stack Exchange, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "401D0F7C-B615-4119-B798-40BD594AA57A",
+      "n": 40,
+      "title": "Experimental setup: 3-phase case",
+      "text": "Experimental setup: 3-phase case. A high-speed camera views, through a 45° mirror, a silicone oil drop pushed by a syringe infusion pump against a water film at the free surface of a water bath, lit from above. Movie: the film above a drop of 10 cSt silicone oil (AK 10) ruptures and the hole grows; recorded at 50 000 frames/s, shown 10³× slower. Scale bar 1 mm.",
+      "states": [
+        {
+          "image": "297d2fe266b38dba.webp",
+          "overlay": null,
+          "image2x": "13b92ef09b30c5a1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "485f58f6b72672f6.webp",
+          "overlay": "2799154f8d191d53.webp",
+          "image2x": "03ff85518c9b7c32.webp",
+          "overlay2x": "0162228bc5886028.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                1083,
+                338,
+                721,
+                540
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1B30FD07-78A3-4BD7-9E35-5FFBEBF6EE16",
+      "n": 41,
+      "title": "Effect of viscosity: 3-phase case",
+      "text": "Effect of viscosity: 3-phase case. Rupture movies above drops of 10 cSt silicone oil (AK 10), shown 10³× slower, and 100 cSt silicone oil (AK 100). The hole opens more slowly over the more viscous oil. Scale bars 1 mm.",
+      "states": [
+        {
+          "image": "fe7c6295ea4f9568.webp",
+          "overlay": null,
+          "image2x": "dc7a4597d131d4f9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "78792e9babec4ddb.webp",
+          "overlay": "a3f535e43ff29cce.webp",
+          "image2x": "ab8d444a08c08a18.webp",
+          "overlay2x": "b0b90a9139840c03.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                196,
+                252,
+                721,
+                541
+              ]
+            }
+          ]
+        },
+        {
+          "image": "38b23e1dd59b58f4.webp",
+          "overlay": "fd5794e6d995496c.webp",
+          "image2x": "fd801b1e1177fdec.webp",
+          "overlay2x": "6b2372ba97b43855.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v08",
+              "rect": [
+                1044,
+                252,
+                721,
+                541
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v07",
+              "rect": [
+                196,
+                252,
+                721,
+                541
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A3CC43D0-4126-418A-BBC4-C98BF04652B5",
+      "n": 42,
+      "title": "Rupture dynamics: 3-phase case, 10 cSt",
+      "text": "Rupture dynamics: 3-phase case. The hole diameter 2R(t), measured on the images (scale bar 0.5 mm), against t − t0 in ms for 10 cSt oil.",
+      "states": [
+        {
+          "image": "79114ef952da6166.webp",
+          "overlay": null,
+          "image2x": "c43bc85b32ae8233.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "9d02d1cb83bf1d8d.webp",
+          "overlay": null,
+          "image2x": "e22856919fc45ed9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D092D315-B91B-45B7-81B8-B84055B9AD34",
+      "n": 43,
+      "title": "Rupture dynamics: 3-phase case, all oils",
+      "text": "Rupture dynamics: 3-phase case. 2R(t) against t − t0 for all oils: 0.65, 5, 10, 20, 35, 50, 100, 200, 350 and 1000 cSt. The more viscous the oil, the slower the hole opens. A box marks the early times.",
+      "states": [
+        {
+          "image": "4c3b3b9c484299bd.webp",
+          "overlay": null,
+          "image2x": "b7eba51593e11cb5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "4e4510d3960bd2ae.webp",
+          "overlay": null,
+          "image2x": "7e3456f77551bddc.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "0A3892C4-0311-4E7F-93AE-8A5F3C6396F7",
+      "n": 44,
+      "title": "Rupture dynamics at early times: 3-phase case, 10 cSt",
+      "text": "Rupture dynamics at early times: 3-phase case. 2R(t) against t − t0 up to 1.2 ms for 10 cSt oil grows linearly.",
+      "states": [
+        {
+          "image": "b4e648d2b866d8c3.webp",
+          "overlay": null,
+          "image2x": "1046a7429bfa46c1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5A672471-506F-47C5-84BF-69A887F77782",
+      "n": 45,
+      "title": "Rupture dynamics at early times: 3-phase case, all oils",
+      "text": "Rupture dynamics at early times: 3-phase case. 2R(t) grows linearly at early times for every oil, from 0.65 to 1000 cSt; linear fits give the retraction velocity.",
+      "states": [
+        {
+          "image": "ba1259522c461003.webp",
+          "overlay": null,
+          "image2x": "0a6e5cd26aaf358b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "89F70DF2-5A28-4B35-A27E-CD0162815B59",
+      "n": 46,
+      "title": "Effect of viscosity on the retraction velocity",
+      "text": "Effect of viscosity on the retraction velocity. Axes of v_f in m/s against the oil viscosity η_s in Pa s.",
+      "states": [
+        {
+          "image": "73fba14c5398f789.webp",
+          "overlay": null,
+          "image2x": "a2f16d92a9493a24.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "23E34534-84DB-4F1D-94CF-7920FDDED3F9",
+      "n": 47,
+      "title": "Effect of viscosity on the retraction velocity: experiments",
+      "text": "Effect of viscosity on the retraction velocity. Experiments: v_f decreases from above 1 m/s to about 0.2 m/s as η_s grows from about 5 × 10⁻⁴ to 1 Pa s.",
+      "states": [
+        {
+          "image": "43ba93c8f746b646.webp",
+          "overlay": null,
+          "image2x": "7af33a8b57fbd6fa.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "7E3FA0B7-E603-41BE-AF1D-44706B7964BA",
+      "n": 48,
+      "title": "Effect of viscosity on the retraction velocity: scaling",
+      "text": "Effect of viscosity on the retraction velocity. The experiments follow v_f ∼ η_s^(−1/2).",
+      "states": [
+        {
+          "image": "5c187cd95a2ccb9a.webp",
+          "overlay": null,
+          "image2x": "d7d1ae57c8dc0db5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "82264B7F-9F1E-4146-A6A9-FB1383DE4A17",
+      "n": 49,
+      "title": "How can we understand the scaling for retraction velocity? 3-phase case",
+      "text": "How can we understand the scaling for retraction velocity? v_f ∼ η_s^(−1/2).",
+      "states": [
+        {
+          "image": "a9572ca49f15f0aa.webp",
+          "overlay": null,
+          "image2x": "e9f29ebd49073808.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "A563CB26-0C5D-4F3F-B0E1-A23BC3323674",
+      "n": 50,
+      "title": "Problem statement: 3-phase case",
+      "text": "Problem statement: 3-phase case. A water film (f) of thickness h0 between air (a) above and oil (s) below retracts with velocity v_f; tensions γ_sf + γ_sa act on its edge and γ_sa on the bare oil surface. Oh_f = η_f/√(ρ_f(2γ_fs)h0) and Oh_s = η_s/√(ρ_f(2γ_fs)h0).",
+      "states": [
+        {
+          "image": "e484c947b600b95c.webp",
+          "overlay": null,
+          "image2x": "14ead249d1b78bca.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "d2f9c506583e0016.webp",
+          "overlay": null,
+          "image2x": "37e8d1b6c83aa8f0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "1B067D83-9BF8-4E16-AA86-29F4F9E14E62",
+      "n": 51,
+      "title": "Note on modeling: 3-phase case, first tracer",
+      "text": "Note on modelling: 3-phase case. A first tracer Ψ1 marks the surrounding: Ψ1 = 1 in the oil and Ψ1 = 0 in the air, with interface curvature κ1. QR code: Basilisk code, https://basilisk.fr/sandbox/vatsal/ThreePhase/",
+      "states": [
+        {
+          "image": "f5360af8e5e6f47b.webp",
+          "overlay": null,
+          "image2x": "8d6cc59d92c26714.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b2badeffa0b5e916.webp",
+          "overlay": null,
+          "image2x": "24d2809202accc5e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            0,
+            4,
+            296,
+            332
+          ],
+          "url": "https://basilisk.fr/sandbox/vatsal/ThreePhase/",
+          "label": "Basilisk code for the three-phase method"
+        }
+      ]
+    },
+    {
+      "id": "99420938-2E64-490A-AE3F-93BDEF1172E9",
+      "n": 52,
+      "title": "Note on modeling: 3-phase case, second tracer",
+      "text": "Note on modelling: 3-phase case. A second tracer Ψ2 marks the film: Ψ2 = 1 in the film (f) and Ψ2 = 0 elsewhere, with curvature κ2; Ψ1 = 1 in the surrounding (s). QR code: Basilisk code, https://basilisk.fr/sandbox/vatsal/ThreePhase/",
+      "states": [
+        {
+          "image": "8b17a94f94f203a2.webp",
+          "overlay": null,
+          "image2x": "5483892f659604ac.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            0,
+            4,
+            296,
+            332
+          ],
+          "url": "https://basilisk.fr/sandbox/vatsal/ThreePhase/",
+          "label": "Basilisk code for the three-phase method"
+        }
+      ]
+    },
+    {
+      "id": "317BD759-B58D-4E36-97B8-06FDA2B049A8",
+      "n": 53,
+      "title": "Numerics: 3-phase",
+      "text": "Numerics: 3-phase. Simulations at Oh_f = 0.2 for Oh_s = 0.1, 1 and 10: velocity magnitude (left) and viscous dissipation (right), with ε = 2ηD_ijD_ij and D_ij = ½(∂_jV_i + ∂_iV_j).",
+      "states": [
+        {
+          "image": "04a1244d1b68c881.webp",
+          "overlay": null,
+          "image2x": "131b620079d6c808.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b9128ddd11027b43.webp",
+          "overlay": "28275de036de9ff1.webp",
+          "image2x": "205dddbffc5f6a37.webp",
+          "overlay2x": "c0acf0e263e18f83.webp",
+          "transition": "none",
+          "media": [
+            {
+              "kind": "video",
+              "ref": "v09",
+              "rect": [
+                367,
+                161,
+                1186,
+                375
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v10",
+              "rect": [
+                367,
+                441,
+                1186,
+                375
+              ]
+            },
+            {
+              "kind": "video",
+              "ref": "v11",
+              "rect": [
+                367,
+                713,
+                1186,
+                374
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "059FCB50-9593-4705-BD87-731829DEFEF2",
+      "n": 54,
+      "title": "Typical 3-phase retraction scenarios",
+      "text": "Typical 3-phase retraction scenarios. At Oh_f = 0.2: Oh_s = 0.1 at t/t_γ = 20, Oh_s = 1 at t/t_γ = 50 and Oh_s = 10 at t/t_γ = 175; velocity magnitude ‖V_i‖/v_f and viscous dissipation log10(ε/ε_max).",
+      "states": [
+        {
+          "image": "c7cbb69f6d1610cb.webp",
+          "overlay": null,
+          "image2x": "17e6b9dc956a80d5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "F3C01E98-F349-4C7A-BBEB-A0ED70376916",
+      "n": 55,
+      "title": "Retraction velocity: 2-phase case",
+      "text": "Retraction velocity: 2-phase case. Capillary number Ca_s against Oh_s: 2-phase simulations and the experiments of Reyssat and Quéré follow Ca_s ∼ Oh_s, then Ca_s ∼ Oh_s⁰. Reyssat & Quéré, Europhys. Lett. 76, 236 (2006).",
+      "states": [
+        {
+          "image": "4cde8f37167ef1b8.webp",
+          "overlay": null,
+          "image2x": "cbcfa8dff39b73d1.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "41441E7F-0425-4807-A69F-E44CBC959230",
+      "n": 56,
+      "title": "2- and 3-phase Taylor–Culick retractions: water experiments",
+      "text": "2- and 3-phase Taylor–Culick retractions. Capillary number Ca_s against Oh_s: the water experiments (3-phase TC) added to the 2-phase results; at large Oh_s they lie above the 2-phase plateau.",
+      "states": [
+        {
+          "image": "5b7413431ab8a350.webp",
+          "overlay": null,
+          "image2x": "e89982f3c439c8ab.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "332A1CA1-29C7-4C16-9B7D-98CFA421C914",
+      "n": 57,
+      "title": "2- and 3-phase Taylor–Culick retractions: glycerol–water experiments",
+      "text": "2- and 3-phase Taylor–Culick retractions. Capillary number Ca_s against Oh_s: experiments with glycerol–water films added.",
+      "states": [
+        {
+          "image": "a25f0598c06d098e.webp",
+          "overlay": null,
+          "image2x": "60dc17521863ef35.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5BCF6B9E-D3F7-41B7-9D44-42D08CE20C3D",
+      "n": 58,
+      "title": "2- and 3-phase Taylor–Culick retractions: simulations",
+      "text": "2- and 3-phase Taylor–Culick retractions. Capillary number Ca_s against Oh_s: 3-phase simulations added; they follow the experiments.",
+      "states": [
+        {
+          "image": "6de96edfe68d3153.webp",
+          "overlay": null,
+          "image2x": "69bf025107701047.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "83C6641F-84C5-47DF-9229-C83BA036FA9B",
+      "n": 59,
+      "title": "2- and 3-phase Taylor–Culick retractions: scalings",
+      "text": "2- and 3-phase Taylor–Culick retractions. Capillary number Ca_s against Oh_s: the 3-phase data follow Ca_s ∼ Oh_s^(1/2) at large Oh_s, the 2-phase data Ca_s ∼ Oh_s⁰.",
+      "states": [
+        {
+          "image": "aff29f50a75c07c8.webp",
+          "overlay": null,
+          "image2x": "1e6010a8aa044581.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "07C56788-AB1F-4186-AB11-E8CF8F84F53E",
+      "n": 60,
+      "title": "Dynamics of 3-phase case: energy balance",
+      "text": "Dynamics of 3-phase case: energy balance. Surface energy goes to viscous dissipation: the rate of change in surface energy equals the rate of viscous dissipation, Ė_γ(t) = Ė_d(t), with Ė_γ(t) ∼ γ_fs v_f (2πR(t)) and Ė_d(t) = ∫_Ω 2η_s D_ij D_ij dΩ = ∫_Ω ε_s dΩ. Bohr & Scheichl, Phys. Rev. Fluids 6, L052001 (2021).",
+      "states": [
+        {
+          "image": "9a076adedb0d403b.webp",
+          "overlay": null,
+          "image2x": "f65724c2833a562b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "2b76783756d175c9.webp",
+          "overlay": null,
+          "image2x": "0184ec39aa00952c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "c6955c39069b0f07.webp",
+          "overlay": null,
+          "image2x": "4f07490c83a3866c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "7b10f256bd9fbd79.webp",
+          "overlay": null,
+          "image2x": "4cfc869b6569dfc7.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "739d27695a4070af.webp",
+          "overlay": null,
+          "image2x": "02bffb41c13fae76.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f4c19d0eda2c9c3a.webp",
+          "overlay": null,
+          "image2x": "3874323e5349e50f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "D38D5F23-78C1-4E2A-9B55-93C9616CE81E",
+      "n": 61,
+      "title": "Local viscous dissipation",
+      "text": "Local viscous dissipation. Ė_d(t)^total = ∫_Ω 2η_s D_ij D_ij dΩ. Where does viscous dissipation take place? Ė_d^local(r, t) = (2πR(t)) ∫_A_p(r) ε_s dA_p over a disc of radius r around the contact line, at Oh_s = 100. Non-dimensionalization with v_η = 2γ_fs/η_s: calculate Ė_d^local(r̃, t̃)/(2πR̃(t̃)) = ∫_Ã_p(r̃) ε̃_s dÃ_p.",
+      "states": [
+        {
+          "image": "10df048b60319cb0.webp",
+          "overlay": null,
+          "image2x": "facf2948790c7a51.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "72c07f3dfd3cbbc8.webp",
+          "overlay": null,
+          "image2x": "ec8360740a6e17f8.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e2e1f2ee054414ad.webp",
+          "overlay": null,
+          "image2x": "8e32c6f8f98453de.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "f513725a321877bd.webp",
+          "overlay": null,
+          "image2x": "a426436ace3f418e.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5278b73e6b0a3aaa.webp",
+          "overlay": null,
+          "image2x": "13d57f1d2bca991c.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "FB1147E2-8EFC-4D2B-A36D-F024C094774F",
+      "n": 62,
+      "title": "Where does viscous dissipation happen?",
+      "text": "Where does viscous dissipation happen? Ė_d^total(t̃) is the limit of Ė_d^local(r̃, t̃) for large r̃. The local dissipation against r/h0 at t̃ = 5 to 28 saturates within a few film thicknesses of the contact line.",
+      "states": [
+        {
+          "image": "f55c0bcdc09177fc.webp",
+          "overlay": null,
+          "image2x": "e205822dfc0cbdbe.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "3fd4b2a326a80e04.webp",
+          "overlay": null,
+          "image2x": "8aee7cc36d28fbf5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "c1a888b22495725b.webp",
+          "overlay": null,
+          "image2x": "3aa6dcbca28c9365.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "b2e5cef2172effe8.webp",
+          "overlay": null,
+          "image2x": "a9d0b4f87528038f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "1576f94dca8cfa46.webp",
+          "overlay": null,
+          "image2x": "d9ebccfbc6f64f7f.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "36636dea6499c33e.webp",
+          "overlay": null,
+          "image2x": "c2669da0ecedfaf5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "CF2FE13C-76BF-47AD-80EB-0E90BC71F996",
+      "n": 63,
+      "title": "Total viscous dissipation",
+      "text": "Total viscous dissipation. Ė_d^total(t̃)/(2πR̃(t̃)) against Oh_s from 1 to 100 follows Ė_d^total(t̃) ∼ Oh_s^(1/2) (2πR̃(t̃)), slope 1/2.",
+      "states": [
+        {
+          "image": "207d2d11f4219ebd.webp",
+          "overlay": null,
+          "image2x": "d0550b580b5a5f0a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "e6ca748b0c7c39b3.webp",
+          "overlay": null,
+          "image2x": "b171f27515731305.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "9DBAD173-2F3E-4F4D-9FB8-C80B53A3FF4E",
+      "n": 64,
+      "title": "Dynamics of 3-phase case: scaling for the retraction velocity",
+      "text": "Dynamics of 3-phase case: energy balance. Ė_γ(t) = Ė_d^total(t). Non-dimensionalization with v_η = 2γ_fs/η_s and v_f = v_s: γ_fs v_f (2πR(t))/(η_s v_η² h0) ∼ Ė_d^total(t̃), so Ca_s (2πR̃(t̃)) ∼ (2πR̃(t̃)) Oh_s^(1/2), that is Ca_s ∼ Oh_s^(1/2).",
+      "states": [
+        {
+          "image": "3247fa31c93432f0.webp",
+          "overlay": null,
+          "image2x": "0c9c56a46010b2bf.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "aded3f30765cae3a.webp",
+          "overlay": null,
+          "image2x": "2748ce5e1b18075a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "741df76793c9c13f.webp",
+          "overlay": null,
+          "image2x": "1d903b653fc9e8e0.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "32e0f7fb931d753d.webp",
+          "overlay": null,
+          "image2x": "4cbba66c3e682227.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "65927f88270ff503.webp",
+          "overlay": null,
+          "image2x": "64812f42913d8d79.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5eb6bb5fe5ced012.webp",
+          "overlay": null,
+          "image2x": "9b8c777b106c799b.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "40F34A0E-9BAA-4E0A-BAD1-3A9CD7209AD9",
+      "n": 65,
+      "title": "Conclusion",
+      "text": "Conclusion. Capillary number Ca_s against Oh_s: inertial, transition and viscous regimes. Classical TC; 2-phase TC: Ca_s ∼ Oh_s then Ca_s ∼ Oh_s⁰; 3-phase TC: Ca_s ∼ Oh_s^(1/2) at large Oh_s, as experiments with water and glycerol–water and 3-phase simulations show.",
+      "states": [
+        {
+          "image": "c156eaaa04e89b19.webp",
+          "overlay": null,
+          "image2x": "d7e28e5408a344e9.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "EAF73C09-5AE9-44CE-90FA-2EB1547A3939",
+      "n": 66,
+      "title": "One more thing…",
+      "text": "One more thing… The same regimes in the Weber number: 2-phase We_f ∼ Oh_s⁻², 3-phase We_f ∼ Oh_s⁻¹ at large Oh_s, next to Ca_s ∼ Oh_s⁰ and Ca_s ∼ Oh_s^(1/2). Ca_s = η_s v_s/(2γ_fs), Oh_s = η_s/√(ρ_f(2γ_fs)h0), We_f = ρ_f v_f² h0/(2γ_fs).",
+      "states": [
+        {
+          "image": "fbb73cafcd19f01d.webp",
+          "overlay": null,
+          "image2x": "24c8096b4ada400f.webp",
+          "overlay2x": null,
+          "transition": "dissolve",
+          "media": []
+        },
+        {
+          "image": "cbe6807ecef583aa.webp",
+          "overlay": null,
+          "image2x": "412be7b47bad4777.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "5A8F3413-2B33-4674-AB12-BD72D2A03EA2",
+      "n": 67,
+      "title": "Acknowledgements",
+      "text": "Acknowledgements. Joint work with Uddalok Sen, Pallav Kant and Detlef Lohse. We acknowledge P. Dekker for carrying out the initial experiments. We thank M. Jalaal, A. Prosperetti and J. Snoeijer for discussions. Funding: ERC Advanced Grant no. 740479-DDD; an Industrial Partnership Programme of the Netherlands Organisation for Scientific Research (NWO), cofinanced by Canon Production Printing B. V., University of Twente, Eindhoven University of Technology, and the Max Planck Center Twente. This work was carried out on the national e-infrastructure of SURFsara. V. Sanjay, U. Sen, P. Kant & D. Lohse, J. Fluid Mech. 948, A14 (2022).",
+      "states": [
+        {
+          "image": "be01273ca5179c0d.webp",
+          "overlay": null,
+          "image2x": "20a0b9021b72eaf5.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "05605051-D259-430C-91D2-2A6FC4CD0C0C",
+      "n": 68,
+      "title": "Thank you!",
+      "text": "Thank you! The Ca_s and We_f regime maps, the first page of the paper, and links: the paper (doi:10.1017/jfm.2022.671), the code (github.com/VatsalSy/Taylor-Culick-retractions) and comphy-lab.org. V. Sanjay, U. Sen, P. Kant & D. Lohse, J. Fluid Mech. 948, A14 (2022).",
+      "states": [
+        {
+          "image": "608485277c0ac78e.webp",
+          "overlay": null,
+          "image2x": "3d4f64528ae1b406.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ],
+      "links": [
+        {
+          "rect": [
+            1505,
+            31,
+            388,
+            432
+          ],
+          "url": "https://doi.org/10.1017/jfm.2022.671",
+          "label": "Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+        },
+        {
+          "rect": [
+            705,
+            198,
+            790,
+            521
+          ],
+          "url": "https://doi.org/10.1017/jfm.2022.671",
+          "label": "First page of the paper: Sanjay, Sen, Kant & Lohse, J. Fluid Mech. 948, A14 (2022)"
+        },
+        {
+          "rect": [
+            1502,
+            636,
+            292,
+            337
+          ],
+          "url": "https://github.com/VatsalSy/Taylor-Culick-retractions",
+          "label": "Code for the paper (VatsalSy/Taylor-Culick-retractions on GitHub)"
+        },
+        {
+          "rect": [
+            1365,
+            980,
+            299,
+            76
+          ],
+          "url": "https://comphy-lab.org/",
+          "label": "Computational Multiphase Physics Lab"
+        }
+      ]
+    },
+    {
+      "id": "73260E8F-4221-44D5-BE2F-9DCCDE4A6D96",
+      "n": 69,
+      "title": "Backup: dynamics",
+      "text": "Backup: dynamics. Capillary force during retraction v. viscous resistance at a contact angle θ: F_γ ∼ F_η, with F_η ∼ η_s v ∫ dx/δy ∼ η_s v/θ, so 2γ_fs ∼ η_s v/θ and Ca_s ∼ θ (scaling estimate), Ca_s = η_s v/(2γ_fs), valid for Ca_s ≤ 0.1. Simulations at Oh_s = 1 and 10. de Gennes, Rev. Mod. Phys. 57, 827 (1985).",
+      "states": [
+        {
+          "image": "c92a38dcc93f0809.webp",
+          "overlay": null,
+          "image2x": "df32db87fbddc83a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "0375d516302a664d.webp",
+          "overlay": null,
+          "image2x": "01eac4cd12c4f92d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "eca37a0ea3322ad9.webp",
+          "overlay": null,
+          "image2x": "0303dc14b99f0aec.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "377df9a1c583ea34.webp",
+          "overlay": null,
+          "image2x": "63d5371c3d802f2d.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "5391a0ae57684c53.webp",
+          "overlay": null,
+          "image2x": "a0c93e8700c144df.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "a9f13a15b541bcee.webp",
+          "overlay": null,
+          "image2x": "d7ff5e2744bee083.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "52ed31bf5e44846b.webp",
+          "overlay": null,
+          "image2x": "d9544a6255bed97a.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "c3693e2e3c7e72fe.webp",
+          "overlay": null,
+          "image2x": "05e2b0d024f295e2.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "dfa6542e71710726.webp",
+          "overlay": null,
+          "image2x": "2a79b9c07d8fe931.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        },
+        {
+          "image": "39448af1dc3054f7.webp",
+          "overlay": null,
+          "image2x": "d70bce8e73cade43.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    },
+    {
+      "id": "DF8D1E01-6E0D-4048-9077-9B16F25B7A79",
+      "n": 70,
+      "title": "Backup: how literature treats θ beyond small angles?",
+      "text": "Backup: how literature treats θ beyond small angles? A. Marchand, T. S. Chan, J. H. Snoeijer & B. Andreotti, Air entrainment by contact lines of a solid plate plunged into a viscous fluid, Phys. Rev. Lett. 108, 204501 (2012): the entrainment velocity U_e against the liquid viscosity. “… although U_e decreases with liquid viscosity, the dependence is clearly weaker than the expected ∼ 1/η_l. … The data would be reasonably fitted by an exponent −1/3 or −1/2 …”",
+      "states": [
+        {
+          "image": "243dc4b5cba00ad3.webp",
+          "overlay": null,
+          "image2x": "4f02ef048d048f36.webp",
+          "overlay2x": null,
+          "transition": "none",
+          "media": []
+        }
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-22",
+      "note": "First web version of the talk on Taylor–Culick retractions and the influence of the surroundings."
+    }
+  ]
+}
